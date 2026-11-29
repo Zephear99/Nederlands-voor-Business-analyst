@@ -129,7 +129,7 @@ export default function App() {
             <ThemeButton />
           </div>
         </div>
-        <div className="h-[3px] w-full bg-line-soft" role="progressbar" aria-label={`Progression globale ${state.session}`} aria-valuenow={overall} aria-valuemin={0} aria-valuemax={100} title={`Progression ${state.session} : ${overall} % maîtrisé`}>
+        <div className="absolute inset-x-0 -bottom-px h-[2px]" role="progressbar" aria-label={`Progression globale ${state.session}`} aria-valuenow={overall} aria-valuemin={0} aria-valuemax={100} title={`Progression ${state.session} : ${overall} % maîtrisé`}>
           <div className="h-full bg-accent transition-[width] duration-500" style={{ width: `${overall}%` }} />
         </div>
       </header>
