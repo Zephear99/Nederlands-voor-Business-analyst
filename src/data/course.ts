@@ -1,6 +1,6 @@
 import type { Session } from '../types'
 
-// Cartographie Janvier / Juin — source : « Inleiding semester 1 », dia « Evaluatie »
+// Cartographie Janvier / Juin - source : « Inleiding semester 1 », dia « Evaluatie »
 // Janvier : dossiers 1-2-6 (punten 1 & 2) + grammaire (vervoeging, zinsbouw, onregelmatige werkwoorden, lidwoorden, pronomen)
 // Juin    : grammaire + vocabulaire de toute l'année ; oral : hoofdstukken 1 à 6
 // Le module « luisteren » est volontairement exclu.
@@ -33,7 +33,7 @@ export const EXAMS: Record<Session, { title: string; parts: string[]; weight: st
   janvier: {
     title: 'Examen de janvier (matière partielle, obligatoire)',
     parts: [
-      'Écrit : grammaire — conjugaison (vervoeging), structure de phrase (zinsbouw), verbes irréguliers, articles (lidwoorden), pronoms (pronomen)',
+      'Écrit : grammaire - conjugaison (vervoeging), structure de phrase (zinsbouw), verbes irréguliers, articles (lidwoorden), pronoms (pronomen)',
       'Oral : questions ouvertes sur les dossiers 1, 2 et 6 (points 1 et 2)',
       'Vocabulaire : dossiers 1, 2 et 6 (points 1 et 2)',
     ],

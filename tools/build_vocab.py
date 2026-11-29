@@ -147,8 +147,8 @@ for e in raw:
 
 # ---------------------------------------------------------------- listes non tabulaires
 EXTRA = [
-    # Dossier 4 – Business case webshop (p.103)
-    *[{'nl': nl, 'fr': fr, 'ex': '', 'dossier': 4, 'page': 103, 'theme': 'Business case – webshop'} for nl, fr in [
+    # Dossier 4 - Business case webshop (p.103)
+    *[{'nl': nl, 'fr': fr, 'ex': '', 'dossier': 4, 'page': 103, 'theme': 'Business case - webshop'} for nl, fr in [
         ('de webshop', 'la boutique en ligne'), ('de verkoopcijfers', 'les chiffres de vente'), ('de bestelling (-en)', 'la commande'),
         ('het product (-en)', 'le produit'), ('de levertermijn (-en)', 'le délai de livraison'), ('het proces analyseren', 'analyser le processus'),
         ('de foutieve bestelling (-en)', 'la commande erronée'), ('verwarrend', 'confus'), ('onoverzichtelijk', 'peu clair'),
@@ -157,8 +157,8 @@ EXTRA = [
         ('het validatiesysteem (-systemen)', 'le système de validation'), ('de interface (-s)', 'l’interface'), ('de knop (-pen)', 'le bouton'),
         ('de stap (-pen)', 'l’étape'), ('de klanttevredenheid', 'la satisfaction client'), ('de score (-s)', 'la note, le score'),
         ('het resultaat (-taten)', 'le résultat'), ('verminderen (verminderde, h. verminderd)', 'diminuer, réduire')]],
-    # Dossier 6 – Mijn stageparcours : vocabulaire tiré des taalsteun (DOCX + PPT)
-    *[{'nl': nl, 'fr': fr, 'ex': ex, 'dossier': 6, 'page': 129, 'theme': 'Vóór de stage – wat verwacht ik?'} for nl, fr, ex in [
+    # Dossier 6 - Mijn stageparcours : vocabulaire tiré des taalsteun (DOCX + PPT)
+    *[{'nl': nl, 'fr': fr, 'ex': ex, 'dossier': 6, 'page': 129, 'theme': 'Vóór de stage - wat verwacht ik?'} for nl, fr, ex in [
         ('stage lopen / stage doen bij (liep, h. gelopen)', 'faire un stage chez', 'Volgend semester ga ik stage lopen bij een bedrijf dat DataSolutions heet.'),
         ('gevestigd zijn in', 'être établi à', 'Het bedrijf is gevestigd in Brussel.'),
         ('het hoofdkantoor (-kantoren) = de hoofdzetel (-s)', 'le siège central', 'Het hoofdkantoor bevindt zich in Antwerpen.'),
@@ -181,7 +181,7 @@ EXTRA = [
         ('de troef (troeven)', 'l’atout', 'Mijn grootste troef is mijn analytisch denkvermogen.'),
         ('het leerdoel (-en)', 'l’objectif d’apprentissage', 'Mijn belangrijkste leerdoel is beter communiceren met stakeholders.'),
         ('toepassen in de praktijk (paste toe, h. toegepast)', 'appliquer dans la pratique', 'Ik hoop dat ik mijn kennis in de praktijk kan toepassen.')]],
-    *[{'nl': nl, 'fr': fr, 'ex': ex, 'dossier': 6, 'page': 130, 'theme': 'Begin van de stage – eerste indrukken'} for nl, fr, ex in [
+    *[{'nl': nl, 'fr': fr, 'ex': ex, 'dossier': 6, 'page': 130, 'theme': 'Begin van de stage - eerste indrukken'} for nl, fr, ex in [
         ('onthalen (onthaalde, h. onthaald)', 'accueillir', 'Ik werd heel goed onthaald door mijn mentor.'),
         ('het onthaal', 'l’accueil', 'Het onthaal op mijn eerste dag was goed georganiseerd.'),
         ('de mentor (-s/-en) = de stagebegeleider (-s)', 'le tuteur, le maître de stage', 'Mijn mentor beantwoordt al mijn vragen.'),
@@ -189,14 +189,14 @@ EXTRA = [
         ('de werkomgeving (-en)', 'l’environnement de travail', 'Ik werk in een internationale werkomgeving.'),
         ('verrassen (verraste, h. verrast)', 'surprendre', 'Wat mij het meest verraste, is de snelheid van de beslissingen.'),
         ('een typische stagedag', 'une journée de stage typique', 'Een typische stagedag begint met een stand-up meeting.')]],
-    *[{'nl': nl, 'fr': fr, 'ex': ex, 'dossier': 6, 'page': 131, 'theme': 'Halverwege – een uitdaging'} for nl, fr, ex in [
+    *[{'nl': nl, 'fr': fr, 'ex': ex, 'dossier': 6, 'page': 131, 'theme': 'Halverwege - een uitdaging'} for nl, fr, ex in [
         ('de uitdaging (-en)', 'le défi', 'Mijn grootste uitdaging was een vergadering met vijf stakeholders voorbereiden.'),
         ('aanpakken (pakte aan, h. aangepakt)', 'aborder, s’attaquer à', 'Ik heb het probleem stap voor stap aangepakt.'),
         ('de feedback', 'le retour, le feedback', 'Dankzij de feedback van mijn mentor heb ik mijn rapporten verbeterd.'),
         ('de autonomie', 'l’autonomie', 'Ik heb meer autonomie gekregen.'),
         ('ontwikkelen (ontwikkelde, h. ontwikkeld)', 'développer', 'Ik heb een nieuwe vaardigheid ontwikkeld.'),
         ('leren uit (leerde, h. geleerd)', 'tirer une leçon de', 'Ik heb daaruit geleerd dat je altijd moet doorvragen.')]],
-    *[{'nl': nl, 'fr': fr, 'ex': ex, 'dossier': 6, 'page': 132, 'theme': 'Einde van de stage – toen en nu'} for nl, fr, ex in [
+    *[{'nl': nl, 'fr': fr, 'ex': ex, 'dossier': 6, 'page': 132, 'theme': 'Einde van de stage - toen en nu'} for nl, fr, ex in [
         ('terugblikken op (blikte terug, h. teruggeblikt)', 'faire le bilan de, revenir sur', 'Ik blik terug op een leerrijke stage.'),
         ('vooruitkijken naar (keek vooruit, h. vooruitgekeken)', 'se projeter vers', 'Ik kijk vooruit naar mijn professionele toekomst.'),
         ('trots zijn op', 'être fier de', 'Ik ben het meest trots op mijn eindpresentatie.'),
@@ -206,7 +206,7 @@ EXTRA = [
 ]
 entries.extend(EXTRA)
 
-# vocabulaire hors tableaux (textes, listes, exercices) — doublons ignorés
+# vocabulaire hors tableaux (textes, listes, exercices) - doublons ignorés
 import sys as _sys
 _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from extra_vocab import EXTRA_SYLLABUS
@@ -247,7 +247,7 @@ def parse_head(h):
     article = ''
     m = re.match(r'^(de/het|het/de|de|het)\s+(.*)$', h)
     if m: article = m.group(1)
-    # formes : entre parenthèses ou après tiret –
+    # formes : entre parenthèses ou après tiret -
     forms = ''
     pm = re.search(r'\s*\((.*)\)\s*(\(.*\))?\s*$', h)
     term = h
@@ -259,7 +259,7 @@ def parse_head(h):
         term = h
     if not article and ',' in term:
         term, rest = term.split(',', 1); term = term.strip(); forms = (rest.strip() + ' ' + forms).strip()
-    dm = re.search(r'\s[–-]\s', term)
+    dm = re.search(r'\s[\u2013\u2014-]\s', term)
     if dm and not article:
         forms = term[dm.end():].strip() + (' ' + forms if forms else ''); term = term[:dm.start()].strip()
     forms = re.sub(r'\s+\(n\)', '(n)', forms)
@@ -268,7 +268,7 @@ def parse_head(h):
 def kind_of(term, article, forms):
     if article: return 'nom'
     words = term.split()
-    if re.search(r'\bh\.|\bis\s|\bheeft\s', forms) or ('/' in forms and '–' in forms) or ('–' in forms):
+    if re.search(r'\bh\.|\bis\s|\bheeft\s', forms) or ('/' in forms and '\u2013' in forms) or ('\u2013' in forms):
         return 'verbe' if len(words) <= 2 or words[0] in ('zich', 'iets') else 'expression'
     if len(words) == 1:
         return 'verbe' if term.endswith('en') and forms else 'adj./adv.'
@@ -387,6 +387,12 @@ for v in out:
     if v['term'] in MANUAL_COLL:
         v['collocations'] = sorted(set(v['collocations'] + MANUAL_COLL[v['term']]))
 
+def _dash(x):
+    if isinstance(x, str): return x.replace(' \u2013 ', ' - ').replace('\u2013', '-').replace(' \u2014 ', ' - ').replace('\u2014', '-')
+    if isinstance(x, list): return [_dash(y) for y in x]
+    if isinstance(x, dict): return {k: _dash(v) for k, v in x.items()}
+    return x
+out = _dash(out)  # pas de tirets longs : tiret simple
 json.dump(out, open(os.path.join(ROOT, 'src', 'data', 'vocab.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 from collections import Counter
 print(len(out), Counter((v['dossier'], v['source']) for v in out), Counter(v['kind'] for v in out), 'cloze:', sum(1 for v in out if v['cloze']))

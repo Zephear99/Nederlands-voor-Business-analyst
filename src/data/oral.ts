@@ -1,7 +1,7 @@
 import type { OralQuestion, PhraseGroup } from '../types'
 
 // Banque de questions d'oral tirée du syllabus 2026-27 et des PPT des dossiers.
-// Les réponses modèles utilisent des [placeholders] : remplace-les par TES informations réelles.
+// Les réponses modèles utilisent des [placeholders] : remplace-les par tes informations réelles.
 
 const SP = { prepSec: 120, speakSec: 120 } // « spreekbeurt van 2 minuten » (PPT dossier 1)
 const OV = { prepSec: 60, speakSec: 90 }
@@ -30,7 +30,7 @@ export const ORAL_QUESTIONS: OralQuestion[] = [
   {
     id: 'o1-herinneringen', dossier: 1, session: 'janvier', theme: 'Vertellen in de verleden tijd', format: 'open vraag', ...OV, speakSec: 120,
     prompt: 'Vertel over je beste herinnering aan je studies, de leerkracht van wie je het meest geleerd hebt, of een leuke ervaring tijdens je studietijd (in de verleden tijd, minimaal 10 zinnen).',
-    promptFr: 'Raconte un souvenir d’études, l’enseignant dont tu as le plus appris ou une expérience marquante — au passé, minimum 10 phrases.',
+    promptFr: 'Raconte un souvenir d’études, l’enseignant dont tu as le plus appris ou une expérience marquante - au passé, minimum 10 phrases.',
     source: 'Syllabus p. 21', useVocab: ['de herinnering', 'zich herinneren', 'het groepsproject', 'de leraar'],
     phrases: ['Ik herinner me nog goed dat …', 'Toen ik in het eerste jaar zat, …', 'Wat ik nooit zal vergeten, is …', 'Daaruit heb ik geleerd dat …'],
     model: {
@@ -39,7 +39,7 @@ export const ORAL_QUESTIONS: OralQuestion[] = [
         'Alternance OVT (décor, habitudes : was, wist, hadden, noteerden) et VTT (faits ponctuels : heb voorgesteld, heeft toegepast).',
         'Toen + OVT pour un moment précis du récit.',
         'VVT : « wat we gedaan hadden ».',
-        'Conclusion qui relie l’anecdote au métier de BA : excellente stratégie à l’examen.',
+        'Conclusion qui relie l’anecdote au métier de BA.',
       ],
     },
   },
@@ -51,7 +51,7 @@ export const ORAL_QUESTIONS: OralQuestion[] = [
     phrases: ['Voor studenten is het grootste voordeel dat …', 'Voor bedrijven is duaal leren interessant omdat …', 'Bovendien …', 'Kortom, …'],
     model: {
       text: 'Volgens mij is duaal leren inderdaad een win-win. Voor studenten is het grootste voordeel dat je praktische ervaring opdoet. Je leert sneller over het beroep, omdat je de theorie meteen in de praktijk kunt toepassen. Bovendien is die ervaring een echte troef op je cv, en je verdient ook wat geld. Voor bedrijven is het ook interessant. Ten eerste is een student goedkoper dan een ervaren werknemer. Daarnaast brengen studenten nieuwe ideeën mee: ze staan open en hebben nog geen vaste gewoontes. Tenslotte kan het bedrijf de student op maat opleiden en testen. Als de samenwerking goed verloopt, kan dat tot een aanwerving leiden. Kortom, iedereen wint erbij.',
-      notes: ['Deux parties symétriques (studenten / bedrijven) annoncées dès la 1re phrase.', 'Connecteurs + inversion : Bovendien is…, Ten eerste is…, Daarnaast brengen…, Tenslotte kan…', 'Reprend les idées du PPT (dia 13) avec ses propres mots — c’est ce qui est attendu.'],
+      notes: ['Deux parties symétriques (studenten / bedrijven) annoncées dès la 1re phrase.', 'Connecteurs + inversion : Bovendien is…, Ten eerste is…, Daarnaast brengen…, Tenslotte kan…', 'Reprend les idées du PPT (dia 13) avec ses propres mots - c’est ce qui est attendu.'],
     },
   },
   {
@@ -92,7 +92,7 @@ export const ORAL_QUESTIONS: OralQuestion[] = [
     phrases: ['Hij legt uit dat …', 'Volgens hem …', 'Wat mij aanspreekt in zijn verhaal, is dat …'],
     model: {
       text: 'Thomas werkt als business analyst bij de FOD Financiën. Hij legt uit dat een BA de brug vormt tussen de business en IT: hij moet ervoor zorgen dat de communicatie tussen beide goed verloopt. Toen hij begon, had hij geen voorkennis van de job, maar hij volgde een opleidingstraject en hij werd goed onthaald: een coach en een mentor beantwoordden zijn vragen. Wat hij het leukste vindt, is dat hij zijn werkdagen vrij kan organiseren. Volgens hem is de werksfeer heel goed, met een combinatie van serieus werken en ontspanning. Wat mij aanspreekt in zijn verhaal, is het maatschappelijke belang: hij werkt niet alleen voor een bedrijf, maar ook een beetje voor het land.',
-      notes: ['Discours indirect (Hij legt uit dat …) avec verbe final.', 'Passif à l’imparfait : hij werd goed onthaald.', 'Fin personnelle : toujours terminer par TON avis.'],
+      notes: ['Discours indirect (Hij legt uit dat …) avec verbe final.', 'Passif à l’imparfait : hij werd goed onthaald.', 'Fin personnelle : termine par ton avis.'],
     },
   },
   // ---------------------------------------------------------------- DOSSIER 2 (janvier)
@@ -105,7 +105,7 @@ export const ORAL_QUESTIONS: OralQuestion[] = [
     phrases: ['Tijdens mijn stage werk ik vooral samen met …', 'Die afdeling houdt zich bezig met …', 'Volgens mij moet een BA het meest samenwerken met …, omdat …'],
     model: {
       text: 'Tijdens mijn stage zal ik vooral met de [IT-afdeling] werken. Die afdeling houdt zich bezig met de infrastructuur, de software, de support en de beveiliging van de data. Volgens mij moet een business analyst het meest samenwerken met de IT-afdeling, omdat hij de behoeften van de business moet vertalen naar technische specificaties. Toch is de samenwerking met de klantendienst ook heel belangrijk: die afdeling kent de klachten en de problemen van de klanten het best. Om de communicatie tussen afdelingen te verbeteren, kan een BA regelmatige vergaderingen organiseren en duidelijke verslagen schrijven. Zo weet iedereen wat er beslist is.',
-      notes: ['Futur (zal … werken) pour un stage à venir — adapte au présent si tu es déjà en stage.', 'Nuance avec « Toch » + inversion.', 'om … te + infinitif pour exprimer le but.'],
+      notes: ['Futur (zal … werken) pour un stage à venir - adapte au présent si tu es déjà en stage.', 'Nuance avec « Toch » + inversion.', 'om … te + infinitif pour exprimer le but.'],
     },
   },
   {
@@ -116,18 +116,18 @@ export const ORAL_QUESTIONS: OralQuestion[] = [
     phrases: ['Ik verwacht dat de business analyst …', 'Vanuit ons perspectief is het belangrijk dat …', 'Een van onze prioriteiten is dat …', 'Wij hebben nood aan duidelijke communicatie over …', 'Wij moeten kunnen rekenen op …'],
     model: {
       text: 'Een BA staat op het kruispunt van business en IT en werkt dus met heel wat stakeholders samen. De interne belanghebbenden werken aan het project mee: het management, de projectleider, de ontwikkelaars en de medewerkers van de afdelingen. De externe stakeholders zijn bijvoorbeeld de klanten, de eindgebruikers, de leveranciers of de overheid. Elke groep heeft andere verwachtingen. Het management verwacht dat het project waarde creëert en binnen het budget blijft. De ontwikkelaars hebben nood aan duidelijke en volledige specificaties. De eindgebruikers willen vooral een systeem dat gebruiksvriendelijk is. Een BA moet dus voortdurend balanceren tussen strategische, operationele en menselijke verwachtingen.',
-      notes: ['Distingue clairement interne / externe (définition du syllabus).', 'Réutilise la synthèse du syllabus (strategisch – operationeel – menselijk) en conclusion.', 'Relative « een systeem dat gebruiksvriendelijk is » : dat pour un het-woord.'],
+      notes: ['Distingue clairement interne / externe (définition du syllabus).', 'Réutilise la synthèse du syllabus (strategisch - operationeel - menselijk) en conclusion.', 'Relative « een systeem dat gebruiksvriendelijk is » : dat pour un het-woord.'],
     },
   },
   {
     id: 'o2-top3', dossier: 2, session: 'janvier', theme: 'Loon, bedrijfswagen of leuke collega’s?', format: 'discussie', ...OV,
     prompt: 'Wat vind jij het belangrijkst in een job? Kies je top 3 (een goed salaris, werkzekerheid, thuiswerken, flexibele werkuren, sympathieke collega’s, kansen om te leren…) en verdedig je keuze.',
-    promptFr: 'Ton top 3 de ce qui compte dans un emploi — argumente et convaincs.',
+    promptFr: 'Ton top 3 de ce qui compte dans un emploi - argumente et convaincs.',
     source: 'Syllabus p. 49-50', useVocab: ['het salaris', 'de werkzekerheid', 'thuiswerken', 'de werksfeer', 'de doorgroeimogelijkheid', 'de balans tussen werk en privé'],
     phrases: ['Ik vind dat …', 'Persoonlijk denk ik dat …', 'Ik geef de voorkeur aan … omdat …', 'Daar ben ik het mee eens.', 'Ik ben het er niet mee eens.', 'Dat kan wel zijn, maar …', 'Voor mij is … belangrijker dan …'],
     model: {
       text: 'Voor mij staan kansen om te leren en te groeien op de eerste plaats. Aan het begin van je carrière is het volgens mij belangrijker om veel te leren dan om meteen een hoog salaris te verdienen. Op de tweede plaats kies ik sympathieke collega’s, want je brengt meer tijd door met je collega’s dan met je familie. Een goede werksfeer helpt ook om stress te vermijden. Op de derde plaats staat een goede balans tussen werk en privé, bijvoorbeeld dankzij flexibele werkuren of thuiswerken. Natuurlijk is een goed salaris ook belangrijk, dat kan wel zijn, maar voor mij is het geen prioriteit. Ik denk dat een gemotiveerde werknemer op lange termijn ook beter betaald wordt.',
-      notes: ['Classement explicite (op de eerste / tweede / derde plaats) + justification pour chaque point.', 'Comparatif : belangrijker dan.', 'Concession pour anticiper l’objection (dat kan wel zijn, maar …) : très valorisé en discussion.'],
+      notes: ['Classement explicite (op de eerste / tweede / derde plaats) + justification pour chaque point.', 'Comparatif : belangrijker dan.', 'Concession pour anticiper l’objection (dat kan wel zijn, maar …).'],
     },
   },
   {
@@ -140,7 +140,7 @@ export const ORAL_QUESTIONS: OralQuestion[] = [
   {
     id: 'o2-contract', dossier: 2, session: 'janvier', theme: 'Contract en type werkgever', format: 'discussie', ...OV,
     prompt: 'Hoe zou jij later het liefst werken: met een vast contract, een contract van bepaalde duur of als zelfstandige? Voor welk type werkgever (multinational, kmo, start-up, overheid…) zou je het liefst werken?',
-    promptFr: 'Type de contrat et d’employeur préférés — avantages et inconvénients.',
+    promptFr: 'Type de contrat et d’employeur préférés - avantages et inconvénients.',
     source: 'Syllabus p. 53-56', useVocab: ['het contract van onbepaalde duur', 'de zelfstandige', 'de multinational', 'de kmo', 'de overheid', 'de werkzekerheid', 'de doorgroeimogelijkheid'],
     phrases: ['Ik zou het liefst met een vast contract werken, omdat …', 'Een voordeel van werken voor … is dat …', 'Een nadeel is dat …', 'Bij … heb je meer/minder … dan bij …', 'Enerzijds …, maar anderzijds …'],
     model: {
@@ -150,7 +150,7 @@ export const ORAL_QUESTIONS: OralQuestion[] = [
   },
   // ---------------------------------------------------------------- DOSSIER 6, points 1-2 (janvier)
   {
-    id: 'o6-voor', dossier: 6, session: 'janvier', theme: 'Vóór de stage – wat verwacht ik?', format: 'spreekbeurt', ...SP,
+    id: 'o6-voor', dossier: 6, session: 'janvier', theme: 'Vóór de stage - wat verwacht ik?', format: 'spreekbeurt', ...SP,
     prompt: 'Stel je stage en je verwachtingen voor (± 2 minuten).',
     promptFr: 'Présente ton stage et tes attentes (mini-gesprek de 2 minutes).',
     subQuestions: ['Waar ga je stage lopen? Stel het bedrijf kort voor.', 'Waarom heb je voor dit bedrijf of deze stage gekozen?', 'Wat verwacht je van je stage?', 'Welke taken zal je krijgen?', 'Over welke kwaliteiten beschik je al?', 'Welke vaardigheden kan je al goed gebruiken?', 'Wat wil je tijdens je stage graag leren of verbeteren?'],
@@ -159,11 +159,11 @@ export const ORAL_QUESTIONS: OralQuestion[] = [
     phrases: ['Ik ga stage lopen bij …', 'Het bedrijf is gevestigd in …', 'Het bedrijf is actief in de … sector.', 'Het bedrijf houdt zich bezig met … / biedt … aan.', 'Ik heb voor dit bedrijf gekozen omdat …', 'Wat mij vooral aanspreekt, is …', 'Ik hoop dat ik … zal leren.', 'Ik denk dat ik vooral … zal moeten doen.', 'Een van mijn sterke punten is …', 'Tijdens mijn stage wil ik graag leren om … te …'],
     model: {
       text: 'Volgend semester ga ik stage lopen bij een bedrijf dat DataSolutions heet. Het bedrijf is gevestigd in Brussel en is actief in de IT-sector. DataSolutions is gespecialiseerd in data-analyse en digitale oplossingen voor bedrijven. Het helpt organisaties om hun gegevens beter te gebruiken en hun werkprocessen te verbeteren. Het is een middelgroot bedrijf met ongeveer 150 werknemers. De belangrijkste klanten zijn banken en verzekeringsmaatschappijen. Ik heb voor dit bedrijf gekozen omdat ik geïnteresseerd ben in technologie en data-analyse. Tijdens mijn stage zal ik samenwerken met business analysts en deelnemen aan verschillende projecten. Ik hoop dat ik mijn kennis in de praktijk kan toepassen en veel ervaring kan opdoen. Ik denk dat ik over verschillende kwaliteiten beschik die belangrijk zijn voor mijn stage. Ten eerste ben ik leergierig en nauwkeurig. Daarnaast kan ik goed samenwerken en luister ik graag naar de ideeën van anderen. Tenslotte wil ik graag mijn communicatieve vaardigheden verder ontwikkelen, vooral in het Nederlands.',
-      notes: ['Texte modèle du cours (DOCX « Voorbeeldtekst – Mijn stagebedrijf ») : remplace DataSolutions par TON entreprise réelle.', 'Suit l’ordre des 7 questions : entreprise → choix → attentes → tâches → qualités → compétences → objectifs.', 'Futur avec zal + infinitif final ; « Ik hoop dat … kan toepassen » (catapulte).', 'Inversion : Ten eerste ben ik…, Daarnaast kan ik…, luister ik…'],
+      notes: ['Texte modèle du cours (DOCX « Voorbeeldtekst - Mijn stagebedrijf ») : remplace DataSolutions par ton entreprise réelle.', 'Suit l’ordre des 7 questions : entreprise → choix → attentes → tâches → qualités → compétences → objectifs.', 'Futur avec zal + infinitif final ; « Ik hoop dat … kan toepassen » (catapulte).', 'Inversion : Ten eerste ben ik…, Daarnaast kan ik…, luister ik…'],
     },
   },
   {
-    id: 'o6-begin', dossier: 6, session: 'janvier', theme: 'Begin van de stage – mijn eerste indrukken', format: 'discussie', ...OV, speakSec: 120,
+    id: 'o6-begin', dossier: 6, session: 'janvier', theme: 'Begin van de stage - mijn eerste indrukken', format: 'discussie', ...OV, speakSec: 120,
     prompt: 'Hoe waren je eerste dagen op je stage? Beschrijf het onthaal, je team, je taken en de werksfeer.',
     promptFr: 'Tes premières impressions de stage (stage-speeddate : comparer avec un autre étudiant).',
     subQuestions: ['Hoe werd je onthaald?', 'Hoe ziet je team eruit en met wie werk je samen?', 'Wat zijn je belangrijkste taken op dit moment?', 'Hoe ziet een typische stagedag eruit?', 'Hoe zou je de werksfeer beschrijven?', 'Wat heeft je tot nu toe het meest verrast?'],
@@ -171,12 +171,12 @@ export const ORAL_QUESTIONS: OralQuestion[] = [
     phrases: ['Dat herken ik. Bij ons …', 'Dat is bij mij helemaal anders, want …', 'Bij ons gaat dat op dezelfde manier.', 'Wat bedoel je precies met …?', 'Wat heeft jou het meest verrast?'],
     model: {
       text: 'Mijn eerste dagen waren intensief maar heel positief. Ik werd goed onthaald door mijn mentor, [naam], die me het bedrijf en de belangrijkste tools heeft voorgesteld. Ik werk in een team van [zes] mensen: twee business analysts, drie ontwikkelaars en een projectleider. Op dit moment bestaat mijn taak vooral uit het documenteren van processen en het voorbereiden van workshops met de gebruikers. Een typische stagedag begint om negen uur met een korte stand-up meeting. Daarna werk ik aan mijn analyses en ’s namiddags heb ik vaak vergaderingen. De werksfeer is ontspannen maar professioneel. Wat mij het meest verrast heeft, is dat ik al snel bij echte klantvergaderingen mocht zijn.',
-      notes: ['Passif : ik werd goed onthaald.', 'Relative avec verbe final : die me … heeft voorgesteld.', '« bestaan uit » + nominalisation (het documenteren van).', 'À personnaliser : remplace les [ ] par ta réalité — ne récite pas un texte inventé.'],
+      notes: ['Passif : ik werd goed onthaald.', 'Relative avec verbe final : die me … heeft voorgesteld.', '« bestaan uit » + nominalisation (het documenteren van).', 'À personnaliser : remplace les [ ] par ta réalité - ne récite pas un texte inventé.'],
     },
   },
   // ---------------------------------------------------------------- DOSSIER 6, points 3-4 (juin)
   {
-    id: 'o6-uitdaging', dossier: 6, session: 'juin', theme: 'Halverwege – een uitdaging uit mijn stage', format: 'spreekbeurt', prepSec: 120, speakSec: 180,
+    id: 'o6-uitdaging', dossier: 6, session: 'juin', theme: 'Halverwege - een uitdaging uit mijn stage', format: 'spreekbeurt', prepSec: 120, speakSec: 180,
     prompt: 'Vertel over één concrete uitdaging uit je stage (2 à 3 minuten): de situatie, het probleem, wat jij gedaan hebt, het resultaat en wat je eruit geleerd hebt.',
     promptFr: 'Raconte un défi concret de ton stage (situation → problème → action → résultat → leçon).',
     subQuestions: ['Welke taken kan je nu al zelfstandig uitvoeren?', 'Wat gaat goed? Wat vind je nog moeilijk?', 'Welke feedback heb je al gekregen en wat heb je dankzij die feedback veranderd?'],
@@ -184,11 +184,11 @@ export const ORAL_QUESTIONS: OralQuestion[] = [
     phrases: ['Eerst …', 'Dan …', 'Vervolgens …', 'Daarna …', 'Tenslotte …', 'Ik heb daaruit geleerd dat …'],
     model: {
       text: 'Halverwege mijn stage kreeg ik een echte uitdaging. De situatie was de volgende: de klantendienst klaagde dat het team te veel tijd verloor met dubbele bestellingen. Mijn manager vroeg me om het probleem te analyseren. Eerst heb ik gesprekken gevoerd met drie medewerkers om het proces te begrijpen. Dan heb ik de data van de laatste zes maanden geanalyseerd. Vervolgens heb ik een schema van het proces gemaakt en ontdekt dat er geen automatische controle was. Daarna heb ik twee oplossingen voorgesteld aan het team. Tenslotte hebben we samen de eenvoudigste oplossing gekozen. Het resultaat was positief: het aantal fouten is met de helft gedaald. Mijn mentor gaf me wel als feedback dat ik mijn presentatie korter moest maken. Ik heb daaruit geleerd dat een goede analyse pas waarde heeft als je ze duidelijk communiceert.',
-      notes: ['Suit exactement les taalfuncties du syllabus (Eerst → Dan → Vervolgens → Daarna → Tenslotte) avec inversion à chaque fois.', 'Structure situatie – probleem – actie – resultaat – les (proche de la méthode STAR).', 'dalen → zijn gedaald ; discours indirect au passé (dat ik … moest maken).'],
+      notes: ['Suit exactement les taalfuncties du syllabus (Eerst → Dan → Vervolgens → Daarna → Tenslotte) avec inversion à chaque fois.', 'Structure situatie - probleem - actie - resultaat - les (proche de la méthode STAR).', 'dalen → zijn gedaald ; discours indirect au passé (dat ik … moest maken).'],
     },
   },
   {
-    id: 'o6-einde', dossier: 6, session: 'juin', theme: 'Einde van de stage – toen en nu', format: 'discussie', prepSec: 90, speakSec: 150,
+    id: 'o6-einde', dossier: 6, session: 'juin', theme: 'Einde van de stage - toen en nu', format: 'discussie', prepSec: 90, speakSec: 150,
     prompt: 'Blik terug op je stage: wat heb je geleerd, welke vaardigheid heb je het meest ontwikkeld en hoe ziet je professionele toekomst eruit?',
     promptFr: 'Bilan de stage : apprentissages, évolution, projet professionnel.',
     subQuestions: ['Waar ben je het meest trots op?', 'Wat heb je over jezelf geleerd?', 'Wat zou je achteraf anders doen?', 'Heeft je stage je beeld van de job van BA veranderd?', 'Zou je later in dit bedrijf, deze sector of deze functie willen werken?', 'Wat is je volgende professionele doel?'],
@@ -255,7 +255,7 @@ export const ORAL_QUESTIONS: OralQuestion[] = [
     source: 'Syllabus p. 94-95', useVocab: ['opbellen', 'de afspraak', 'vastleggen', 'beschikbaar', 'bevestigen'],
     phrases: ['Goedemiddag, met …, business analyst bij …', 'Ik bel u in verband met …', 'Wanneer zou het u passen?', 'Laten we afspreken op … om …', 'Dus we zien elkaar maandag om 14u in lokaal E101, klopt dat?', 'Dank u wel voor uw tijd.'],
     model: {
-      text: '— Goedemiddag, met [naam], business analyst bij [bedrijf]. Spreek ik met mevrouw Janssens?\n— Daar spreekt u mee.\n— Ik bel u in verband met het project rond het nieuwe klantenportaal. Ik zou graag de eerste resultaten van mijn analyse met u bespreken. Wanneer zou het u passen?\n— Deze week is het moeilijk.\n— Dat begrijp ik. Past dinsdag 14 mei om 10 uur voor u?\n— Dinsdag kan ik pas om 14 uur.\n— Prima, laten we dan dinsdag om 14 uur afspreken. Dus we zien elkaar dinsdag om 14 uur in lokaal E101, klopt dat?\n— Dat klopt.\n— Ik stuur u nog een uitnodiging per e-mail. Dank u wel voor uw tijd en nog een prettige dag!',
+      text: '- Goedemiddag, met [naam], business analyst bij [bedrijf]. Spreek ik met mevrouw Janssens?\n- Daar spreekt u mee.\n- Ik bel u in verband met het project rond het nieuwe klantenportaal. Ik zou graag de eerste resultaten van mijn analyse met u bespreken. Wanneer zou het u passen?\n- Deze week is het moeilijk.\n- Dat begrijp ik. Past dinsdag 14 mei om 10 uur voor u?\n- Dinsdag kan ik pas om 14 uur.\n- Prima, laten we dan dinsdag om 14 uur afspreken. Dus we zien elkaar dinsdag om 14 uur in lokaal E101, klopt dat?\n- Dat klopt.\n- Ik stuur u nog een uitnodiging per e-mail. Dank u wel voor uw tijd en nog een prettige dag!',
       notes: ['Registre formel : u, uw, mevrouw.', 'Les 4 étapes de la consigne sont toutes présentes (se présenter → disponibilité → proposition → confirmation).', 'Reformulation de confirmation (« Dus … klopt dat? ») : réflexe du spiekbriefje p. 95.'],
     },
   },
@@ -267,7 +267,7 @@ export const ORAL_QUESTIONS: OralQuestion[] = [
     phrases: ['Er is blijkbaar een misverstand over …', 'Wat wij bedoelen is …', 'Als ik het goed begrijp, dan …', 'Maakt u zich geen zorgen, …', 'Prima, dan is alles duidelijk.'],
   },
   {
-    id: 'o4-vergadering', dossier: 4, session: 'juin', theme: 'Business case – webshop EasyFit', format: 'rollenspel', prepSec: 180, speakSec: 240,
+    id: 'o4-vergadering', dossier: 4, session: 'juin', theme: 'Business case - webshop EasyFit', format: 'rollenspel', prepSec: 180, speakSec: 240,
     prompt: 'Vergadering in groep van 3 (BA, klantendienst, IT): de webshop EasyFit krijgt klachten over late leveringen, foutieve bestellingen en een onduidelijke bestelpagina. Als BA-stagiair presenteer je je analyse van het bestelproces en stel je oplossingen voor.',
     promptFr: 'Réunion : tu présentes ton analyse du processus de commande et proposes des solutions.',
     source: 'Syllabus p. 100-103', useVocab: ['de bestelling', 'de foutieve bestelling', 'het voorraadbeheer', 'het klantenportaal', 'de synchronisatie', 'het validatiesysteem', 'de klanttevredenheid', 'dalen', 'verminderen'],
@@ -337,7 +337,7 @@ export const ORAL_QUESTIONS: OralQuestion[] = [
     phrases: ['Als ik het goed begrijp, is het belangrijkste probleem …', 'Jullie willen vooral …', 'AI zou kunnen helpen om …', 'We moeten wel rekening houden met …', 'Volgens ons is AI hier wel/geen goede oplossing, omdat …', 'Daarom raden we het bedrijf aan om …'],
     model: {
       text: 'Als ik het goed begrijp, is het belangrijkste probleem dat zes medewerkers veel tijd verliezen met dezelfde eenvoudige vragen. Jullie willen vooral klanten sneller helpen en de werkdruk verminderen. Volgens ons is AI hier wel een goede oplossing, maar alleen voor de eenvoudige vragen. Een belangrijk voordeel is dat de chatbot dag en nacht vragen over leveringen en openingsuren kan beantwoorden. Zo hebben de medewerkers meer tijd voor moeilijke problemen. Een mogelijk risico is dat de chatbot verkeerde informatie geeft. Daarom raden we het bedrijf aan om eerst een test van drie maanden te doen en klanten altijd de keuze te geven om met een echte persoon te spreken. Het is ook belangrijk dat we het succes meten, bijvoorbeeld met de klanttevredenheid en de wachttijd.',
-      notes: ['Reprend la structure de conclusion imposée (voordeel – risico – aanbeveling).', 'aanraden om … te + infinitif.', 'Critères mesurables en fin : réflexe BA très apprécié.'],
+      notes: ['Reprend la structure de conclusion imposée (voordeel - risico - aanbeveling).', 'aanraden om … te + infinitif.', 'Critères mesurables en fin de réponse.'],
     },
   },
 ]

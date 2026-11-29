@@ -88,7 +88,7 @@ h1, h2, h3 { font-family: var(--font-sans); font-weight: 600; letter-spacing: -0
 button { cursor: pointer; }
 button:disabled { cursor: not-allowed; opacity: .5; }
 input, select, textarea { font: inherit; color: inherit; }
-.label { font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; font-weight: 600; color: var(--muted); }
+.label { font-size: .82rem; font-weight: 600; color: var(--muted); }
 .no-scrollbar { scrollbar-width: none; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .flip { perspective: 1200px; }

@@ -6,7 +6,7 @@ const f = (id: string, text: string, blanks: string[], explain = '', tr?: string
 
 export const EXERCISE_SETS: ExerciseSet[] = [
   {
-    id: 'd1-vulin', title: 'Dossier 1 · Vul in', dossier: 1, session: 'janvier', source: 'Syllabus p. 19 — corrigé du PPT dossier 1',
+    id: 'd1-vulin', title: 'Dossier 1 · Vul in', dossier: 1, session: 'janvier', source: 'Syllabus p. 19 - corrigé du PPT dossier 1',
     exercises: [
       f('d1v-1', 'Die student ___ in Master1 (niet: “is”).', ['zit'], 'in Master1 zitten = être en Master 1.'),
       f('d1v-2', 'Na zijn ___ in Bedrijfsbeheer koos hij voor een master Business Analyse.', ['bachelor']),
@@ -31,7 +31,7 @@ export const EXERCISE_SETS: ExerciseSet[] = [
     ],
   },
   {
-    id: 'd1-antoniem', title: 'Dossier 1 · Antoniemen', dossier: 1, session: 'janvier', source: 'Syllabus p. 19 — corrigé du PPT dossier 1',
+    id: 'd1-antoniem', title: 'Dossier 1 · Antoniemen', dossier: 1, session: 'janvier', source: 'Syllabus p. 19 - corrigé du PPT dossier 1',
     exercises: [
       f('d1a-1', 'Ik ben voor mijn examen geslaagd >< Ik ben voor mijn examen ___ .', ['gezakt|gebuisd']),
       f('d1a-2', 'Was je gisteren aanwezig? >< Nee, ik was er niet, ik was ___ .', ['afwezig']),
@@ -41,13 +41,13 @@ export const EXERCISE_SETS: ExerciseSet[] = [
     ],
   },
   {
-    id: 'd1-verbind', title: 'Dossier 1 · Verbind (collocations)', dossier: 1, session: 'janvier', source: 'Syllabus p. 20 — corrigé du PPT dossier 1',
+    id: 'd1-verbind', title: 'Dossier 1 · Verbind (collocations)', dossier: 1, session: 'janvier', source: 'Syllabus p. 20 - corrigé du PPT dossier 1',
     exercises: [
       { kind: 'match', id: 'd1m-1', prompt: 'Associe le nom au verbe qui l’accompagne.', explain: 'Corrigé du PPT. « verantwoordelijkheid opnemen » et « gegevens delen » sont aussi des combinaisons courantes en Belgique.', pairs: [['een examen', 'afleggen'], ['een stage', 'lopen'], ['een diploma', 'behalen'], ['gegevens', 'opnemen'], ['een contract', 'ondertekenen'], ['een analyse', 'uitvoeren'], ['een klacht', 'indienen'], ['een traject', 'volgen'], ['verantwoordelijkheid', 'delen'], ['een rapport', 'opstellen']] },
     ],
   },
   {
-    id: 'd1-voorzetsels', title: 'Dossier 1 · Voorzetsels', dossier: 1, session: 'janvier', source: 'Syllabus p. 20 — corrigé du PPT dossier 1',
+    id: 'd1-voorzetsels', title: 'Dossier 1 · Voorzetsels', dossier: 1, session: 'janvier', source: 'Syllabus p. 20 - corrigé du PPT dossier 1',
     exercises: [
       f('d1p-1', 'Ik ben geïnteresseerd ___ marketing en distributie.', ['in']),
       f('d1p-2', 'We hebben veel ervaring ___ het werken met stakeholders.', ['in|met'], 'Le PPT donne « in » ; « ervaring met » est aussi correct.'),
@@ -62,7 +62,7 @@ export const EXERCISE_SETS: ExerciseSet[] = [
     ],
   },
   {
-    id: 'd2-synant', title: 'Dossier 2 · Synoniem of antoniem', dossier: 2, session: 'janvier', source: 'Syllabus p. 45 — corrigé rédigé pour l’app',
+    id: 'd2-synant', title: 'Dossier 2 · Synoniem of antoniem', dossier: 2, session: 'janvier', source: 'Syllabus p. 45 - corrigé rédigé pour l’app',
     exercises: [
       f('d2s-1', 'een vast contract >< ___', ['een tijdelijk contract|een contract van bepaalde duur|tijdelijk contract']),
       f('d2s-3', 'ontslagen worden >< ___', ['aangeworven worden|aangenomen worden']),
@@ -76,7 +76,7 @@ export const EXERCISE_SETS: ExerciseSet[] = [
     ],
   },
   {
-    id: 'd2-vertaal', title: 'Dossier 2 · Vertaal en vul in', dossier: 2, session: 'janvier', source: 'Syllabus p. 45 — corrigé rédigé pour l’app',
+    id: 'd2-vertaal', title: 'Dossier 2 · Vertaal en vul in', dossier: 2, session: 'janvier', source: 'Syllabus p. 45 - corrigé rédigé pour l’app',
     exercises: [
       f('d2t-1', 'Na verschillende gesprekken werd uiteindelijk de beste ___ geselecteerd. (le candidat)', ['kandidaat|sollicitant']),
       f('d2t-2', 'Sinds de geboorte van zijn tweede kind werkt hij ___ om werk en gezin te combineren. (à mi-temps)', ['halftijds']),
@@ -91,7 +91,7 @@ export const EXERCISE_SETS: ExerciseSet[] = [
     ],
   },
   {
-    id: 'd2-afdelingen', title: 'Dossier 2 · Afdelingen van een bedrijf', dossier: 2, session: 'janvier', source: 'Syllabus p. 46 — corrigé rédigé pour l’app',
+    id: 'd2-afdelingen', title: 'Dossier 2 · Afdelingen van een bedrijf', dossier: 2, session: 'janvier', source: 'Syllabus p. 46 - corrigé rédigé pour l’app',
     exercises: [
       { kind: 'match', id: 'd2m-1', prompt: 'Associe chaque responsabilité au bon département.', explain: 'Structure d’une entreprise (p. 46).', pairs: [
         ['infrastructuur, software, support, data en beveiliging', 'IT'], ['opvolging van budget, facturen, betalingen, belastingen', 'Financiën & boekhouding'],
@@ -109,22 +109,22 @@ export const EXERCISE_SETS: ExerciseSet[] = [
     ],
   },
   {
-    id: 'd2-vervoeg', title: 'Dossier 2 · Vervoeg en zet op de juiste plaats', dossier: 2, session: 'janvier', source: 'Syllabus p. 44 — corrigé rédigé pour l’app',
+    id: 'd2-vervoeg', title: 'Dossier 2 · Vervoeg en zet op de juiste plaats', dossier: 2, session: 'janvier', source: 'Syllabus p. 44 - corrigé rédigé pour l’app',
     exercises: [
-      { kind: 'rewrite', id: 'd2c-1', prompt: 'Réécris la phrase (aanwerven – VTT).', source: 'Vorig jaar heeft het bedrijf tien nieuwe werknemers.', answers: ['Vorig jaar heeft het bedrijf tien nieuwe werknemers aangeworven.'], explain: 'Participe aangeworven à la fin.' },
-      { kind: 'rewrite', id: 'd2c-2', prompt: 'Réécris la phrase (ontslaan – OVT).', source: 'Vorig kwartaal hij 10 medewerkers als gevolg van de crisis.', answers: ['Vorig kwartaal ontsloeg hij 10 medewerkers als gevolg van de crisis.', 'Vorig kwartaal ontsloeg hij tien medewerkers als gevolg van de crisis.'], explain: 'Inversion après « Vorig kwartaal » ; ontslaan – ontsloeg.' },
-      { kind: 'rewrite', id: 'd2c-3', prompt: 'Réécris la phrase (ondertekenen – OVT).', source: 'Gisteren hij zijn arbeidsovereenkomst.', answers: ['Gisteren ondertekende hij zijn arbeidsovereenkomst.'], explain: 'Inversion ; onderteken + de.' },
-      { kind: 'rewrite', id: 'd2c-4', prompt: 'Réécris la phrase (aanpassen – OTT).', source: 'Volgend jaar het bedrijf de werkorganisatie.', answers: ['Volgend jaar past het bedrijf de werkorganisatie aan.'], explain: 'Inversion + particule séparée à la fin.' },
-      { kind: 'rewrite', id: 'd2c-5', prompt: 'Réécris la phrase (toenemen – VTT).', source: 'Vorige maand is de werkdruk sterk.', answers: ['Vorige maand is de werkdruk sterk toegenomen.'], explain: 'toenemen → zijn + toegenomen.' },
-      { kind: 'rewrite', id: 'd2c-6', prompt: 'Réécris la phrase (solliciteren – VTT).', source: 'Vorig jaar veel jongeren naar een studentenjob.', answers: ['Vorig jaar hebben veel jongeren naar een studentenjob gesolliciteerd.'], explain: 'hebben (pluriel) en 2e position, participe final.' },
-      { kind: 'rewrite', id: 'd2c-7', prompt: 'Réécris la phrase (verlengen – passief).', source: 'Na de evaluatie het contract van de werknemer.', answers: ['Na de evaluatie werd het contract van de werknemer verlengd.', 'Na de evaluatie wordt het contract van de werknemer verlengd.', 'Na de evaluatie is het contract van de werknemer verlengd.'], explain: 'Passif : worden/werd + participe.' },
-      { kind: 'rewrite', id: 'd2c-8', prompt: 'Réécris la phrase (onderhandelen – OVT).', source: 'Vorige week de werkgever met de vakbond.', answers: ['Vorige week onderhandelde de werkgever met de vakbond.'], explain: 'onderhandel + de ; inversion.' },
-      { kind: 'rewrite', id: 'd2c-9', prompt: 'Réécris la phrase (veranderen – VTT).', source: 'Vorige maand veel werknemers van statuut.', answers: ['Vorige maand zijn veel werknemers van statuut veranderd.'], explain: 'Le sujet change → zijn.' },
-      { kind: 'rewrite', id: 'd2c-10', prompt: 'Réécris la phrase (overtuigen – VTT).', source: 'Ik hem van mijn sterke punten.', answers: ['Ik heb hem van mijn sterke punten overtuigd.'], explain: 'overtuigen : inséparable, pas de ge-.' },
+      { kind: 'rewrite', id: 'd2c-1', prompt: 'Réécris la phrase (aanwerven - VTT).', source: 'Vorig jaar heeft het bedrijf tien nieuwe werknemers.', answers: ['Vorig jaar heeft het bedrijf tien nieuwe werknemers aangeworven.'], explain: 'Participe aangeworven à la fin.' },
+      { kind: 'rewrite', id: 'd2c-2', prompt: 'Réécris la phrase (ontslaan - OVT).', source: 'Vorig kwartaal hij 10 medewerkers als gevolg van de crisis.', answers: ['Vorig kwartaal ontsloeg hij 10 medewerkers als gevolg van de crisis.', 'Vorig kwartaal ontsloeg hij tien medewerkers als gevolg van de crisis.'], explain: 'Inversion après « Vorig kwartaal » ; ontslaan - ontsloeg.' },
+      { kind: 'rewrite', id: 'd2c-3', prompt: 'Réécris la phrase (ondertekenen - OVT).', source: 'Gisteren hij zijn arbeidsovereenkomst.', answers: ['Gisteren ondertekende hij zijn arbeidsovereenkomst.'], explain: 'Inversion ; onderteken + de.' },
+      { kind: 'rewrite', id: 'd2c-4', prompt: 'Réécris la phrase (aanpassen - OTT).', source: 'Volgend jaar het bedrijf de werkorganisatie.', answers: ['Volgend jaar past het bedrijf de werkorganisatie aan.'], explain: 'Inversion + particule séparée à la fin.' },
+      { kind: 'rewrite', id: 'd2c-5', prompt: 'Réécris la phrase (toenemen - VTT).', source: 'Vorige maand is de werkdruk sterk.', answers: ['Vorige maand is de werkdruk sterk toegenomen.'], explain: 'toenemen → zijn + toegenomen.' },
+      { kind: 'rewrite', id: 'd2c-6', prompt: 'Réécris la phrase (solliciteren - VTT).', source: 'Vorig jaar veel jongeren naar een studentenjob.', answers: ['Vorig jaar hebben veel jongeren naar een studentenjob gesolliciteerd.'], explain: 'hebben (pluriel) en 2e position, participe final.' },
+      { kind: 'rewrite', id: 'd2c-7', prompt: 'Réécris la phrase (verlengen - passief).', source: 'Na de evaluatie het contract van de werknemer.', answers: ['Na de evaluatie werd het contract van de werknemer verlengd.', 'Na de evaluatie wordt het contract van de werknemer verlengd.', 'Na de evaluatie is het contract van de werknemer verlengd.'], explain: 'Passif : worden/werd + participe.' },
+      { kind: 'rewrite', id: 'd2c-8', prompt: 'Réécris la phrase (onderhandelen - OVT).', source: 'Vorige week de werkgever met de vakbond.', answers: ['Vorige week onderhandelde de werkgever met de vakbond.'], explain: 'onderhandel + de ; inversion.' },
+      { kind: 'rewrite', id: 'd2c-9', prompt: 'Réécris la phrase (veranderen - VTT).', source: 'Vorige maand veel werknemers van statuut.', answers: ['Vorige maand zijn veel werknemers van statuut veranderd.'], explain: 'Le sujet change → zijn.' },
+      { kind: 'rewrite', id: 'd2c-10', prompt: 'Réécris la phrase (overtuigen - VTT).', source: 'Ik hem van mijn sterke punten.', answers: ['Ik heb hem van mijn sterke punten overtuigd.'], explain: 'overtuigen : inséparable, pas de ge-.' },
     ],
   },
   {
-    id: 'd3-vulin', title: 'Dossier 3 · Vul in met het gepaste woord', dossier: 3, session: 'juin', source: 'Syllabus p. 74 — corrigé rédigé pour l’app',
+    id: 'd3-vulin', title: 'Dossier 3 · Vul in met het gepaste woord', dossier: 3, session: 'juin', source: 'Syllabus p. 74 - corrigé rédigé pour l’app',
     exercises: [
       f('d3v-1', 'Het wordt steeds moeilijker voor Europa om met China te ___ .', ['concurreren']),
       f('d3v-2', 'Als we in ons bedrijf een ___ hebben, dan zetten we die op onze website. We vragen ook dat kandidaten samen met hun cv een ___ opsturen.', ['vacature|vacante betrekking', 'sollicitatiebrief|motivatiebrief']),
@@ -147,7 +147,7 @@ export const EXERCISE_SETS: ExerciseSet[] = [
     ],
   },
   {
-    id: 'd3-combinaties', title: 'Dossier 3 · Welk werkwoord past erbij?', dossier: 3, session: 'juin', source: 'Syllabus p. 75 — corrigé rédigé pour l’app',
+    id: 'd3-combinaties', title: 'Dossier 3 · Welk werkwoord past erbij?', dossier: 3, session: 'juin', source: 'Syllabus p. 75 - corrigé rédigé pour l’app',
     exercises: [
       f('d3w-1', 'carrière ___', ['maken']),
       f('d3w-2', 'ervaring ___', ['opdoen']),
@@ -162,7 +162,7 @@ export const EXERCISE_SETS: ExerciseSet[] = [
     ],
   },
   {
-    id: 'd3-oef', title: 'Dossier 3 · Voorzetsels, antoniemen, vertaling', dossier: 3, session: 'juin', source: 'Syllabus p. 74-75 — corrigé rédigé pour l’app',
+    id: 'd3-oef', title: 'Dossier 3 · Voorzetsels, antoniemen, vertaling', dossier: 3, session: 'juin', source: 'Syllabus p. 74-75 - corrigé rédigé pour l’app',
     exercises: [
       f('d3p-1', '___ welke baan solliciteer je?', ['Naar|naar']),
       f('d3p-2', 'Ik ben verantwoordelijk ___ de boekhouding.', ['voor']),
@@ -185,7 +185,7 @@ export const EXERCISE_SETS: ExerciseSet[] = [
     ],
   },
   {
-    id: 'd5-oef', title: 'Dossier 5 · Partikels en VTT', dossier: 5, session: 'juin', source: 'Syllabus p. 111-112 — corrigé rédigé pour l’app',
+    id: 'd5-oef', title: 'Dossier 5 · Partikels en VTT', dossier: 5, session: 'juin', source: 'Syllabus p. 111-112 - corrigé rédigé pour l’app',
     exercises: [
       f('d5p-1', 'Om te starten moet je de computer eerst ___ zetten en dan ___loggen.', ['aan', 'in']),
       f('d5p-2', 'Na gebruik moet je ___loggen en de computer ___zetten.', ['uit', 'uit']),

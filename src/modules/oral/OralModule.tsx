@@ -46,7 +46,7 @@ function Bank({ questions, onLaunch }: { questions: OralQuestion[]; onLaunch: (i
       </div>
       {ds.filter((d) => !dossier || d.id === dossier).map((d) => (
         <section key={d.id} className="flex flex-col gap-2">
-          <h3 className="label">Dossier {d.id} — {d.nl} <span className="normal-case tracking-normal">({d.fr})</span></h3>
+          <h3 className="label">Dossier {d.id} · {d.nl} <span className="normal-case tracking-normal">({d.fr})</span></h3>
           {d.note && <p className="text-sm text-muted">{d.note}</p>}
           <ul className="flex flex-col gap-2">
             {shown.filter((q) => q.dossier === d.id).map((q) => {
@@ -99,7 +99,7 @@ function Model({ q }: { q: OralQuestion }) {
   if (!q.model) return null
   return (
     <div className="rounded-lg border border-ok-line bg-accent-soft p-4">
-      <p className="label">Réponse modèle (niveau B1-B2) — remplace les [ ] par tes informations réelles</p>
+      <p className="label">Réponse modèle (niveau B1-B2). Remplace les [ ] par tes informations réelles.</p>
       <div className="mt-2 flex flex-col gap-1 leading-relaxed">{q.model.text.split('\n').map((l, k) => <p key={k}>{l}</p>)}</div>
       <p className="label mt-4">Pourquoi cette réponse fonctionne</p>
       <ul className="mt-1 list-disc pl-5 text-sm">{q.model.notes.map((n) => <li key={n}>{n}</li>)}</ul>
@@ -258,7 +258,7 @@ function Simulation({ questions, initialId }: { questions: OralQuestion[]; initi
           <ul className="flex flex-col gap-3">
             {CHECKLIST.map((c) => (
               <li key={c.id} className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-                <span className="min-w-0"><b>{c.nl}</b> <span className="text-sm text-muted">— {c.fr}</span></span>
+                <span className="min-w-0"><b>{c.nl}</b> <span className="text-sm text-muted">: {c.fr}</span></span>
                 <span className="flex shrink-0 gap-1" role="radiogroup" aria-label={c.nl}>
                   {[1, 2, 3].map((n) => (
                     <button key={n} role="radio" aria-checked={scores[c.id] === n} onClick={() => setScores((s) => ({ ...s, [c.id]: n }))}

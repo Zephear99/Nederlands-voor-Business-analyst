@@ -102,7 +102,7 @@ export function Flashcards({ pool }: { pool: VocabEntry[] }) {
 
   const front = dir === 'nl'
     ? <><Term term={card.term} article={card.article} className="font-display text-3xl font-bold sm:text-4xl" />{card.forms && <p className="mt-2 font-mono text-sm text-muted">{card.forms}</p>}</>
-    : <><p className="font-display text-3xl font-bold sm:text-4xl">{card.frMain}</p>{card.kind === 'nom' && <p className="mt-2 text-sm text-muted">nom — pense à l’article</p>}</>
+    : <><p className="font-display text-3xl font-bold sm:text-4xl">{card.frMain}</p>{card.kind === 'nom' && <p className="mt-2 text-sm text-muted">Nom : pense à l’article</p>}</>
   const back = (
     <div className="flex flex-col gap-2">
       {dir === 'nl' ? <p className="font-display text-2xl font-bold">{card.fr}</p> : <Term term={card.term} article={card.article} className="font-display text-2xl font-bold" />}
@@ -344,7 +344,7 @@ export function Cloze({ pool }: { pool: VocabEntry[] }) {
         {res && (
           <div className={cx('mt-4 rounded-lg p-4', res.verdict === 'wrong' ? 'border border-bad-line bg-bad-soft' : 'border border-ok-line bg-ok-soft')} role="status">
             <p className={cx('font-bold', res.verdict === 'wrong' ? 'text-bad' : 'text-ok')}>{res.verdict === 'exact' ? 'Juste' : res.verdict === 'close' ? 'Presque juste' : 'Faux'}</p>
-            <p>Terme : <Term term={q.term} article={q.article} className="font-semibold" /> {q.forms && <span className="font-mono text-sm text-muted">{q.forms}</span>} — {q.fr}</p>
+            <p>Terme : <Term term={q.term} article={q.article} className="font-semibold" /> {q.forms && <span className="font-mono text-sm text-muted">{q.forms}</span>} - {q.fr}</p>
             <Btn ref={nextRef} variant="primary" className="mt-3" onClick={next}>Suivant</Btn>
           </div>
         )}

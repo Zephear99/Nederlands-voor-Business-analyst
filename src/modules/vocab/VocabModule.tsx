@@ -77,7 +77,7 @@ export default function VocabModule() {
       </div>
       <section className="flex flex-col gap-3 rounded-xl border border-line bg-surface p-3 sm:p-4" aria-label="Sélection des dossiers et sous-parties">
         <div className="flex flex-wrap items-baseline justify-between gap-2">
-          <p className="label">Dossiers — un, plusieurs ou tous</p>
+          <p className="label">Dossiers : un, plusieurs ou tous</p>
           <p className="text-sm text-muted"><span className="font-semibold text-ink tabular">{filtered.length}</span> mots · {selectionLabel}</p>
         </div>
         <div className="no-scrollbar -mx-3 flex gap-2 overflow-x-auto px-3 sm:mx-0 sm:flex-wrap sm:px-0">
@@ -92,7 +92,7 @@ export default function VocabModule() {
           <p className="text-sm text-muted">Sélectionne un ou plusieurs dossiers pour choisir leurs sous-parties.</p>
         ) : (
           <div className="flex flex-col gap-2 border-t border-line-soft pt-3">
-            <p className="label">Sous-parties — aucune cochée = tout le dossier</p>
+            <p className="label">Sous-parties (aucune cochée = tout le dossier)</p>
             {f.dossiers.map((id) => (
               <div key={id} className="flex flex-col gap-1.5 sm:flex-row sm:items-start sm:gap-3">
                 <span className="w-10 shrink-0 pt-1 text-sm font-semibold text-accent">D{id}</span>

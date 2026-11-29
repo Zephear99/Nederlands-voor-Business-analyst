@@ -73,7 +73,7 @@ export default function Dashboard({ go }: { go: (r: Route) => void }) {
                   <tr key={d.id} className={cx('border-t border-line', !active && 'opacity-45')}>
                     <td className="px-4 py-3"><span className="font-semibold">D{d.id} · {d.nl}</span><span className="block text-sm text-muted">{d.fr} · {d.pages}</span></td>
                     <td className="px-4 py-3 text-sm">{d.id === 6 ? 'janvier (1-2) · juin (3-4)' : d.session}</td>
-                    <td className="w-48 px-4 py-3">{vt.total ? <><StackBar t={vt} /><span className="tabular text-xs text-muted">{vt.mastered}/{vt.total} maîtrisés</span></> : <span className="text-xs text-muted">{active ? (d.id === 6 ? 'pas de woordenschat' : '—') : 'en juin'}</span>}</td>
+                    <td className="w-48 px-4 py-3">{vt.total ? <><StackBar t={vt} /><span className="tabular text-xs text-muted">{vt.mastered}/{vt.total} maîtrisés</span></> : <span className="text-xs text-muted">{active ? (d.id === 6 ? 'pas de woordenschat' : '-') : 'en juin'}</span>}</td>
                     <td className="w-48 px-4 py-3">{ot.total ? <><StackBar t={ot} /><span className="tabular text-xs text-muted">{ot.mastered}/{ot.total} consignes</span></> : <span className="text-xs text-muted">en juin</span>}</td>
                   </tr>
                 )

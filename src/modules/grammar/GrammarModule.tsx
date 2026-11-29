@@ -203,14 +203,14 @@ export function IrregularDrill() {
             <Field label="Voltooid deelwoord" htmlFor="irr-vd"><input id="irr-vd" className={cx(inputCls, res && (res.vd ? 'border-ok' : 'border-bad'))} value={vals.vd} disabled={!!res} onChange={(e) => setVals({ ...vals, vd: e.target.value })} autoComplete="off" autoCapitalize="off" spellCheck={false} /></Field>
             <Field label="Auxiliaire" htmlFor="irr-aux">
               <select id="irr-aux" className={cx(inputCls, res && (res.aux ? 'border-ok' : 'border-bad'))} value={vals.aux} disabled={!!res} onChange={(e) => setVals({ ...vals, aux: e.target.value })}>
-                <option value="">—</option><option value="hebben">hebben</option><option value="zijn">zijn</option><option value="hebben/zijn">hebben/zijn</option>
+                <option value="">Choisir</option><option value="hebben">hebben</option><option value="zijn">zijn</option><option value="hebben/zijn">hebben/zijn</option>
               </select>
             </Field>
             {!res && <div className="sm:col-span-3"><Btn type="submit" variant="primary">Vérifier</Btn></div>}
           </form>
           {res && (
             <div className={cx('mt-4 rounded-lg p-4', res.ovt && res.vd && res.aux ? 'border border-ok-line bg-ok-soft' : 'border border-bad-line bg-bad-soft')} role="status">
-              <p className="font-semibold">{cur.inf} – {cur.ovt} – {cur.vd} <span className="text-muted">({cur.aux})</span></p>
+              <p className="font-semibold">{cur.inf} - {cur.ovt} - {cur.vd} <span className="text-muted">({cur.aux})</span></p>
               <Btn ref={nextRef} variant="primary" className="mt-3" onClick={next}>Suivant</Btn>
             </div>
           )}

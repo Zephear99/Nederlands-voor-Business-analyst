@@ -212,7 +212,7 @@ EXTRA_SYLLABUS = [
         'schikken = passen | convenir | Volgende vrijdag om 15 uur, schikt het u?',
         'afspreken (sprak af, h. afgesproken) | convenir de, fixer rendez-vous | Laten we dinsdag om 10 uur afspreken.',
     ]),
-    (4, 100, 'Business case – webshop', [
+    (4, 100, 'Business case - webshop', [
         'de bedrijfsleider (-s) | le chef d’entreprise | De bedrijfsleider vraagt hulp van een junior BA.',
         'de levering (-en) | la livraison | Klanten klagen over late leveringen.',
         'het bestelproces (-sen) | le processus de commande | Je analyseert het volledige bestelproces.',
@@ -242,7 +242,7 @@ EXTRA_SYLLABUS = [
         'onderbreken (onderbrak, h. onderbroken) | interrompre | Mag ik je even onderbreken?',
         'zich zorgen maken over | se faire du souci pour | Ik maak me zorgen over mijn privacy.',
     ]),
-    (5, 117, 'Back to the future – apparaten', [
+    (5, 117, 'Back to the future - apparaten', [
         'het apparaat (-raten) = het toestel (-len) | l’appareil | Welke apparaten gebruikten mensen vroeger?',
         'de mp3-speler (-s) | le lecteur MP3 | Vroeger luisterde ik muziek op een mp3-speler.',
         'het fototoestel (-len) | l’appareil photo | Het fototoestel is vervangen door de smartphone.',
