@@ -14,7 +14,7 @@ type Tab = 'liste' | 'flashcards' | 'quiz' | 'trous' | 'dehet' | 'syllabus'
 export interface Filters { dossier: number | 0; theme: string; status: Mastery | 'due' | ''; kind: string; q: string }
 
 export default function VocabModule() {
-  const { state, vocab } = useStore()
+  const { state, vocab, setSettings } = useStore()
   const [tab, setTab] = useState<Tab>('liste')
   const [f, setF] = useState<Filters>({ dossier: 0, theme: '', status: '', kind: '', q: '' })
   const [showFilters, setShowFilters] = useState(false)
@@ -43,11 +43,15 @@ export default function VocabModule() {
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <h2 className="text-2xl font-semibold">Vocabulaire</h2>
-          <p className="text-muted">{sessionVocab.length} termes au programme de {state.session === 'janvier' ? 'janvier' : 'juin (toute l’année)'} · couleurs : <span className="font-semibold text-de">de</span> / <span className="font-semibold text-het">het</span></p>
+          <p className="text-muted">{sessionVocab.length} termes {state.settings.includeComplement ? '(Woordenschat + complément)' : 'des parties « Woordenschat »'} · programme de {state.session === 'janvier' ? 'janvier' : 'juin (toute l’année)'} · <span className="font-semibold text-de">de</span> / <span className="font-semibold text-het">het</span></p>
+          <label className="mt-2 inline-flex items-center gap-2 text-sm text-muted">
+            <input type="checkbox" checked={state.settings.includeComplement} onChange={(e) => setSettings({ includeComplement: e.target.checked })} className="accent-[var(--accent)]" />
+            Ajouter le vocabulaire complémentaire (mots des textes, listes et exercices hors « Woordenschat », taalsteun du dossier 6)
+          </label>
         </div>
       </div>
       <div role="radiogroup" aria-label="Thème (dossier)" className="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0">
-        {[{ id: 0, label: 'Tous les thèmes' }, ...dossiers.map((d) => ({ id: d.id, label: dossierLabel(d, state.session) }))].map((o) => (
+        {[{ id: 0, label: 'Tous les thèmes' }, ...dossiers.map((d) => ({ id: d.id, label: `${dossierLabel(d, state.session)} · ${sessionVocab.filter((v) => v.dossier === d.id).length}` }))].map((o) => (
           <button key={o.id} role="radio" aria-checked={f.dossier === o.id} onClick={() => setF({ ...f, dossier: o.id, theme: '' })}
             className={cx('shrink-0 whitespace-nowrap rounded-full border px-3 py-1 text-sm transition-colors', f.dossier === o.id ? 'border-accent bg-accent text-accent-ink' : 'border-line bg-surface text-muted hover:bg-hover hover:text-ink')}>
             {o.label}
@@ -203,7 +207,7 @@ function VocabList({ list }: { list: VocabEntry[] }) {
             <div className="flex items-start justify-between gap-2">
               <div className="min-w-0">
                 <Term term={v.term} article={v.article} className="font-semibold" />
-                {v.forms && <span className="ml-1 font-mono text-xs text-muted">{v.forms}</span>}
+                {v.forms && <span className="block break-words font-mono text-xs text-muted">{v.forms}</span>}
                 <p>{v.fr}</p>
               </div>
               <MasteryPill m={cardMastery(state.cards[v.id])} />

@@ -5,9 +5,10 @@ import Dashboard, { type Route } from './modules/Dashboard'
 import VocabModule from './modules/vocab/VocabModule'
 import GrammarModule from './modules/grammar/GrammarModule'
 import OralModule from './modules/oral/OralModule'
+import IrregularModule from './modules/IrregularModule'
 import DataModule from './modules/DataModule'
 import type { Session } from './types'
-import { grammarTally, oralTally, vocabTally } from './lib/progress'
+import { grammarTally, irregularTally, oralTally, vocabTally } from './lib/progress'
 
 // ------------------------------------------------------------------ icônes (trait 1.6 px, style sobre)
 const I = ({ children }: { children: ReactNode }) => (
@@ -16,6 +17,7 @@ const I = ({ children }: { children: ReactNode }) => (
 const ICONS: Record<Route, ReactNode> = {
   accueil: <I><path d="M4 11.5 12 5l8 6.5" /><path d="M6 10v9h12v-9" /></I>,
   vocab: <I><rect x="4" y="5" width="16" height="14" rx="1.5" /><path d="M8 9h8M8 13h5" /></I>,
+  verbes: <I><path d="M4 7h10M4 12h7M4 17h10" /><path d="m16 10 4 4-4 4" /></I>,
   grammaire: <I><path d="M5 19V5h9a3 3 0 0 1 0 6H5" /><path d="M5 11h10a4 4 0 0 1 0 8H5" /></I>,
   oral: <I><rect x="9" y="3.5" width="6" height="11" rx="3" /><path d="M6 11a6 6 0 0 0 12 0M12 17v3.5" /></I>,
   donnees: <I><ellipse cx="12" cy="6" rx="7" ry="2.5" /><path d="M5 6v12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V6M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5" /></I>,
@@ -23,8 +25,9 @@ const ICONS: Record<Route, ReactNode> = {
 
 const ROUTES: { id: Route; label: string; short: string }[] = [
   { id: 'accueil', label: 'Tableau de bord', short: 'Accueil' },
-  { id: 'vocab', label: 'Vocabulaire', short: 'Vocabulaire' },
+  { id: 'vocab', label: 'Vocabulaire', short: 'Vocab' },
   { id: 'grammaire', label: 'Grammaire', short: 'Grammaire' },
+  { id: 'verbes', label: 'Verbes irréguliers', short: 'Verbes' },
   { id: 'oral', label: 'Oral', short: 'Oral' },
   { id: 'donnees', label: 'Mes données', short: 'Données' },
 ]
@@ -86,7 +89,7 @@ function SessionSwitch({ value, onChange }: { value: Session; onChange: (s: Sess
 export default function App() {
   const { state, vocab, setSession } = useStore()
   // fil de progression global (mots + fiches + consignes maîtrisés) pour la session choisie
-  const tallies = [vocabTally(vocab, state, state.session), grammarTally(state, state.session), oralTally(state, state.session)]
+  const tallies = [vocabTally(vocab, state, state.session), grammarTally(state, state.session), irregularTally(state, state.session), oralTally(state, state.session)]
   const overall = Math.round((tallies.reduce((a, t) => a + (t.total ? t.mastered / t.total : 0), 0) / tallies.length) * 100)
   const [route, setRoute] = useState<Route>(readHash)
   const [navKey, setNavKey] = useState(0) // cliquer sur un module le ramène à son accueil
@@ -135,16 +138,17 @@ export default function App() {
         {route === 'accueil' && <Dashboard go={go} />}
         {route === 'vocab' && <VocabModule />}
         {route === 'grammaire' && <GrammarModule />}
+        {route === 'verbes' && <IrregularModule />}
         {route === 'oral' && <OralModule />}
         {route === 'donnees' && <DataModule />}
       </main>
 
       {/* navigation basse (mobile) */}
       <nav aria-label="Modules" className="pb-safe fixed inset-x-0 bottom-0 z-20 border-t border-line bg-surface lg:hidden">
-        <div className="gutter grid grid-cols-5">
+        <div className="gutter grid grid-cols-6">
           {ROUTES.map((r) => (
             <button key={r.id} onClick={() => go(r.id)} aria-current={route === r.id ? 'page' : undefined}
-              className={cx('flex flex-col items-center gap-0.5 py-2 text-[0.68rem] font-medium', route === r.id ? 'text-accent' : 'text-muted')}>
+              className={cx('flex flex-col items-center gap-0.5 py-2 text-[0.66rem] font-medium', route === r.id ? 'text-accent' : 'text-muted')}>
               {ICONS[r.id]}
               {r.short}
             </button>

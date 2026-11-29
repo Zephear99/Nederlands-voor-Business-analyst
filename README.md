@@ -53,10 +53,10 @@ Le sélecteur en haut filtre tout le contenu ; le tableau de bord montre la prog
 
 | Fichier | Contenu |
 |---|---|
-| `src/data/vocab.json` | 1 022 termes du syllabus : tableaux « Woordenschat » + vocabulaire des textes, listes et exercices (généré, voir plus bas) |
+| `src/data/vocab.json` | Parties « Woordenschat » des dossiers (D1 84, D2 130, D3 305, D4 92, D5 117 termes) + vocabulaire complémentaire (`source: complement`, masqué par défaut) |
 | `src/data/grammar.ts` | 16 fiches de grammaire + exercices corrigés |
 | `src/data/exerciseSets.ts` | exercices de vocabulaire du syllabus (« Oefeningen bij de woordenschat ») |
-| `src/data/irregular.json` | liste des verbes irréguliers (p. 163-167) + auxiliaire |
+| `src/data/irregular.json` | les 142 verbes irréguliers du syllabus (p. 163-167) + auxiliaire, et 13 composés des dossiers (`extra`) — section « Verbes irréguliers » |
 | `src/data/oral.ts` | banque de questions d’oral, réponses modèles, tournures réflexes, grille d’auto-évaluation |
 | `src/data/course.ts` | dossiers et répartition janvier / juin |
 

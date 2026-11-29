@@ -7,15 +7,15 @@ import { useStore } from '../../lib/store'
 import { topicMastery } from '../../lib/progress'
 import { check, shuffle } from '../../lib/answer'
 import ExerciseRunner from '../../components/ExerciseRunner'
-import { Btn, cx, Field, inputCls, MasteryPill, Rich, Segmented, Tabs } from '../../components/ui'
+import { Btn, cx, Field, inputCls, MasteryPill, Rich, Segmented } from '../../components/ui'
 
 interface Irr { inf: string; ovt: string; vd: string; fr: string; aux: string; extra?: boolean }
-const IRREGULAR = irregularRaw as Irr[]
+const ALL_IRREGULAR = irregularRaw as Irr[]
 
 export default function GrammarModule() {
   const { state } = useStore()
   const [open, setOpen] = useState<string | null>(null)
-  const [tab, setTab] = useState<'fiches' | 'irr'>('fiches')
+  const tab = 'fiches' as 'fiches' | 'irr'
   const topics = GRAMMAR.filter((g) => inSession(g.session, state.session))
   const topic = topics.find((t) => t.id === open)
 
@@ -27,7 +27,7 @@ export default function GrammarModule() {
         <h2 className="text-2xl font-semibold">Grammaire</h2>
         <p className="text-muted">{state.session === 'janvier' ? 'Programme de janvier : vervoeging, zinsbouw, onregelmatige werkwoorden, lidwoorden, pronomen.' : 'Programme de juin : toute la grammaire de l’année, négation et adjectif compris.'}</p>
       </div>
-      <Tabs label="Section" value={tab} onChange={setTab} options={[{ value: 'fiches', label: 'Fiches & exercices' }, { value: 'irr', label: `Verbes irréguliers (${IRREGULAR.length})` }]} />
+      <p className="text-sm text-muted">Les verbes irréguliers ont leur propre section (menu « Verbes irréguliers »).</p>
       {tab === 'fiches' ? (
         <div className="flex flex-col gap-6">
           {(['janvier', 'juin'] as const).filter((s) => topics.some((t) => t.session === s)).map((s) => (
@@ -115,7 +115,9 @@ function BlockView({ b }: { b: Block }) {
 // ------------------------------------------------------------------ verbes irréguliers
 const variants = (s: string) => s.split(/[,/]/).map((x) => x.trim()).filter(Boolean)
 
-function IrregularDrill() {
+export function IrregularDrill() {
+  const [withExtra, setWithExtra] = useState(false)
+  const IRREGULAR = useMemo(() => ALL_IRREGULAR.filter((v) => withExtra || !v.extra), [withExtra])
   const { state, recordExercise } = useStore()
   const [view, setView] = useState<'drill' | 'liste'>('drill')
   const [q, setQ] = useState('')
@@ -148,13 +150,19 @@ function IrregularDrill() {
   }
   const next = () => { setRes(null); setVals({ ovt: '', vd: '', aux: '' }); setI((n) => n + 1) }
 
-  const list = useMemo(() => IRREGULAR.filter((v) => !q || `${v.inf} ${v.ovt} ${v.vd} ${v.fr}`.toLowerCase().includes(q.toLowerCase())), [q])
+  const list = useMemo(() => IRREGULAR.filter((v) => !q || `${v.inf} ${v.ovt} ${v.vd} ${v.fr}`.toLowerCase().includes(q.toLowerCase())), [q, IRREGULAR])
 
   return (
     <div className="flex flex-col gap-4">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <Segmented label="Vue" value={view} onChange={setView} options={[{ value: 'drill', label: 'Drill' }, { value: 'liste', label: 'Liste du syllabus' }]} />
         <p className="tabular text-sm text-muted">{okCount} / {IRREGULAR.length} maîtrisés · {errors.length} à revoir</p>
+      </div>
+      <div className="-mt-2">
+        <label className="inline-flex items-center gap-2 text-sm text-muted">
+          <input type="checkbox" checked={withExtra} onChange={(e) => setWithExtra(e.target.checked)} className="accent-[var(--accent)]" />
+          Ajouter les {ALL_IRREGULAR.filter((v) => v.extra).length} verbes composés rencontrés dans les dossiers (ontslaan, toenemen, aanwerven…)
+        </label>
       </div>
       {view === 'liste' ? (
         <>

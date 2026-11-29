@@ -44,4 +44,17 @@ export function oralTally(st: AppState, s: Session, strict = false, dossier?: nu
   return t
 }
 
+import irregular from '../data/irregular.json'
+/** Verbes irréguliers de la liste du syllabus (programme de janvier, donc aussi de juin). */
+export function irregularTally(st: AppState, s: Session, strict = false): Tally {
+  const t = empty()
+  if (strict && s === 'juin') return t
+  for (const v of irregular as { inf: string; extra?: boolean }[]) {
+    if (v.extra) continue
+    const r = st.exercises['irr-' + v.inf]
+    add(t, !r ? 'new' : r.ok ? 'mastered' : 'review')
+  }
+  return t
+}
+
 export const pct = (t: Tally) => (t.total ? Math.round((t.mastered / t.total) * 100) : 0)

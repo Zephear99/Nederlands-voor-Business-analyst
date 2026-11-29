@@ -1,11 +1,11 @@
 import type { Session } from '../types'
 import { DOSSIERS, EXAMS, inSession } from '../data/course'
 import { useStore } from '../lib/store'
-import { grammarTally, oralTally, pct, vocabTally, type Tally } from '../lib/progress'
+import { grammarTally, irregularTally, oralTally, pct, vocabTally, type Tally } from '../lib/progress'
 import { isDue } from '../lib/srs'
 import { Btn, cx, StackBar, TallyLegend } from '../components/ui'
 
-export type Route = 'accueil' | 'vocab' | 'grammaire' | 'oral' | 'donnees'
+export type Route = 'accueil' | 'vocab' | 'grammaire' | 'verbes' | 'oral' | 'donnees'
 
 export default function Dashboard({ go }: { go: (r: Route) => void }) {
   const { state, vocab } = useStore()
@@ -17,6 +17,7 @@ export default function Dashboard({ go }: { go: (r: Route) => void }) {
   const skills: { key: Route; label: string; sub: string; tally: (x: Session, strict?: boolean) => Tally }[] = [
     { key: 'vocab', label: 'Vocabulaire', sub: 'mots', tally: (x, strict) => vocabTally(vocab, state, x, strict) },
     { key: 'grammaire', label: 'Grammaire', sub: 'fiches', tally: (x, strict) => grammarTally(state, x, strict) },
+    { key: 'verbes', label: 'Verbes irréguliers', sub: 'verbes', tally: (x, strict) => irregularTally(state, x, strict) },
     { key: 'oral', label: 'Oral', sub: 'consignes', tally: (x, strict) => oralTally(state, x, strict) },
   ]
 
@@ -44,7 +45,7 @@ export default function Dashboard({ go }: { go: (r: Route) => void }) {
 
       <section className="flex flex-col gap-3">
         <h3 className="font-display text-xl font-bold">Progression par compétence</h3>
-        <div className="grid gap-3 md:grid-cols-3">
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {skills.map((k) => {
             const cur = k.tally(s)
             return (
@@ -78,7 +79,7 @@ export default function Dashboard({ go }: { go: (r: Route) => void }) {
                   <tr key={d.id} className={cx('border-t border-line', !active && 'opacity-45')}>
                     <td className="px-4 py-3"><span className="font-semibold">D{d.id} · {d.nl}</span><span className="block text-sm text-muted">{d.fr} · {d.pages}</span></td>
                     <td className="px-4 py-3 text-sm">{d.id === 6 ? 'janvier (1-2) · juin (3-4)' : d.session}</td>
-                    <td className="w-48 px-4 py-3">{vt.total ? <><StackBar t={vt} /><span className="tabular text-xs text-muted">{vt.mastered}/{vt.total} maîtrisés</span></> : <span className="text-xs text-muted">en juin</span>}</td>
+                    <td className="w-48 px-4 py-3">{vt.total ? <><StackBar t={vt} /><span className="tabular text-xs text-muted">{vt.mastered}/{vt.total} maîtrisés</span></> : <span className="text-xs text-muted">{active ? (d.id === 6 ? 'pas de woordenschat' : '—') : 'en juin'}</span>}</td>
                     <td className="w-48 px-4 py-3">{ot.total ? <><StackBar t={ot} /><span className="tabular text-xs text-muted">{ot.mastered}/{ot.total} consignes</span></> : <span className="text-xs text-muted">en juin</span>}</td>
                   </tr>
                 )

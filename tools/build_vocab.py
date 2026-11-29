@@ -219,7 +219,7 @@ for d, page, theme, rows in EXTRA_SYLLABUS:
         nl, fr, ex = [x.strip() for x in row.split(' | ')]
         if _key(nl) in _seen: continue
         _seen.add(_key(nl))
-        entries.append({'nl': nl, 'fr': fr, 'ex': ex, 'dossier': d, 'page': page, 'theme': theme})
+        entries.append({'nl': nl, 'fr': fr, 'ex': ex, 'dossier': d, 'page': page, 'theme': theme, 'complement': True})
 
 # ---------------------------------------------------------------- parsing des champs
 SEP = re.compile(r'\s+(=|><|≈|≠)\s+')
@@ -342,7 +342,16 @@ for r in entries:
         'theme': r.get('theme', '') or 'Woordenlijst van het dossier', 'nl': r['nl'], 'term': term, 'article': article, 'forms': forms,
         'synonyms': syns, 'antonyms': ants, 'kind': k, 'fr': fr, 'frMain': frmain or fr,
         'example': r['ex'], 'cloze': cl, 'accept': cands, 'collocations': [],
+        # woordenschat = listes « Woordenschat » des dossiers ; complement = vocabulaire des textes/exercices (D6 : taalsteun)
+        'source': 'complement' if (r.get('complement') or r['dossier'] == 6) else 'woordenschat',
     })
+
+_dups = set(); _clean = []
+for v in out:
+    k = (v['dossier'], v['source'], norm(v['term']))
+    if k in _dups: continue
+    _dups.add(k); _clean.append(v)
+out = _clean
 
 # collocations : expressions/verbes du même dossier qui contiennent le nom
 by_d = {}
@@ -380,4 +389,4 @@ for v in out:
 
 json.dump(out, open(os.path.join(ROOT, 'src', 'data', 'vocab.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 from collections import Counter
-print(len(out), Counter(v['dossier'] for v in out), Counter(v['kind'] for v in out), 'cloze:', sum(1 for v in out if v['cloze']))
+print(len(out), Counter((v['dossier'], v['source']) for v in out), Counter(v['kind'] for v in out), 'cloze:', sum(1 for v in out if v['cloze']))

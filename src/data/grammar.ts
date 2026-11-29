@@ -246,9 +246,9 @@ export const GRAMMAR: GrammarTopic[] = [
     title: 'De onregelmatige werkwoorden',
     titleFr: 'Les verbes irréguliers',
     session: 'janvier',
-    source: 'Addendum p. 163-167 (liste à étudier) — entraînement dédié dans l’onglet « Verbes irréguliers »',
+    source: 'Addendum p. 163-167 (liste à étudier) — entraînement dédié dans la section « Verbes irréguliers » du menu',
     summary: [
-      { t: 'p', text: 'Liste complète du syllabus (≈150 verbes) dans l’onglet **Verbes irréguliers** : drill infinitif → OVT → participe → auxiliaire, avec répétition espacée.' },
+      { t: 'p', text: 'Liste complète du syllabus (142 verbes) dans la section **Verbes irréguliers** du menu : drill infinitif → OVT → participe → auxiliaire, avec répétition espacée.' },
       { t: 'table', head: ['Infinitif', 'OVT', 'VD', 'aux.', 'FR'], rows: [
         ['beginnen', 'begon', 'begonnen', 'zijn', 'commencer'],
         ['blijven', 'bleef', 'gebleven', 'zijn', 'rester'],

@@ -22,6 +22,7 @@ export interface VocabEntry {
   accept: string[] // formes acceptées dans les phrases à trous
   collocations: string[]
   custom?: boolean // ajouté par l'utilisateur
+  source?: 'woordenschat' | 'complement' // liste « Woordenschat » du dossier, ou vocabulaire complémentaire des textes
 }
 
 // ------------------------------------------------------------------ exercices (grammaire + vocabulaire du syllabus)
@@ -113,5 +114,5 @@ export interface AppState {
   customVocab: VocabEntry[]
   editedVocab: Record<string, Partial<VocabEntry>>
   hiddenVocab: string[]
-  settings: { requireArticle: boolean; prepSec: number; speakSec: number }
+  settings: { requireArticle: boolean; prepSec: number; speakSec: number; includeComplement: boolean }
 }

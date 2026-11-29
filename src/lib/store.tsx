@@ -15,7 +15,7 @@ const DEFAULT: AppState = {
   customVocab: [],
   editedVocab: {},
   hiddenVocab: [],
-  settings: { requireArticle: true, prepSec: 120, speakSec: 120 },
+  settings: { requireArticle: true, prepSec: 120, speakSec: 120, includeComplement: false },
 }
 
 function load(): AppState {
@@ -62,9 +62,10 @@ export function StoreProvider({ children }: { children: ReactNode }) {
 
   const vocab = useMemo(() => {
     const hidden = new Set(state.hiddenVocab)
-    const base = BASE_VOCAB.filter((v) => !hidden.has(v.id)).map((v) => (state.editedVocab[v.id] ? { ...v, ...state.editedVocab[v.id] } : v))
+    // par défaut : uniquement les listes « Woordenschat » des dossiers
+    const base = BASE_VOCAB.filter((v) => !hidden.has(v.id) && (state.settings.includeComplement || v.source !== 'complement')).map((v) => (state.editedVocab[v.id] ? { ...v, ...state.editedVocab[v.id] } : v))
     return [...base, ...state.customVocab.filter((v) => !hidden.has(v.id))]
-  }, [state.hiddenVocab, state.editedVocab, state.customVocab])
+  }, [state.hiddenVocab, state.editedVocab, state.customVocab, state.settings.includeComplement])
 
   const setSession = useCallback((s: Session) => setState((p) => ({ ...p, session: s })), [])
   const grade = useCallback((id: string, g: Grade) => setState((p) => ({ ...p, cards: { ...p.cards, [id]: gradeCard(p.cards[id] as CardState | undefined, g) } })), [])

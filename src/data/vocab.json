@@ -23,7 +23,8 @@
 "hogescholen",
 "hogeschool"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-het-keuzevak",
@@ -49,7 +50,8 @@
 "keuzevak",
 "keuzevakken"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-opleiding",
@@ -74,7 +76,8 @@
 "accept": [
 "opleiding"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-aanvullende-opleiding",
@@ -97,7 +100,8 @@
 "aanvullende",
 "opleiding"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-duale-opleiding",
@@ -127,7 +131,8 @@
 "leren",
 "opleiding"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-herinnering",
@@ -153,7 +158,8 @@
 "herinnering",
 "herinneringen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-het-geheugen",
@@ -178,7 +184,8 @@
 "accept": [
 "geheugen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-zich-herinneren",
@@ -206,7 +213,8 @@
 "herinnerden",
 "herinneren"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-onthouden",
@@ -233,7 +241,8 @@
 "onthielden",
 "onthouden"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-vergeten",
@@ -260,7 +269,8 @@
 "vergaten",
 "vergeten"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-geinteresseerd-zijn-in",
@@ -290,7 +300,8 @@
 "hebben",
 "interesse"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-het-schema",
@@ -316,7 +327,8 @@
 "schema",
 "schema’s"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-moeilijkheid",
@@ -345,7 +357,8 @@
 "heden",
 "moeilijkheid"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-het-traject",
@@ -373,7 +386,8 @@
 ],
 "collocations": [
 "een traject volgen"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d1-het-vak",
@@ -399,7 +413,8 @@
 "vak",
 "vakken"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-leraar",
@@ -426,7 +441,8 @@
 "leraars",
 "leraren"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-beslissen",
@@ -454,7 +470,8 @@
 "besliste",
 "beslisten"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-kiezen",
@@ -482,7 +499,8 @@
 "koos",
 "kozen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-studie",
@@ -508,7 +526,8 @@
 "studie",
 "studies"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-getuigenis",
@@ -534,7 +553,8 @@
 "getuigenis",
 "getuigenissen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-verantwoordelijkheid",
@@ -564,7 +584,8 @@
 "verantwoordelijk zijn voor",
 "verantwoordelijkheid delen",
 "verantwoordelijkheid opnemen"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d1-iets-in-kaart-brengen",
@@ -593,7 +614,8 @@
 "gebracht",
 "kaart"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-belanghebbende",
@@ -619,7 +641,8 @@
 "belanghebbende",
 "belanghebbenden"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-wens",
@@ -645,7 +668,8 @@
 "wens",
 "wensen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-eis",
@@ -671,7 +695,8 @@
 "eis",
 "eisen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-het-proces",
@@ -697,7 +722,8 @@
 "proces",
 "processen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-analyseren",
@@ -721,7 +747,8 @@
 "analyseren",
 "geanalyseerd"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-oplossing",
@@ -749,7 +776,8 @@
 ],
 "collocations": [
 "een oplossing voorstellen"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-specificatie",
@@ -775,7 +803,8 @@
 "specificatie",
 "specificaties"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-competentie",
@@ -801,7 +830,8 @@
 "competentie",
 "competenties"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-vaardigheid",
@@ -827,7 +857,8 @@
 "vaardigheden",
 "vaardigheid"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-kritisch-nadenken",
@@ -856,7 +887,8 @@
 "nadenken",
 "nagedacht"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-presenteren",
@@ -883,7 +915,8 @@
 "presenteerde",
 "presenteren"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-samenwerken",
@@ -911,7 +944,8 @@
 "samenwerken",
 "werkte"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-kennis",
@@ -937,7 +971,8 @@
 "geen",
 "kennis"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-analyse",
@@ -965,37 +1000,8 @@
 ],
 "collocations": [
 "een analyse uitvoeren"
-]
-},
-{
-"id": "d1-de-verantwoordelijkheid-2",
-"dossier": 1,
-"session": "janvier",
-"page": 15,
-"theme": "Woordenlijst van het dossier",
-"nl": "de verantwoordelijkheid (verantwoordelijkheden)",
-"term": "de verantwoordelijkheid",
-"article": "de",
-"forms": "(verantwoordelijkheden)",
-"synonyms": [],
-"antonyms": [],
-"kind": "nom",
-"fr": "responsabilité",
-"frMain": "responsabilité",
-"example": "Hij draagt verantwoordelijkheid voor het project.",
-"cloze": {
-"text": "Hij draagt v___ voor het project.",
-"answer": "verantwoordelijkheid"
-},
-"accept": [
-"verantwoordelijkheden",
-"verantwoordelijkheid"
 ],
-"collocations": [
-"verantwoordelijk zijn voor",
-"verantwoordelijkheid delen",
-"verantwoordelijkheid opnemen"
-]
+"source": "woordenschat"
 },
 {
 "id": "d1-de-gegevens",
@@ -1025,7 +1031,8 @@
 "gegevens analyseren",
 "gegevens opnemen",
 "gegevens verzamelen"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d1-structureren",
@@ -1049,7 +1056,8 @@
 "structureerde",
 "structureren"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-het-inzicht",
@@ -1075,7 +1083,8 @@
 "inzicht",
 "inzichten"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-programmeertaal",
@@ -1101,7 +1110,8 @@
 "programmeertaal",
 "programmeertalen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-statistiek",
@@ -1127,7 +1137,8 @@
 "statistiek",
 "statistieken"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-gebruiker",
@@ -1153,7 +1164,8 @@
 "gebruiker",
 "gebruikers"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-delen",
@@ -1180,7 +1192,8 @@
 "delen",
 "gedeeld"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-toepassen",
@@ -1208,7 +1221,8 @@
 "toegepast",
 "toepassen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-afdeling",
@@ -1234,7 +1248,8 @@
 "afdeling",
 "afdelingen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-samenwerking",
@@ -1260,7 +1275,8 @@
 "samenwerking",
 "samenwerkingen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-communicatie",
@@ -1286,7 +1302,8 @@
 "communicatie",
 "communicaties"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-leiding",
@@ -1314,7 +1331,8 @@
 ],
 "collocations": [
 "onder leiding staan van"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-klant",
@@ -1340,7 +1358,8 @@
 "klant",
 "klanten"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-klacht",
@@ -1368,7 +1387,8 @@
 ],
 "collocations": [
 "een klacht indienen"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d1-het-contract",
@@ -1397,7 +1417,8 @@
 "collocations": [
 "een contract ondertekenen",
 "een contract verlengen"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-wetgeving",
@@ -1423,7 +1444,8 @@
 "wetgeving",
 "wetgevingen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-productie",
@@ -1449,7 +1471,8 @@
 "productie",
 "producties"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-aankoop",
@@ -1475,7 +1498,8 @@
 "aankoop",
 "aankopen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-voorraad",
@@ -1501,7 +1525,8 @@
 "voorraad",
 "voorraden"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-het-transport",
@@ -1527,7 +1552,8 @@
 "transport",
 "transporten"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-distributie",
@@ -1553,7 +1579,8 @@
 "distributie",
 "distributies"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-reclame",
@@ -1579,7 +1606,8 @@
 "reclame",
 "reclames"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-het-merk",
@@ -1605,7 +1633,8 @@
 "merk",
 "merken"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-onderhandeling",
@@ -1631,7 +1660,8 @@
 "onderhandeling",
 "onderhandelingen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-verkoop",
@@ -1657,7 +1687,8 @@
 "verkoop",
 "verkopen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-rekrutering",
@@ -1683,7 +1714,8 @@
 "rekrutering",
 "rekruteringsprocessen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-het-welzijn",
@@ -1709,7 +1741,8 @@
 "geen",
 "welzijn"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-stakeholder",
@@ -1735,7 +1768,8 @@
 "stakeholder",
 "stakeholders"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-verwachting",
@@ -1761,7 +1795,8 @@
 "verwachting",
 "verwachtingen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-nood",
@@ -1789,7 +1824,8 @@
 ],
 "collocations": [
 "nood hebben aan"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-behoefte",
@@ -1818,7 +1854,8 @@
 "collocations": [
 "behoefte hebben aan",
 "behoeften in kaart brengen"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d1-afhankelijk-zijn-van",
@@ -1846,7 +1883,8 @@
 "waren",
 "was"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-het-gebruiksgemak",
@@ -1872,7 +1910,8 @@
 "gebruiksgemak",
 "geen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-waarde",
@@ -1901,7 +1940,8 @@
 ],
 "collocations": [
 "waarde creëren"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d1-verbeteren",
@@ -1928,7 +1968,8 @@
 "verbeterde",
 "verbeteren"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-opzoeken",
@@ -1955,7 +1996,8 @@
 "opzoeken",
 "zocht"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-stage",
@@ -1986,7 +2028,8 @@
 "stage lopen / stage doen bij",
 "stage lopen bij",
 "stage lopen bij een bedrijf"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d1-stage-lopen-bij-een-bedrijf",
@@ -2015,7 +2058,8 @@
 "lopen",
 "stage"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-een-examen-afleggen",
@@ -2044,7 +2088,8 @@
 "heeft",
 "legde"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-slagen-voor-een-examen",
@@ -2083,35 +2128,8 @@
 "zakken",
 "zakte"
 ],
-"collocations": []
-},
-{
-"id": "d1-de-afdeling-2",
-"dossier": 1,
-"session": "janvier",
-"page": 18,
-"theme": "Woordenlijst van het dossier",
-"nl": "de afdeling (-en) = het departement (-en)",
-"term": "de afdeling",
-"article": "de",
-"forms": "(-en)",
-"synonyms": [
-"het departement (-en)"
-],
-"antonyms": [],
-"kind": "nom",
-"fr": "le département",
-"frMain": "le département",
-"example": "Er werken 30 mensen op de afdeling Talen van onze hogeschool.",
-"cloze": {
-"text": "Er werken 30 mensen op de a___ Talen van onze hogeschool.",
-"answer": "afdeling"
-},
-"accept": [
-"afdeling",
-"departement"
-],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-een-jaar-overdoen",
@@ -2158,7 +2176,8 @@
 "studententaal",
 "zat"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-vrijstelling",
@@ -2183,7 +2202,8 @@
 "accept": [
 "vrijstelling"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-deliberatie",
@@ -2208,7 +2228,8 @@
 "accept": [
 "deliberatie"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-proclamatie",
@@ -2233,7 +2254,8 @@
 "accept": [
 "proclamatie"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-afstuderen",
@@ -2260,7 +2282,8 @@
 "afstuderen",
 "studeerde"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-het-diploma",
@@ -2287,7 +2310,8 @@
 ],
 "collocations": [
 "een diploma behalen"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d1-een-diploma-behalen",
@@ -2312,7 +2336,8 @@
 "behalen",
 "diploma"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d1-de-diploma-uitreiking",
@@ -2337,7 +2362,8 @@
 "accept": [
 "diploma-uitreiking"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-arbeidsmarkt",
@@ -2362,7 +2388,8 @@
 "accept": [
 "arbeidsmarkt"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-werkgever",
@@ -2387,7 +2414,8 @@
 "accept": [
 "werkgever"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-werknemer",
@@ -2412,7 +2440,8 @@
 "accept": [
 "werknemer"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-jobstudent",
@@ -2437,7 +2466,8 @@
 "accept": [
 "jobstudent"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-medewerker",
@@ -2462,7 +2492,8 @@
 "accept": [
 "medewerker"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-hoogopgeleide",
@@ -2487,7 +2518,8 @@
 "accept": [
 "hoogopgeleide"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-laagopgeleide",
@@ -2512,7 +2544,8 @@
 "accept": [
 "laagopgeleide"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-studentenjob",
@@ -2537,7 +2570,8 @@
 "accept": [
 "studentenjob"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-opleiding",
@@ -2562,7 +2596,8 @@
 "accept": [
 "opleiding"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-referentie",
@@ -2587,7 +2622,8 @@
 "accept": [
 "referentie"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-solliciteren",
@@ -2614,7 +2650,8 @@
 "solliciteerde",
 "solliciteren"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-het-sollicitatiegesprek",
@@ -2640,7 +2677,8 @@
 "ken",
 "sollicitatiegesprek"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-sollicitant",
@@ -2669,7 +2707,8 @@
 "kandidaat",
 "sollicitant"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-vacature",
@@ -2694,7 +2733,8 @@
 "accept": [
 "vacature"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-motivatiebrief",
@@ -2720,7 +2760,8 @@
 "motivatiebrief",
 "ven"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-aanwervingsprocedure",
@@ -2745,7 +2786,8 @@
 "accept": [
 "aanwervingsprocedure"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-selectie",
@@ -2770,7 +2812,8 @@
 "accept": [
 "selectie"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-het-evaluatiegesprek",
@@ -2796,7 +2839,8 @@
 "evaluatiegesprek",
 "ken"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-proefperiode",
@@ -2821,7 +2865,8 @@
 "accept": [
 "proefperiode"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-aanwerving",
@@ -2846,7 +2891,8 @@
 "accept": [
 "aanwerving"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-aanwerven",
@@ -2874,7 +2920,8 @@
 "wierf",
 "wierven"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-afwijzing",
@@ -2899,7 +2946,8 @@
 "accept": [
 "afwijzing"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-afwijzen",
@@ -2927,7 +2975,8 @@
 "wees",
 "wezen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-jobbeurs",
@@ -2953,7 +3002,8 @@
 "beurzen",
 "jobbeurs"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-functiebeschrijving",
@@ -2978,7 +3028,8 @@
 "accept": [
 "functiebeschrijving"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-het-takenpakket",
@@ -3004,7 +3055,8 @@
 "takenpakket",
 "ten"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-jobinhoud",
@@ -3029,7 +3081,8 @@
 "accept": [
 "jobinhoud"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-vaardigheid",
@@ -3058,7 +3111,8 @@
 "heden",
 "vaardigheid"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-beroepskeuze",
@@ -3083,7 +3137,8 @@
 "accept": [
 "beroepskeuze"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-motivatie",
@@ -3108,7 +3163,8 @@
 "accept": [
 "motivatie"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-inzet",
@@ -3133,7 +3189,8 @@
 "accept": [
 "inzet"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-ervaring",
@@ -3161,7 +3218,8 @@
 "collocations": [
 "ervaring opdoen",
 "ervaring opdoen met"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-werkervaring",
@@ -3186,7 +3244,8 @@
 "accept": [
 "werkervaring"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-vrijwilliger",
@@ -3211,7 +3270,8 @@
 "accept": [
 "vrijwilliger"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-het-sterke-punt",
@@ -3240,7 +3300,8 @@
 "sterke",
 "zwakke"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-overtuigen",
@@ -3267,7 +3328,8 @@
 "overtuigde",
 "overtuigen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-soft-skill",
@@ -3296,7 +3358,8 @@
 "skill",
 "soft"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-digitale-vaardigheid",
@@ -3323,7 +3386,8 @@
 "heden",
 "vaardigheid"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-communicatie",
@@ -3348,7 +3412,8 @@
 "accept": [
 "communicatie"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-stressbestendig",
@@ -3373,7 +3438,8 @@
 "accept": [
 "stressbestendig"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-georganiseerd",
@@ -3398,7 +3464,8 @@
 "accept": [
 "georganiseerd"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-verantwoordelijk",
@@ -3423,7 +3490,8 @@
 "accept": [
 "verantwoordelijk"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-stipt",
@@ -3451,7 +3519,8 @@
 "punctueel",
 "stipt"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-betrouwbaar",
@@ -3476,7 +3545,8 @@
 "accept": [
 "betrouwbaar"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-klantvriendelijk",
@@ -3501,7 +3571,8 @@
 "accept": [
 "klantvriendelijk"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-nieuwsgierigheid",
@@ -3526,7 +3597,8 @@
 "accept": [
 "nieuwsgierigheid"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-voorbereid",
@@ -3551,7 +3623,8 @@
 "accept": [
 "voorbereid"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-beschikbaar",
@@ -3576,7 +3649,8 @@
 "accept": [
 "beschikbaar"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-initiatief-tonen",
@@ -3602,7 +3676,8 @@
 "initiatief",
 "tonen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-het-teamwork",
@@ -3627,7 +3702,8 @@
 "accept": [
 "teamwork"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-creativiteit",
@@ -3652,7 +3728,8 @@
 "accept": [
 "creativiteit"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-flexibiliteit",
@@ -3677,7 +3754,8 @@
 "accept": [
 "flexibiliteit"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-een-luisterend-oor-bieden",
@@ -3707,7 +3785,8 @@
 "luisterend",
 "oor"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-het-timemanagement",
@@ -3732,7 +3811,8 @@
 "accept": [
 "timemanagement"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-vindingrijk",
@@ -3757,7 +3837,8 @@
 "accept": [
 "vindingrijk"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-het-aanpassingsvermogen",
@@ -3782,7 +3863,8 @@
 "accept": [
 "aanpassingsvermogen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-bijverdienen",
@@ -3809,7 +3891,8 @@
 "bijverdienen",
 "verdiende"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-druk",
@@ -3837,7 +3920,8 @@
 "collocations": [
 "onder druk werken",
 "onder druk zetten"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d2-het-statuut",
@@ -3863,7 +3947,8 @@
 "statuut",
 "tuten"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-studieprestatie",
@@ -3888,7 +3973,8 @@
 "accept": [
 "studieprestatie"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-afwisseling",
@@ -3913,7 +3999,8 @@
 "accept": [
 "afwisseling"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-het-beleid",
@@ -3938,7 +4025,8 @@
 "accept": [
 "beleid"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-het-beheer",
@@ -3963,7 +4051,8 @@
 "accept": [
 "beheer"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-afdeling",
@@ -3988,7 +4077,8 @@
 "accept": [
 "afdeling"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-functie",
@@ -4015,7 +4105,8 @@
 ],
 "collocations": [
 "een functie vervullen"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-zelfstandige",
@@ -4042,7 +4133,8 @@
 ],
 "collocations": [
 "zich als zelfstandige vestigen"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-collega",
@@ -4067,7 +4159,8 @@
 "accept": [
 "collega"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-arbeidsovereenkomst",
@@ -4092,7 +4185,8 @@
 "accept": [
 "arbeidsovereenkomst"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-voltijds",
@@ -4120,7 +4214,8 @@
 "fulltime",
 "voltijds"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-deeltijds",
@@ -4148,7 +4243,8 @@
 "deeltijds",
 "parttime"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-halftijds",
@@ -4173,7 +4269,8 @@
 "accept": [
 "halftijds"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-overuren-presteren",
@@ -4199,7 +4296,8 @@
 "overuren",
 "presteren"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-het-werkuur",
@@ -4224,7 +4322,8 @@
 "accept": [
 "werkuur"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-vakantiedag",
@@ -4249,7 +4348,8 @@
 "accept": [
 "vakantiedag"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-het-verlof",
@@ -4275,7 +4375,8 @@
 "ven",
 "verlof"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-verlofdag",
@@ -4300,7 +4401,8 @@
 "accept": [
 "verlofdag"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-thuiswerken",
@@ -4328,7 +4430,8 @@
 "thuiswerken",
 "werkte"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-ondertekenen",
@@ -4355,7 +4458,8 @@
 "ondertekende",
 "ondertekenen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-het-extralegale-voordeel",
@@ -4382,7 +4486,8 @@
 "extralegale",
 "voordeel"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-het-contract",
@@ -4415,40 +4520,8 @@
 "collocations": [
 "een contract ondertekenen",
 "een contract verlengen"
-]
-},
-{
-"id": "d2-het-contract-2",
-"dossier": 2,
-"session": "janvier",
-"page": 39,
-"theme": "Woordenlijst van het dossier",
-"nl": "het contract (-en) van bepaalde duur = een tijdelijk contract (-en)",
-"term": "het contract",
-"article": "het",
-"forms": "(-en) van bepaalde duur",
-"synonyms": [
-"een tijdelijk contract (-en)"
 ],
-"antonyms": [],
-"kind": "nom",
-"fr": "le contrat à durée déterminée = le contrat à durée déterminée",
-"frMain": "le contrat à durée déterminée",
-"example": "Hij werkt met een contract van b....................... d...................... van zes maanden. Een t........................... c........................... is een arbeidsovereenkomst met een vaste einddatum.",
-"cloze": {
-"text": "Hij werkt met een contract van b___ d___ van zes maanden.",
-"answer": null
-},
-"accept": [
-"bepaalde",
-"contract",
-"duur",
-"tijdelijk"
-],
-"collocations": [
-"een contract ondertekenen",
-"een contract verlengen"
-]
+"source": "woordenschat"
 },
 {
 "id": "d2-beperkt",
@@ -4476,7 +4549,8 @@
 "beperkt",
 "onbeperkt"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-verantwoordelijkheid",
@@ -4506,7 +4580,8 @@
 "verantwoordelijk zijn voor",
 "verantwoordelijkheid delen",
 "verantwoordelijkheid opnemen"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d2-het-loon",
@@ -4536,7 +4611,8 @@
 "salaris",
 "sen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-het-netwerk",
@@ -4561,7 +4637,8 @@
 "accept": [
 "netwerk"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-werkgelegenheid",
@@ -4586,7 +4663,8 @@
 "accept": [
 "werkgelegenheid"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-tewerkstelling",
@@ -4611,7 +4689,8 @@
 "accept": [
 "tewerkstelling"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-loopbaan",
@@ -4640,7 +4719,8 @@
 "carrière",
 "loopbaan"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-werkloosheid",
@@ -4665,7 +4745,8 @@
 "accept": [
 "werkloosheid"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-doorgroeimogelijkheid",
@@ -4691,7 +4772,8 @@
 "doorgroeimogelijkheid",
 "heden"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-werkzekerheid",
@@ -4716,7 +4798,8 @@
 "accept": [
 "werkzekerheid"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-werkdruk",
@@ -4741,7 +4824,8 @@
 "accept": [
 "werkdruk"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-beschikbaarheid",
@@ -4767,7 +4851,8 @@
 "beschikbaarheid",
 "heden"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-werkhouding",
@@ -4792,7 +4877,8 @@
 "accept": [
 "werkhouding"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-evalueren",
@@ -4819,7 +4905,8 @@
 "evalueren",
 "geëvalueerd"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-contractverlenging",
@@ -4844,7 +4931,8 @@
 "accept": [
 "contractverlenging"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-verlengen",
@@ -4871,7 +4959,8 @@
 "verlengde",
 "verlengen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-werkplek",
@@ -4896,7 +4985,8 @@
 "accept": [
 "werkplek"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-werkvloer",
@@ -4921,7 +5011,8 @@
 "accept": [
 "werkvloer"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-bedrijfscultuur",
@@ -4947,7 +5038,8 @@
 "bedrijfscultuur",
 "turen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-leidinggevende",
@@ -4972,7 +5064,8 @@
 "accept": [
 "leidinggevende"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-teamspirit",
@@ -4997,7 +5090,8 @@
 "accept": [
 "teamspirit"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-carrieremogelijkheid",
@@ -5023,7 +5117,8 @@
 "carrièremogelijkheid",
 "heden"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-arbeidsvoorwaarde",
@@ -5048,7 +5143,8 @@
 "accept": [
 "arbeidsvoorwaarde"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-functie-beschrijving",
@@ -5074,7 +5170,8 @@
 "beschrijving",
 "functie"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-loonschaal",
@@ -5100,7 +5197,8 @@
 "loonschaal",
 "schalen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-samenwerking",
@@ -5125,7 +5223,8 @@
 "accept": [
 "samenwerking"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-loonverwachting",
@@ -5150,7 +5249,8 @@
 "accept": [
 "loonverwachting"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-werklast",
@@ -5175,7 +5275,8 @@
 "accept": [
 "werklast"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-personeelsdienst",
@@ -5205,7 +5306,8 @@
 "personeelsdienst",
 "resources"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-arbeidsrelatie",
@@ -5230,7 +5332,8 @@
 "accept": [
 "arbeidsrelatie"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-loopbaanonderbreking",
@@ -5255,7 +5358,8 @@
 "accept": [
 "loopbaanonderbreking"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-werkhervatting",
@@ -5280,7 +5384,8 @@
 "accept": [
 "werkhervatting"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-loopbaanbegeleiding",
@@ -5305,7 +5410,8 @@
 "accept": [
 "loopbaanbegeleiding"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-werkzoekende",
@@ -5330,7 +5436,8 @@
 "accept": [
 "werkzoekende"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-arbeidssituatie",
@@ -5355,7 +5462,8 @@
 "accept": [
 "arbeidssituatie"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-het-werkrooster",
@@ -5380,7 +5488,8 @@
 "accept": [
 "werkrooster"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-loonfiche",
@@ -5405,7 +5514,8 @@
 "accept": [
 "loonfiche"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-het-brutoloon",
@@ -5438,7 +5548,8 @@
 "nettoloon",
 "nettosalaris"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-loononderhandeling",
@@ -5463,7 +5574,8 @@
 "accept": [
 "loononderhandeling"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-arbeids-geschiktheid",
@@ -5491,7 +5603,8 @@
 "arbeids-geschiktheid",
 "arbeidsongeschiktheid"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-pendelaar",
@@ -5516,7 +5629,8 @@
 "accept": [
 "pendelaar"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-het-knelpuntberoep",
@@ -5541,7 +5655,8 @@
 "accept": [
 "knelpuntberoep"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-vakbond",
@@ -5570,7 +5685,8 @@
 "syndicaat",
 "vakbond"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-het-ontslag",
@@ -5598,7 +5714,8 @@
 "collocations": [
 "ontslag nemen",
 "zijn ontslag krijgen"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d2-ontslaan",
@@ -5625,7 +5742,8 @@
 "ontslagen",
 "ontsloeg"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-ontslagen-worden",
@@ -5651,7 +5769,8 @@
 "ontslagen",
 "worden"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-sociale-bijdrage",
@@ -5677,7 +5796,8 @@
 "bijdrage",
 "sociale"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-pensioenleeftijd",
@@ -5702,7 +5822,8 @@
 "accept": [
 "pensioenleeftijd"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-de-vervanger",
@@ -5727,7 +5848,8 @@
 "accept": [
 "vervanger"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d2-vervangen",
@@ -5753,7 +5875,8 @@
 "vervangen",
 "verving"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-arbeidsmarkt",
@@ -5778,7 +5901,8 @@
 "accept": [
 "arbeidsmarkt"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-werkgelegenheid",
@@ -5803,7 +5927,8 @@
 "accept": [
 "werkgelegenheid"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-vaststellen",
@@ -5836,7 +5961,8 @@
 "vastgesteld",
 "vaststellen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-vaststelling",
@@ -5864,7 +5990,8 @@
 "constatering",
 "vaststelling"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-toestand",
@@ -5889,7 +6016,8 @@
 "situatie",
 "toestand"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-actuele-huidige-economische-situatie",
@@ -5920,7 +6048,8 @@
 "situatie",
 "toestand"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-tegenwoordig",
@@ -5950,7 +6079,8 @@
 "tegenwoordig",
 "vandaag"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-sector",
@@ -5974,7 +6104,8 @@
 ],
 "collocations": [
 "actief zijn in de … sector"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-primaire-sector",
@@ -5997,7 +6128,8 @@
 "primaire",
 "sector"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-secundaire-sector",
@@ -6020,7 +6152,8 @@
 "sector",
 "secundaire"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-tertiaire-sector-de-dienstensector",
@@ -6047,7 +6180,8 @@
 "sector",
 "tertiaire"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-quartaire-sector",
@@ -6070,7 +6204,8 @@
 "quartaire",
 "sector"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-behoefte",
@@ -6098,7 +6233,8 @@
 "collocations": [
 "behoefte hebben aan",
 "behoeften in kaart brengen"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d3-behoefte-hebben-aan",
@@ -6121,7 +6257,8 @@
 "behoefte",
 "hebben"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-tekort-aan",
@@ -6149,7 +6286,8 @@
 "gebrek",
 "tekort"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-aanbod",
@@ -6174,7 +6312,8 @@
 "accept": [
 "aanbod"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-vraag-naar",
@@ -6202,7 +6341,8 @@
 "aanbod",
 "vraag"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-knelpuntberoep",
@@ -6227,7 +6367,8 @@
 "accept": [
 "knelpuntberoep"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-aantal",
@@ -6253,7 +6394,8 @@
 "aantal",
 "len"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-stijgen",
@@ -6286,7 +6428,8 @@
 "toegenomen",
 "toenemen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-dalen",
@@ -6315,7 +6458,8 @@
 "gedaald",
 "nam"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-stijging",
@@ -6343,7 +6487,8 @@
 "daling",
 "stijging"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-iets-verhogen",
@@ -6372,7 +6517,8 @@
 "verlaagde",
 "verlagen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-verhoging",
@@ -6400,7 +6546,8 @@
 "verhoging",
 "verlaging"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-interviewer",
@@ -6422,7 +6569,8 @@
 "accept": [
 "interviewer"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-recruiter",
@@ -6444,7 +6592,8 @@
 "accept": [
 "recruiter"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-jobadvertentie",
@@ -6469,7 +6618,8 @@
 "accept": [
 "jobadvertentie"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-vacature",
@@ -6494,7 +6644,8 @@
 "accept": [
 "vacature"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-voorlopig",
@@ -6522,7 +6673,8 @@
 "vooralsnog",
 "voorlopig"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-sollicitatie",
@@ -6547,7 +6699,8 @@
 "accept": [
 "sollicitatie"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-solliciteren-naar",
@@ -6574,7 +6727,8 @@
 "solliciteerde",
 "solliciteren"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-sollicitant",
@@ -6603,7 +6757,8 @@
 "kandidaat",
 "sollicitant"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-zich-kandidaat-stellen",
@@ -6627,7 +6782,8 @@
 "stellen",
 "unctie"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-stagiair",
@@ -6651,7 +6807,8 @@
 ],
 "collocations": [
 "als stagiair werken bij Unilever"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d3-als-stagiair-werken-bij-unilever",
@@ -6676,7 +6833,8 @@
 "stagiair",
 "werken"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-trainingsbegeleider",
@@ -6698,7 +6856,8 @@
 "accept": [
 "trainingsbegeleider"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-sollicitatiebrief",
@@ -6724,7 +6883,8 @@
 "brieven",
 "sollicitatiebrief"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-cv",
@@ -6749,7 +6909,8 @@
 "curriculum",
 "vitae"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-aanraden",
@@ -6773,7 +6934,8 @@
 "aanraden",
 "raadde"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-afraden",
@@ -6797,7 +6959,8 @@
 "afraden",
 "raadde"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-sollicitatiegesprek",
@@ -6826,7 +6989,8 @@
 "ken",
 "sollicitatiegesprek"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-onderhoud",
@@ -6854,7 +7018,8 @@
 "bespreking",
 "onderhoud"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-uitnodiging",
@@ -6879,7 +7044,8 @@
 "accept": [
 "uitnodiging"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-interimkantoor",
@@ -6908,7 +7074,8 @@
 "toren",
 "uitzendbureau"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-bevestiging",
@@ -6936,7 +7103,8 @@
 "bevestiging",
 "ontkenning"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-bevestigen",
@@ -6968,7 +7136,8 @@
 "ontkende",
 "ontkennen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-uitzendkracht",
@@ -6997,7 +7166,8 @@
 "sen",
 "uitzendkracht"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-beslissend",
@@ -7022,7 +7192,8 @@
 "beslissend",
 "doorslaggevend"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-aan-de-slag-gaan",
@@ -7050,7 +7221,8 @@
 "ging",
 "slag"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-in-dienst-treden",
@@ -7078,7 +7250,8 @@
 "trad",
 "treden"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-werkzaam-zijn",
@@ -7103,7 +7276,8 @@
 "accept": [
 "werkzaam"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-specialist",
@@ -7125,7 +7299,8 @@
 "accept": [
 "specialist"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-specialiste",
@@ -7152,7 +7327,8 @@
 "expert",
 "specialiste"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-taal",
@@ -7175,7 +7351,8 @@
 "taal",
 "talen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-talenkennis",
@@ -7200,7 +7377,8 @@
 "accept": [
 "talenkennis"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-moedertaal",
@@ -7230,7 +7408,8 @@
 "talen",
 "vreemde"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-voertaal",
@@ -7256,7 +7435,8 @@
 "talen",
 "voertaal"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-tweetalig",
@@ -7281,7 +7461,8 @@
 "accept": [
 "tweetalig"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-drietalig",
@@ -7303,7 +7484,8 @@
 "accept": [
 "drietalig"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-ervaring",
@@ -7328,7 +7510,8 @@
 "collocations": [
 "ervaring opdoen",
 "ervaring opdoen met"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d3-ervaring-opdoen",
@@ -7356,7 +7539,8 @@
 "opdoen",
 "opgedaan"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-ervaren",
@@ -7384,7 +7568,8 @@
 "ervaren",
 "onervaren"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-vaardigheid",
@@ -7410,7 +7595,8 @@
 "heden",
 "vaardigheid"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-bekwaamheid",
@@ -7436,7 +7622,8 @@
 "bekwaamheid",
 "heden"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-voldoen-aan",
@@ -7460,7 +7647,8 @@
 "voldeed",
 "voldoen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-aan-de-eisen-voldoen",
@@ -7486,7 +7674,8 @@
 "eisen",
 "voldoen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-loopbaan",
@@ -7515,7 +7704,8 @@
 "carrière",
 "loopbaan"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-carriere-maken",
@@ -7541,7 +7731,8 @@
 "carrière",
 "maken"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-professioneel",
@@ -7572,7 +7763,8 @@
 "beroeps",
 "professioneel"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-afwisselend",
@@ -7604,7 +7796,8 @@
 "gevarieerd",
 "saai"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-uitdaging",
@@ -7629,7 +7822,8 @@
 "accept": [
 "uitdaging"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-vooruitzicht",
@@ -7658,7 +7852,8 @@
 "tieven",
 "vooruitzicht"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-carriereperspectieven",
@@ -7683,7 +7878,8 @@
 "accept": [
 "carrièreperspectieven"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-promotie",
@@ -7710,7 +7906,8 @@
 ],
 "collocations": [
 "promotie maken"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d3-promotie-maken",
@@ -7736,7 +7933,8 @@
 "maken",
 "promotie"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-kans",
@@ -7768,7 +7966,8 @@
 ],
 "collocations": [
 "kans op iets maken"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d3-kans-op-iets-maken",
@@ -7794,7 +7993,8 @@
 "kans",
 "maken"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-mogelijkheid",
@@ -7820,7 +8020,8 @@
 "heden",
 "mogelijkheid"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-personeel",
@@ -7847,7 +8048,8 @@
 ],
 "collocations": [
 "aan personeel komen"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d3-aan-personeel-komen",
@@ -7876,7 +8078,8 @@
 "personeel",
 "vinden"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-aanvaarden",
@@ -7912,7 +8115,8 @@
 "geaccepteerd",
 "weigeren"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-weigeren",
@@ -7948,7 +8152,8 @@
 "weigerde",
 "weigeren"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-selecteren",
@@ -7975,7 +8180,8 @@
 "selecteerde",
 "selecteren"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-aangewezen-persoon",
@@ -8004,7 +8210,8 @@
 "geknipte",
 "persoon"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-aanwerven",
@@ -8044,7 +8251,8 @@
 "ontslaan",
 "wierf"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-ontslaan",
@@ -8082,7 +8290,8 @@
 "ontslagen",
 "ontsloeg"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-ontslag",
@@ -8111,7 +8320,8 @@
 "collocations": [
 "ontslag nemen",
 "zijn ontslag krijgen"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d3-ontslag-nemen",
@@ -8139,7 +8349,8 @@
 "nemen",
 "ontslag"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-zijn-ontslag-krijgen",
@@ -8167,7 +8378,8 @@
 "krijgen",
 "ontslag"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-vergoeding",
@@ -8192,7 +8404,8 @@
 "accept": [
 "vergoeding"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-vervangen",
@@ -8218,7 +8431,8 @@
 "vervangen",
 "verving"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-vervanger",
@@ -8240,7 +8454,8 @@
 "accept": [
 "vervanger"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-vervangster",
@@ -8262,7 +8477,8 @@
 "accept": [
 "vervangster"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-werk",
@@ -8289,7 +8505,8 @@
 "aan het werk",
 "op het werk",
 "werk zoeken"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d3-wat-voor-werk-doe-je",
@@ -8316,7 +8533,8 @@
 "doe",
 "werk"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-werk-zoeken",
@@ -8347,7 +8565,8 @@
 "zoek",
 "zoeken"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-op-het-werk",
@@ -8372,7 +8591,8 @@
 "accept": [
 "werk"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-aan-het-werk",
@@ -8397,7 +8617,8 @@
 "accept": [
 "werk"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-werken",
@@ -8421,7 +8642,8 @@
 "werken",
 "werkte"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-bij-voor-een-bedrijf-werken",
@@ -8447,7 +8669,8 @@
 "bedrijf",
 "werken"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-overheid",
@@ -8478,7 +8701,8 @@
 ],
 "collocations": [
 "bij de overheid werken"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d3-bij-de-overheid-werken",
@@ -8501,7 +8725,8 @@
 "overheid",
 "werken"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-publieke-sector",
@@ -8530,7 +8755,8 @@
 "publieke",
 "sector"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-ngo",
@@ -8558,7 +8784,8 @@
 "non-gouvernementele",
 "organisatie"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-non-profitorganisatie",
@@ -8587,7 +8814,8 @@
 "winstoogmerk",
 "zonder"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-privesector",
@@ -8612,7 +8840,8 @@
 "accept": [
 "privésector"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-bediende",
@@ -8634,7 +8863,8 @@
 "accept": [
 "bediende"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-werknemer",
@@ -8659,7 +8889,8 @@
 "accept": [
 "werknemer"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-werkgever",
@@ -8684,7 +8915,8 @@
 "accept": [
 "werkgever"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-bedrijf",
@@ -8719,7 +8951,8 @@
 "bij/voor een bedrijf werken",
 "een bedrijf opstarten",
 "stage lopen bij een bedrijf"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d3-een-bedrijf-opstarten",
@@ -8752,7 +8985,8 @@
 "richtte",
 "startte"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-multinational",
@@ -8774,7 +9008,8 @@
 "accept": [
 "multinational"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-kmo",
@@ -8803,7 +9038,8 @@
 "mkb",
 "onderneming"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-zelfstandige",
@@ -8827,7 +9063,8 @@
 ],
 "collocations": [
 "zich als zelfstandige vestigen"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d3-zich-als-zelfstandige-vestigen",
@@ -8853,7 +9090,8 @@
 "vestigen",
 "zelfstandige"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-zelfstandig",
@@ -8878,7 +9116,8 @@
 "accept": [
 "zelfstandig"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-ondernemer",
@@ -8903,7 +9142,8 @@
 "accept": [
 "ondernemer"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-ondernemen",
@@ -8930,7 +9170,8 @@
 "ondernemen",
 "ondernomen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-zijn-eigen-baas-zijn",
@@ -8956,7 +9197,8 @@
 "baas",
 "eigen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-waarderend",
@@ -8981,7 +9223,8 @@
 "accept": [
 "waarderend"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-waardering",
@@ -9003,7 +9246,8 @@
 "accept": [
 "waardering"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-risico",
@@ -9025,7 +9269,8 @@
 "accept": [
 "risico"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-risico-nemen",
@@ -9051,7 +9296,8 @@
 "nemen",
 "risico"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-risico-lopen",
@@ -9074,7 +9320,8 @@
 "lopen",
 "risico"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-baan",
@@ -9105,7 +9352,8 @@
 "betrekking",
 "job"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-studentenjob",
@@ -9130,7 +9378,8 @@
 "accept": [
 "studentenjob"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-jobstudent-e",
@@ -9155,7 +9404,8 @@
 "accept": [
 "jobstudent"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-deeltijds",
@@ -9187,7 +9437,8 @@
 "parttime",
 "voltijds"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-voltijds",
@@ -9219,7 +9470,8 @@
 "parttime",
 "voltijds"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-contract-van-bepaalde-duur",
@@ -9246,7 +9498,8 @@
 "contract",
 "duur"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-contract-van-onbepaalde-duur",
@@ -9273,7 +9526,8 @@
 "duur",
 "onbepaalde"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-loon",
@@ -9300,7 +9554,8 @@
 "salaris",
 "sen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-brutoloon",
@@ -9327,7 +9582,8 @@
 "lonen",
 "sen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-nettoloon",
@@ -9354,7 +9610,8 @@
 "nettosalaris",
 "sen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-bruto",
@@ -9382,7 +9639,8 @@
 "bruto",
 "netto"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-verdienen",
@@ -9406,7 +9664,8 @@
 "verdiende",
 "verdienen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-winnen",
@@ -9428,31 +9687,8 @@
 "accept": [
 "winnen"
 ],
-"collocations": []
-},
-{
-"id": "d3-winnen-2",
-"dossier": 3,
-"session": "juin",
-"page": 66,
-"theme": "Werken",
-"nl": "winnen (won, h. gewonnen)",
-"term": "winnen",
-"article": "",
-"forms": "(won, h. gewonnen)",
-"synonyms": [],
-"antonyms": [],
-"kind": "verbe",
-"fr": "gagner par un jeu de hasard",
-"frMain": "gagner par un jeu de hasard",
-"example": "Wat zou je kopen als je vijf miljoen euro wint met Euromillions?",
-"cloze": null,
-"accept": [
-"gewonnen",
-"winnen",
-"won"
-],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-inkomen",
@@ -9477,7 +9713,8 @@
 "accept": [
 "inkomen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-leefloon",
@@ -9503,7 +9740,8 @@
 "leefloon",
 "lonen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-vrijwilligerswerk",
@@ -9528,7 +9766,8 @@
 "accept": [
 "vrijwilligerswerk"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-vrijwilliger",
@@ -9550,7 +9789,8 @@
 "accept": [
 "vrijwilliger"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-vrijwilligster",
@@ -9575,7 +9815,8 @@
 "accept": [
 "vrijwilligster"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-organigram",
@@ -9597,7 +9838,8 @@
 "accept": [
 "organigram"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-werkomgeving",
@@ -9622,7 +9864,8 @@
 "accept": [
 "werkomgeving"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-werkomstandigheid",
@@ -9648,7 +9891,8 @@
 "heden",
 "werkomstandigheid"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-werksfeer",
@@ -9673,7 +9917,8 @@
 "accept": [
 "werksfeer"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-baas",
@@ -9701,7 +9946,8 @@
 ],
 "collocations": [
 "zijn eigen baas zijn"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-manager",
@@ -9723,7 +9969,8 @@
 "accept": [
 "manager"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-directeur",
@@ -9746,7 +9993,8 @@
 "directeur",
 "ren"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-bestuur",
@@ -9776,7 +10024,8 @@
 "directie",
 "leiding"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-management",
@@ -9798,7 +10047,8 @@
 "accept": [
 "management"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-leiden",
@@ -9825,7 +10075,8 @@
 "leidde",
 "leiden"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-lijden",
@@ -9847,7 +10098,8 @@
 "accept": [
 "lijden"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-onder-leiding-staan-van",
@@ -9876,7 +10128,8 @@
 "staan",
 "stond"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-afhangen-van",
@@ -9900,7 +10153,8 @@
 "afhangen",
 "hing"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-besturen",
@@ -9924,7 +10178,8 @@
 "bestuurd",
 "bestuurde"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-bestuurder",
@@ -9949,7 +10204,8 @@
 "accept": [
 "bestuurder"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-beheren",
@@ -9973,7 +10229,8 @@
 "beheerde",
 "beheren"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-beheerder",
@@ -9998,7 +10255,8 @@
 "accept": [
 "beheerder"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-bedrijfsbeheer",
@@ -10026,7 +10284,8 @@
 "bedrijfsbeheer",
 "bedrijfsmanagement"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-handelswetenschappen",
@@ -10051,7 +10310,8 @@
 "accept": [
 "handelswetenschappen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-bovenaan",
@@ -10076,7 +10336,8 @@
 "accept": [
 "bovenaan"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-onderaan",
@@ -10101,7 +10362,8 @@
 "accept": [
 "onderaan"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-boven",
@@ -10123,7 +10385,8 @@
 "accept": [
 "boven"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-onder",
@@ -10145,7 +10408,8 @@
 "accept": [
 "onder"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-rapporteren",
@@ -10169,7 +10433,8 @@
 "rapporteerde",
 "rapporteren"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-collega",
@@ -10194,7 +10459,8 @@
 "accept": [
 "collega"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-medewerker",
@@ -10216,7 +10482,8 @@
 "accept": [
 "medewerker"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-medewerkster",
@@ -10238,7 +10505,8 @@
 "accept": [
 "medewerkster"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-administratieve-medewerker",
@@ -10264,7 +10532,8 @@
 "administratieve",
 "medewerker"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-functie",
@@ -10288,7 +10557,8 @@
 ],
 "collocations": [
 "een functie vervullen"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d3-een-functie-vervullen",
@@ -10319,7 +10589,8 @@
 "vervulde",
 "vervullen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-verantwoordelijkheid",
@@ -10346,7 +10617,8 @@
 "verantwoordelijk zijn voor",
 "verantwoordelijkheid delen",
 "verantwoordelijkheid opnemen"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d3-verantwoordelijk-zijn-voor-iets",
@@ -10371,7 +10643,8 @@
 "accept": [
 "verantwoordelijk"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-belast-zijn-met-iets",
@@ -10396,7 +10669,8 @@
 "accept": [
 "belast"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-zich-bezighouden-met-iets",
@@ -10429,7 +10703,8 @@
 "zorgde",
 "zorgen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-boekhouding",
@@ -10454,7 +10729,8 @@
 "accept": [
 "boekhouding"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-administratie",
@@ -10476,7 +10752,8 @@
 "accept": [
 "administratie"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-administratief",
@@ -10501,7 +10778,8 @@
 "accept": [
 "administratief"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-taak",
@@ -10524,7 +10802,8 @@
 "taak",
 "taken"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-administratieve-taken",
@@ -10553,7 +10832,8 @@
 "secretariaatswerk",
 "taken"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-organisatie",
@@ -10578,7 +10858,8 @@
 "accept": [
 "organisatie"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-organiseren",
@@ -10602,7 +10883,8 @@
 "organiseerde",
 "organiseren"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-pauze",
@@ -10624,7 +10906,8 @@
 "accept": [
 "pauze"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-lunchpauze",
@@ -10652,7 +10935,8 @@
 "lunchpauze",
 "middagpauze"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-werkuren",
@@ -10680,7 +10964,8 @@
 "werktijd",
 "werkuren"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-werkweek",
@@ -10706,7 +10991,8 @@
 "weken",
 "werkweek"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-werkdag",
@@ -10731,7 +11017,8 @@
 "accept": [
 "werkdag"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-vakantiedag",
@@ -10760,7 +11047,8 @@
 "vakantiedag",
 "vrije"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-verlof",
@@ -10786,7 +11074,8 @@
 "specifieke",
 "verlof"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-educatief-verlof",
@@ -10812,7 +11101,8 @@
 "educatief",
 "verlof"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-zwangerschapsverlof",
@@ -10834,7 +11124,8 @@
 "accept": [
 "zwangerschapsverlof"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-ouderschapsverlof",
@@ -10856,7 +11147,8 @@
 "accept": [
 "ouderschapsverlof"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-vrij-nemen",
@@ -10884,7 +11176,8 @@
 "nemen",
 "vrij"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-werkdruk",
@@ -10909,7 +11202,8 @@
 "accept": [
 "werkdruk"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-onder-druk-zetten",
@@ -10938,7 +11232,8 @@
 "zette",
 "zetten"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-druk-hebben",
@@ -10966,7 +11261,8 @@
 "had",
 "hebben"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-hard-werken",
@@ -10994,7 +11290,8 @@
 "werken",
 "werkte"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-stress",
@@ -11019,7 +11316,8 @@
 "accept": [
 "stress"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-doorwerken",
@@ -11052,7 +11350,8 @@
 "voortwerken",
 "werkte"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-overwerken",
@@ -11083,7 +11382,8 @@
 "overwerken",
 "werkte"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-uitbetalen",
@@ -11110,7 +11410,8 @@
 "uitbetaald",
 "uitbetalen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-belasten",
@@ -11137,7 +11438,8 @@
 "belasten",
 "belastte"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-belasting",
@@ -11159,7 +11461,8 @@
 "accept": [
 "belasting"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-belastingen-heffen-op",
@@ -11187,7 +11490,8 @@
 "heffen",
 "hief"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-belastingen-betalen",
@@ -11210,7 +11514,8 @@
 "belastingen",
 "betalen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-betalen",
@@ -11237,7 +11542,8 @@
 "betaalde",
 "betalen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-besparen",
@@ -11269,7 +11575,8 @@
 "bezuinigde",
 "bezuinigen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-besparing",
@@ -11297,7 +11604,8 @@
 "besparing",
 "bezuiniging"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-maatregel",
@@ -11319,7 +11627,8 @@
 "accept": [
 "maatregel"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-maatregelen-nemen",
@@ -11352,7 +11661,8 @@
 "treffen",
 "trof"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-waarschuwing",
@@ -11377,7 +11687,8 @@
 "accept": [
 "waarschuwing"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-waarschuwen",
@@ -11404,7 +11715,8 @@
 "waarschuwde",
 "waarschuwen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-op-termijn",
@@ -11429,7 +11741,8 @@
 "accept": [
 "termijn"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-op-korte-termijn",
@@ -11452,7 +11765,8 @@
 "korte",
 "termijn"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-op-lange-termijn",
@@ -11475,7 +11789,8 @@
 "lange",
 "termijn"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-rekening-houden-met",
@@ -11503,7 +11818,8 @@
 "houden",
 "rekening"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-concurreren-met",
@@ -11530,7 +11846,8 @@
 "concurreren",
 "geconcurreerd"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-onderzoek",
@@ -11554,7 +11871,8 @@
 ],
 "collocations": [
 "Onderzoek en Ontwikkeling"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d3-onderzoek-en-ontwikkeling",
@@ -11580,7 +11898,8 @@
 "Onderzoek",
 "Ontwikkeling"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-zich-vestigen",
@@ -11607,7 +11926,8 @@
 "vestigde",
 "vestigen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-veroorzaken",
@@ -11634,7 +11954,8 @@
 "veroorzaakte",
 "veroorzaken"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-oorzaak",
@@ -11663,7 +11984,8 @@
 "oorzaak",
 "zaken"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-gevolg",
@@ -11692,7 +12014,8 @@
 "oorzaak",
 "zaken"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-sluiting",
@@ -11717,7 +12040,8 @@
 "accept": [
 "sluiting"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-moeilijkheid",
@@ -11740,7 +12064,8 @@
 "heden",
 "moeilijkheid"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-in-moeilijkheden-zitten",
@@ -11768,7 +12093,8 @@
 "zat",
 "zitten"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-solidariteit",
@@ -11792,7 +12118,8 @@
 ],
 "collocations": [
 "uit solidariteit"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d3-uit-solidariteit",
@@ -11817,7 +12144,8 @@
 "accept": [
 "solidariteit"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-staken",
@@ -11848,7 +12176,8 @@
 "staken",
 "werk"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-staker",
@@ -11873,7 +12202,8 @@
 "accept": [
 "staker"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-staking",
@@ -11898,7 +12228,8 @@
 "accept": [
 "staking"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-vakbond",
@@ -11929,7 +12260,8 @@
 "vakbond",
 "vakvereniging"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-raadplegen",
@@ -11956,7 +12288,8 @@
 "raadpleegde",
 "raadplegen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-overleg",
@@ -11983,7 +12316,8 @@
 ],
 "collocations": [
 "in overleg met"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d3-in-overleg-met",
@@ -12005,7 +12339,8 @@
 "accept": [
 "overleg"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-sociaal-overleg",
@@ -12028,7 +12363,8 @@
 "overleg",
 "sociaal"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-overleggen",
@@ -12052,7 +12388,8 @@
 "overlegde",
 "overleggen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-tewerkstelling",
@@ -12080,7 +12417,8 @@
 "tewerkstelling",
 "werkgelegenheid"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-werkloos-zijn",
@@ -12105,7 +12443,8 @@
 "accept": [
 "werkloos"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-werkloosheid",
@@ -12130,7 +12469,8 @@
 "accept": [
 "werkloosheid"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-werkloze",
@@ -12152,7 +12492,8 @@
 "accept": [
 "werkloze"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-werkzoekende",
@@ -12177,7 +12518,8 @@
 "accept": [
 "werkzoekende"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-uitkering",
@@ -12199,7 +12541,8 @@
 "accept": [
 "uitkering"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-werkloosheidsuitkering",
@@ -12226,7 +12569,8 @@
 ],
 "collocations": [
 "een werkloosheidsuitkering ontvangen"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d3-een-werkloosheidsuitkering-ontvangen",
@@ -12253,7 +12597,8 @@
 "ontving",
 "werkloosheidsuitkering"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-ontvangen",
@@ -12279,7 +12624,8 @@
 "ontvangen",
 "ontving"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-beroep",
@@ -12305,7 +12651,8 @@
 "een beroep kiezen",
 "een beroep uitoefenen",
 "van beroep"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d3-het-vrije-beroep",
@@ -12328,7 +12675,8 @@
 "beroep",
 "vrije"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-van-beroep",
@@ -12353,7 +12701,8 @@
 "accept": [
 "beroep"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-een-beroep-uitoefenen",
@@ -12381,7 +12730,8 @@
 "uitgeoefend",
 "uitoefenen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-een-beroep-kiezen",
@@ -12409,7 +12759,8 @@
 "kiezen",
 "koos"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-advocaat",
@@ -12432,7 +12783,8 @@
 "advocaat",
 "caten"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-advocate",
@@ -12454,7 +12806,8 @@
 "accept": [
 "advocate"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-ambtenaar",
@@ -12480,7 +12833,8 @@
 "ambtenaar",
 "naren"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-apotheker",
@@ -12502,7 +12856,8 @@
 "accept": [
 "apotheker"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-apothekeres",
@@ -12525,7 +12880,8 @@
 "apothekeres",
 "sen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-geschoolde-arbeider",
@@ -12548,7 +12904,8 @@
 "arbeider",
 "geschoolde"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-ongeschoolde-arbeider",
@@ -12571,7 +12928,8 @@
 "arbeider",
 "ongeschoolde"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-arbeidster",
@@ -12593,7 +12951,8 @@
 "accept": [
 "arbeidster"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-architect",
@@ -12615,7 +12974,8 @@
 "accept": [
 "architect"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-architecte",
@@ -12637,7 +12997,8 @@
 "accept": [
 "architecte"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-arts",
@@ -12662,7 +13023,8 @@
 "arts",
 "dokter"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-doctor",
@@ -12684,7 +13046,8 @@
 "accept": [
 "doctor"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-huisarts",
@@ -12706,7 +13069,8 @@
 "accept": [
 "huisarts"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-dierenarts",
@@ -12728,7 +13092,8 @@
 "accept": [
 "dierenarts"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-tandarts",
@@ -12750,7 +13115,8 @@
 "accept": [
 "tandarts"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-verpleger",
@@ -12772,7 +13138,8 @@
 "accept": [
 "verpleger"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-verpleegster",
@@ -12794,7 +13161,8 @@
 "accept": [
 "verpleegster"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-bakker",
@@ -12816,7 +13184,8 @@
 "accept": [
 "bakker"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-bedrijfsrevisor",
@@ -12838,7 +13207,8 @@
 "accept": [
 "bedrijfsrevisor"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-boekhouder",
@@ -12860,7 +13230,8 @@
 "accept": [
 "boekhouder"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-boekhoudster",
@@ -12882,7 +13253,8 @@
 "accept": [
 "boekhoudster"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-consulent",
@@ -12907,7 +13279,8 @@
 "accept": [
 "consulent"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-consulente",
@@ -12929,7 +13302,8 @@
 "accept": [
 "consulente"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-econoom",
@@ -12955,7 +13329,8 @@
 "econoom",
 "nomen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-fotograaf",
@@ -12978,7 +13353,8 @@
 "fotograaf",
 "grafen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-fotografe",
@@ -13000,7 +13376,8 @@
 "accept": [
 "fotografe"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-gids",
@@ -13022,7 +13399,8 @@
 "accept": [
 "gids"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-groothandelaar",
@@ -13045,7 +13423,8 @@
 "groothandelaar",
 "laren"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-informaticus",
@@ -13067,7 +13446,8 @@
 "accept": [
 "informaticus"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-ingenieur",
@@ -13089,7 +13469,8 @@
 "accept": [
 "ingenieur"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-handelsingenieur",
@@ -13111,7 +13492,8 @@
 "accept": [
 "handelsingenieur"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-burgerlijk-ingenieur",
@@ -13134,7 +13516,8 @@
 "burgerlijk",
 "ingenieur"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-industrieel-ingenieur",
@@ -13157,7 +13540,8 @@
 "industrieel",
 "ingenieur"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-bouwkundig-ingenieur",
@@ -13180,7 +13564,8 @@
 "bouwkundig",
 "ingenieur"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-jeugdleider",
@@ -13202,7 +13587,8 @@
 "accept": [
 "jeugdleider"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-jeugdleidster",
@@ -13227,7 +13613,8 @@
 "accept": [
 "jeugdleidster"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-kapper",
@@ -13249,7 +13636,8 @@
 "accept": [
 "kapper"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-kapster",
@@ -13271,7 +13659,8 @@
 "accept": [
 "kapster"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-laborant",
@@ -13293,7 +13682,8 @@
 "accept": [
 "laborant"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-ober",
@@ -13318,7 +13708,8 @@
 "kelner",
 "ober"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-serveerster",
@@ -13340,7 +13731,8 @@
 "accept": [
 "serveerster"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-postbode",
@@ -13364,7 +13756,8 @@
 "bodes",
 "postbode"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-secretaris",
@@ -13387,7 +13780,8 @@
 "secretaris",
 "sen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-secretaresse",
@@ -13409,7 +13803,8 @@
 "accept": [
 "secretaresse"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-technicus",
@@ -13431,7 +13826,8 @@
 "accept": [
 "technicus"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-tolk",
@@ -13453,7 +13849,8 @@
 "accept": [
 "tolk"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-vertaler",
@@ -13475,7 +13872,8 @@
 "accept": [
 "vertaler"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-vertaalster",
@@ -13497,7 +13895,8 @@
 "accept": [
 "vertaalster"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-verkoper",
@@ -13519,7 +13918,8 @@
 "accept": [
 "verkoper"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-verkoopster",
@@ -13541,7 +13941,8 @@
 "accept": [
 "verkoopster"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-vertegenwoordiger",
@@ -13563,7 +13964,8 @@
 "accept": [
 "vertegenwoordiger"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-verzekeraar",
@@ -13585,7 +13987,8 @@
 "accept": [
 "verzekeraar"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d3-de-winkelier",
@@ -13607,7 +14010,8 @@
 "accept": [
 "winkelier"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-artificiele-intelligentie",
@@ -13635,7 +14039,8 @@
 "artificiële",
 "intelligentie"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-microfoon",
@@ -13660,7 +14065,8 @@
 "accept": [
 "microfoon"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-luidspreker",
@@ -13685,7 +14091,8 @@
 "accept": [
 "luidspreker"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-koptelefoon",
@@ -13710,7 +14117,8 @@
 "accept": [
 "koptelefoon"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-oortjes",
@@ -13735,7 +14143,8 @@
 "accept": [
 "oortjes"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-opname",
@@ -13760,7 +14169,8 @@
 "accept": [
 "opname"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-opnemen",
@@ -13787,7 +14197,8 @@
 "opgenomen",
 "opnemen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-het-geluid",
@@ -13812,7 +14223,8 @@
 "accept": [
 "geluid"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-het-beeld",
@@ -13837,7 +14249,8 @@
 "accept": [
 "beeld"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-het-scherm",
@@ -13862,7 +14275,8 @@
 "accept": [
 "scherm"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-aanzetten",
@@ -13893,7 +14307,8 @@
 "uitzetten",
 "zette"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-het-geheugen",
@@ -13918,7 +14333,8 @@
 "accept": [
 "geheugen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-tabel",
@@ -13944,7 +14360,8 @@
 "len",
 "tabel"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-het-formulier",
@@ -13971,7 +14388,8 @@
 ],
 "collocations": [
 "een formulier invullen"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d5-een-formulier-invullen",
@@ -13999,7 +14417,8 @@
 "invullen",
 "vulde"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-gegevens",
@@ -14031,7 +14450,8 @@
 "gegevens analyseren",
 "gegevens opnemen",
 "gegevens verzamelen"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-kopie",
@@ -14056,7 +14476,8 @@
 "accept": [
 "kopie"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-installeren",
@@ -14083,7 +14504,8 @@
 "installeerde",
 "installeren"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-updaten",
@@ -14110,7 +14532,8 @@
 "updaten",
 "updatete"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-update",
@@ -14135,7 +14558,8 @@
 "accept": [
 "update"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-draadloos",
@@ -14160,7 +14584,8 @@
 "accept": [
 "draadloos"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-serie",
@@ -14188,7 +14613,8 @@
 "reeks",
 "serie"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-batterij",
@@ -14213,7 +14639,8 @@
 "accept": [
 "batterij"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-opladen",
@@ -14240,7 +14667,8 @@
 "opgeladen",
 "opladen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-oplader",
@@ -14265,7 +14693,8 @@
 "accept": [
 "oplader"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-ontvangen",
@@ -14296,7 +14725,8 @@
 "verstuurd",
 "verstuurde"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-doorsturen",
@@ -14324,7 +14754,8 @@
 "doorsturen",
 "stuurde"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-instellingen",
@@ -14349,7 +14780,8 @@
 "accept": [
 "instellingen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-screenshot",
@@ -14374,7 +14806,8 @@
 "accept": [
 "screenshot"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-verspreiden",
@@ -14401,7 +14834,8 @@
 "verspreidde",
 "verspreiden"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-het-socialemediaplatform",
@@ -14426,7 +14860,8 @@
 "accept": [
 "socialemediaplatform"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-het-sociale-netwerk",
@@ -14452,7 +14887,8 @@
 "netwerk",
 "sociale"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-het-bericht",
@@ -14483,7 +14919,8 @@
 ],
 "collocations": [
 "een boodschap / een bericht doorgeven"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-schermtijd",
@@ -14508,7 +14945,8 @@
 "accept": [
 "schermtijd"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-chatten",
@@ -14535,7 +14973,8 @@
 "chatten",
 "gechat"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-blokkeren",
@@ -14562,7 +15001,8 @@
 "blokkeren",
 "geblokkeerd"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-comment",
@@ -14587,7 +15027,8 @@
 "accept": [
 "comment"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-het-fake-news",
@@ -14616,7 +15057,8 @@
 "nepnieuws",
 "news"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-livestream",
@@ -14641,7 +15083,8 @@
 "accept": [
 "livestream"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-streamen",
@@ -14668,7 +15111,8 @@
 "streamde",
 "streamen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-profielfoto",
@@ -14693,7 +15137,8 @@
 "accept": [
 "profielfoto"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-selfie",
@@ -14718,7 +15163,8 @@
 "accept": [
 "selfie"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-app",
@@ -14743,7 +15189,8 @@
 "accept": [
 "app"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-appen",
@@ -14770,7 +15217,8 @@
 "appte",
 "geappt"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-influencer",
@@ -14795,7 +15243,8 @@
 "accept": [
 "influencer"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-like",
@@ -14820,7 +15269,8 @@
 "accept": [
 "like"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-liken",
@@ -14847,7 +15297,8 @@
 "liken",
 "likete"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-volger",
@@ -14872,7 +15323,8 @@
 "accept": [
 "volger"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-taggen",
@@ -14899,7 +15351,8 @@
 "tagde",
 "taggen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-delen",
@@ -14926,7 +15379,8 @@
 "delen",
 "gedeeld"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-informatica",
@@ -14951,7 +15405,8 @@
 "accept": [
 "informatica"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-informaticus",
@@ -14977,7 +15432,8 @@
 "ici",
 "informaticus"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-het-besturingssysteem",
@@ -15003,7 +15459,8 @@
 "besturingssysteem",
 "systemen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-database",
@@ -15028,7 +15485,8 @@
 "accept": [
 "database"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-computer",
@@ -15053,7 +15511,8 @@
 "accept": [
 "computer"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-laptop",
@@ -15078,7 +15537,8 @@
 "accept": [
 "laptop"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-tablet",
@@ -15103,7 +15563,8 @@
 "accept": [
 "tablet"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-firewall",
@@ -15128,7 +15589,8 @@
 "accept": [
 "firewall"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-het-virus",
@@ -15154,7 +15616,8 @@
 "sen",
 "virus"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-toets",
@@ -15179,7 +15642,8 @@
 "accept": [
 "toets"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-het-toetsenbord",
@@ -15207,7 +15671,8 @@
 "klavier",
 "toetsenbord"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-muis",
@@ -15233,7 +15698,8 @@
 "muis",
 "zen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-muisklik",
@@ -15259,7 +15725,8 @@
 "ken",
 "muisklik"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-het-touchpad",
@@ -15284,7 +15751,8 @@
 "accept": [
 "touchpad"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-cursor",
@@ -15310,7 +15778,8 @@
 "cursor",
 "oren"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-afdrukken",
@@ -15342,7 +15811,8 @@
 "printen",
 "printte"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-printer",
@@ -15367,7 +15837,8 @@
 "accept": [
 "printer"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-scannen",
@@ -15394,7 +15865,8 @@
 "scande",
 "scannen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-het-bestand",
@@ -15419,7 +15891,8 @@
 "accept": [
 "bestand"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-map",
@@ -15445,7 +15918,8 @@
 "map",
 "pen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-het-document",
@@ -15470,7 +15944,8 @@
 "accept": [
 "document"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-usb-stick",
@@ -15495,7 +15970,8 @@
 "accept": [
 "usb-stick"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-harde-schijf",
@@ -15522,7 +15998,8 @@
 "schijf",
 "ven"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-software",
@@ -15547,7 +16024,8 @@
 "accept": [
 "software"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-klikken",
@@ -15574,7 +16052,8 @@
 "klikken",
 "klikte"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-dubbelklikken",
@@ -15601,7 +16080,8 @@
 "dubbelklikte",
 "gedubbelklikt"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-knippen",
@@ -15628,7 +16108,8 @@
 "knippen",
 "knipte"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-kopieren",
@@ -15655,7 +16136,8 @@
 "kopieerde",
 "kopiëren"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-plakken",
@@ -15682,7 +16164,8 @@
 "plakken",
 "plakte"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-copypasten",
@@ -15713,7 +16196,8 @@
 "kopiëren",
 "plakken"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-verwijderen",
@@ -15745,7 +16229,8 @@
 "verwijderde",
 "verwijderen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-opslaan",
@@ -15777,7 +16262,8 @@
 "saven",
 "sloeg"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-openen",
@@ -15810,7 +16296,8 @@
 "sloten",
 "sluiten"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-opstarten",
@@ -15843,7 +16330,8 @@
 "sloten",
 "startte"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-back-up",
@@ -15868,7 +16356,8 @@
 "accept": [
 "back-up"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-bewerken",
@@ -15895,7 +16384,8 @@
 "bewerkt",
 "bewerkte"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-game",
@@ -15920,7 +16410,8 @@
 "accept": [
 "game"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-gamen",
@@ -15947,7 +16438,8 @@
 "gamen",
 "gegamed"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-het-internet",
@@ -15972,7 +16464,8 @@
 "accept": [
 "internet"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-website",
@@ -15997,7 +16490,8 @@
 "accept": [
 "website"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-webpagina",
@@ -16022,7 +16516,8 @@
 "accept": [
 "webpagina"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-online",
@@ -16047,7 +16542,8 @@
 "accept": [
 "online"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-zoekmachine",
@@ -16072,7 +16568,8 @@
 "accept": [
 "zoekmachine"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-zoekopdracht",
@@ -16097,7 +16594,8 @@
 "accept": [
 "zoekopdracht"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-zoekgeschiedenis",
@@ -16122,7 +16620,8 @@
 "accept": [
 "zoekgeschiedenis"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-browser",
@@ -16147,7 +16646,8 @@
 "accept": [
 "browser"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-beveiligen",
@@ -16174,7 +16674,8 @@
 "beveiligde",
 "beveiligen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-het-tabblad",
@@ -16199,7 +16700,8 @@
 "accept": [
 "tabblad"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-het-venster",
@@ -16224,7 +16726,8 @@
 "accept": [
 "venster"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-verbinding",
@@ -16249,7 +16752,8 @@
 "accept": [
 "verbinding"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-het-netwerk",
@@ -16274,7 +16778,8 @@
 "accept": [
 "netwerk"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-hotspot",
@@ -16299,7 +16804,8 @@
 "accept": [
 "hotspot"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-cloud",
@@ -16324,7 +16830,8 @@
 "accept": [
 "cloud"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-surfen",
@@ -16351,7 +16858,8 @@
 "surfen",
 "surfte"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-het-account",
@@ -16376,7 +16884,8 @@
 "accept": [
 "account"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-gebruikersnaam",
@@ -16402,7 +16911,8 @@
 "gebruikersnaam",
 "namen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-het-wachtwoord",
@@ -16427,7 +16937,8 @@
 "accept": [
 "wachtwoord"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-invoeren",
@@ -16454,7 +16965,8 @@
 "invoeren",
 "voerde"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-toegang",
@@ -16479,7 +16991,8 @@
 "accept": [
 "toegang"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-inloggen",
@@ -16510,7 +17023,8 @@
 "uitgelogd",
 "uitloggen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-registreren",
@@ -16537,7 +17051,8 @@
 "registreerde",
 "registreren"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-link",
@@ -16562,7 +17077,8 @@
 "accept": [
 "link"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-hacken",
@@ -16589,7 +17105,8 @@
 "hacken",
 "hackte"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-hacker",
@@ -16614,7 +17131,8 @@
 "accept": [
 "hacker"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-downloaden",
@@ -16646,7 +17164,8 @@
 "uploadde",
 "uploaden"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-de-download",
@@ -16674,7 +17193,8 @@
 "download",
 "upload"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d5-scrollen",
@@ -16701,7 +17221,8 @@
 "scrolde",
 "scrollen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-opbellen",
@@ -16736,7 +17257,8 @@
 "telefoneerde",
 "telefoneren"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-telefoon",
@@ -16761,7 +17283,8 @@
 "accept": [
 "telefoon"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-smartphone",
@@ -16786,7 +17309,8 @@
 "accept": [
 "smartphone"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-mobiele-telefoon",
@@ -16817,7 +17341,8 @@
 "mobiele",
 "telefoon"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-operator",
@@ -16842,7 +17367,8 @@
 "accept": [
 "operator"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-het-beltegoed",
@@ -16867,7 +17393,8 @@
 "accept": [
 "beltegoed"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-herladen",
@@ -16893,7 +17420,8 @@
 "herlaadde",
 "herladen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-vliegtuigstand",
@@ -16918,7 +17446,8 @@
 "accept": [
 "vliegtuigstand"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-trilfunctie",
@@ -16943,7 +17472,8 @@
 "accept": [
 "trilfunctie"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-op-stil-zetten",
@@ -16969,7 +17499,8 @@
 "stil",
 "zetten"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-het-telefoontje",
@@ -16997,7 +17528,8 @@
 "oproep",
 "telefoontje"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-verbinding",
@@ -17022,7 +17554,8 @@
 "accept": [
 "verbinding"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-telefonisch",
@@ -17047,7 +17580,8 @@
 "accept": [
 "telefonisch"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-het-telefoonnummer",
@@ -17072,7 +17606,8 @@
 "accept": [
 "telefoonnummer"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-het-telefoongesprek",
@@ -17098,7 +17633,8 @@
 "ken",
 "telefoongesprek"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-inspreken",
@@ -17125,7 +17661,8 @@
 "inspreken",
 "sprak"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-een-boodschap-een-bericht-doorgeven",
@@ -17155,7 +17692,8 @@
 "doorgeven",
 "gaf"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-voicemail",
@@ -17180,7 +17718,8 @@
 "accept": [
 "voicemail"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-sms",
@@ -17205,7 +17744,8 @@
 "accept": [
 "sms"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-doorverbinden",
@@ -17233,7 +17773,8 @@
 "doorverbonden",
 "verbond"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-bereikbaar",
@@ -17258,7 +17799,8 @@
 "accept": [
 "bereikbaar"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-beschikbaar",
@@ -17283,7 +17825,8 @@
 "accept": [
 "beschikbaar"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-terugbellen",
@@ -17311,7 +17854,8 @@
 "terugbellen",
 "teruggebeld"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-buitengewone-vergadering",
@@ -17334,7 +17878,8 @@
 "buitengewone",
 "vergadering"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-algemene-vergadering",
@@ -17357,7 +17902,8 @@
 "algemene",
 "vergadering"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-na-afloop-van-de-vergadering",
@@ -17383,7 +17929,8 @@
 "afloop",
 "vergadering"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-een-vergadering-houden",
@@ -17412,7 +17959,8 @@
 "organiseren",
 "vergadering"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-vergaderen",
@@ -17442,7 +17990,8 @@
 "vergaderde",
 "vergaderen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-een-vergadering-bijwonen",
@@ -17470,7 +18019,8 @@
 "vergadering",
 "woonde"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-lezing",
@@ -17495,7 +18045,8 @@
 "accept": [
 "lezing"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-het-seminar",
@@ -17520,7 +18071,8 @@
 "accept": [
 "seminar"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-agenda",
@@ -17547,7 +18099,8 @@
 ],
 "collocations": [
 "bovenaan de agenda"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-agenda-opstellen",
@@ -17573,7 +18126,8 @@
 "agenda",
 "opstellen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-bovenaan-de-agenda",
@@ -17599,7 +18153,8 @@
 "agenda",
 "bovenaan"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-het-agendapunt",
@@ -17624,7 +18179,8 @@
 "accept": [
 "agendapunt"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-tot-een-ander-punt-overgaan",
@@ -17648,7 +18204,8 @@
 "overgaan",
 "punt"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-aanwezig",
@@ -17673,7 +18230,8 @@
 "accept": [
 "aanwezig"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-aanwezige",
@@ -17698,7 +18256,8 @@
 "accept": [
 "aanwezige"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-afwezig",
@@ -17723,7 +18282,8 @@
 "accept": [
 "afwezig"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-afwezige",
@@ -17745,7 +18305,8 @@
 "accept": [
 "afwezige"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-deelnemer",
@@ -17770,7 +18331,8 @@
 "accept": [
 "deelnemer"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-opdagen",
@@ -17797,7 +18359,8 @@
 "opdagen",
 "opgedaagd"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-voorzitter",
@@ -17822,7 +18385,8 @@
 "accept": [
 "voorzitter"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-notulen",
@@ -17844,7 +18408,8 @@
 "accept": [
 "notulen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-notulist",
@@ -17866,7 +18431,8 @@
 "accept": [
 "notulist"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-afronden",
@@ -17890,7 +18456,8 @@
 "afronden",
 "rondde"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-het-akkoord",
@@ -17914,7 +18481,8 @@
 ],
 "collocations": [
 "een akkoord bereiken"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d4-een-akkoord-bereiken",
@@ -17941,7 +18509,8 @@
 "bereiken",
 "komen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-beslissen-over",
@@ -17973,7 +18542,8 @@
 "besloten",
 "besluiten"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-beslissing",
@@ -18003,7 +18573,8 @@
 ],
 "collocations": [
 "een beslissing nemen"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d4-tot-een-besluit-komen",
@@ -18029,7 +18600,8 @@
 "besluit",
 "komen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-besluitvorming",
@@ -18054,7 +18626,8 @@
 "accept": [
 "besluitvorming"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-het-compromis",
@@ -18078,7 +18651,8 @@
 ],
 "collocations": [
 "een compromis bereiken"
-]
+],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-overeenkomst",
@@ -18100,7 +18674,8 @@
 "accept": [
 "overeenkomst"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-een-compromis-bereiken",
@@ -18130,7 +18705,8 @@
 "komen",
 "overeenkomst"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-het-eindverslag",
@@ -18155,7 +18731,8 @@
 "accept": [
 "eindverslag"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-meerderheid",
@@ -18180,7 +18757,8 @@
 "accept": [
 "meerderheid"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-minderheid",
@@ -18202,7 +18780,8 @@
 "accept": [
 "minderheid"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-rondvraag",
@@ -18227,7 +18806,8 @@
 "accept": [
 "rondvraag"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-samenvatten",
@@ -18252,7 +18832,8 @@
 "accept": [
 "samenvatten"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-samenvatting",
@@ -18274,7 +18855,8 @@
 "accept": [
 "samenvatting"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-stemmen",
@@ -18299,7 +18881,8 @@
 "accept": [
 "stemmen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-stem",
@@ -18321,7 +18904,8 @@
 "accept": [
 "stem"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-het-verslag",
@@ -18346,7 +18930,8 @@
 "accept": [
 "verslag"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-een-probleem-aanpakken",
@@ -18374,7 +18959,8 @@
 "pakte",
 "probleem"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-het-meningsverschil",
@@ -18399,7 +18985,8 @@
 "accept": [
 "meningsverschil"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-een-probleem-oplossen",
@@ -18427,7 +19014,8 @@
 "oplossen",
 "probleem"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-onderhandelen",
@@ -18454,7 +19042,8 @@
 "onderhandelde",
 "onderhandelen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-aantekeningen-maken",
@@ -18488,32 +19077,8 @@
 "opschrijven",
 "schreef"
 ],
-"collocations": []
-},
-{
-"id": "d4-de-notulen-2",
-"dossier": 4,
-"session": "juin",
-"page": 98,
-"theme": "Vergaderen",
-"nl": "de notulen",
-"term": "de notulen",
-"article": "de",
-"forms": "",
-"synonyms": [],
-"antonyms": [],
-"kind": "nom",
-"fr": "le procès-verbal",
-"frMain": "le procès-verbal",
-"example": "Jan, wil je de notulen opmaken?",
-"cloze": {
-"text": "Jan, wil je de n___ opmaken?",
-"answer": "notulen"
-},
-"accept": [
-"notulen"
-],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-notuleren",
@@ -18538,32 +19103,8 @@
 "accept": [
 "notuleren"
 ],
-"collocations": []
-},
-{
-"id": "d4-de-notulist-2",
-"dossier": 4,
-"session": "juin",
-"page": 98,
-"theme": "Vergaderen",
-"nl": "de notulist",
-"term": "de notulist",
-"article": "de",
-"forms": "",
-"synonyms": [],
-"antonyms": [],
-"kind": "nom",
-"fr": "celui qui prend note, celui qui rédige le PV",
-"frMain": "celui qui prend note, celui qui rédige le PV",
-"example": "De notulist maakte een relevante samenvatting.",
-"cloze": {
-"text": "De n___ maakte een relevante samenvatting.",
-"answer": "notulist"
-},
-"accept": [
-"notulist"
-],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-webshop",
@@ -18585,7 +19126,8 @@
 "accept": [
 "webshop"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-verkoopcijfers",
@@ -18607,7 +19149,8 @@
 "accept": [
 "verkoopcijfers"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-bestelling",
@@ -18629,7 +19172,8 @@
 "accept": [
 "bestelling"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-het-product",
@@ -18651,7 +19195,8 @@
 "accept": [
 "product"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-levertermijn",
@@ -18673,7 +19218,8 @@
 "accept": [
 "levertermijn"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-het-proces-analyseren",
@@ -18696,7 +19242,8 @@
 "analyseren",
 "proces"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-foutieve-bestelling",
@@ -18719,7 +19266,8 @@
 "bestelling",
 "foutieve"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-verwarrend",
@@ -18741,7 +19289,8 @@
 "accept": [
 "verwarrend"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-onoverzichtelijk",
@@ -18763,7 +19312,8 @@
 "accept": [
 "onoverzichtelijk"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-foutmelding",
@@ -18785,7 +19335,8 @@
 "accept": [
 "foutmelding"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-het-klantenportaal",
@@ -18807,7 +19358,8 @@
 "accept": [
 "klantenportaal"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-het-voorraadbeheer",
@@ -18829,7 +19381,8 @@
 "accept": [
 "voorraadbeheer"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-een-oplossing-voorstellen",
@@ -18854,7 +19407,8 @@
 "voorgesteld",
 "voorstellen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-synchronisatie",
@@ -18876,7 +19430,8 @@
 "accept": [
 "synchronisatie"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-het-validatiesysteem",
@@ -18899,7 +19454,8 @@
 "systemen",
 "validatiesysteem"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-interface",
@@ -18921,7 +19477,8 @@
 "accept": [
 "interface"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-knop",
@@ -18944,7 +19501,8 @@
 "knop",
 "pen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-stap",
@@ -18967,7 +19525,8 @@
 "pen",
 "stap"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-klanttevredenheid",
@@ -18989,7 +19548,8 @@
 "accept": [
 "klanttevredenheid"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-de-score",
@@ -19011,7 +19571,8 @@
 "accept": [
 "score"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-het-resultaat",
@@ -19034,7 +19595,8 @@
 "resultaat",
 "taten"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d4-verminderen",
@@ -19058,7 +19620,8 @@
 "verminderde",
 "verminderen"
 ],
-"collocations": []
+"collocations": [],
+"source": "woordenschat"
 },
 {
 "id": "d6-stage-lopen-stage-doen-bij",
@@ -19087,7 +19650,8 @@
 "lopen",
 "stage"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-gevestigd-zijn-in",
@@ -19112,7 +19676,8 @@
 "accept": [
 "gevestigd"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-het-hoofdkantoor",
@@ -19141,7 +19706,8 @@
 "hoofdzetel",
 "kantoren"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-actief-zijn-in-de-sector",
@@ -19167,7 +19733,8 @@
 "actief",
 "sector"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-zich-bezighouden-met",
@@ -19195,7 +19762,8 @@
 "bezighouden",
 "hield"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-aanbieden",
@@ -19219,7 +19787,8 @@
 "aangeboden",
 "bood"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-ontwikkelen",
@@ -19246,7 +19815,8 @@
 "ontwikkelde",
 "ontwikkelen"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-leveren-aan",
@@ -19273,7 +19843,8 @@
 "leverde",
 "leveren"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-werknemers-in-dienst-hebben",
@@ -19300,7 +19871,8 @@
 "hebben",
 "werknemers"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-zich-richten-op",
@@ -19327,7 +19899,8 @@
 "richten",
 "richtte"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-aanspreken",
@@ -19351,7 +19924,8 @@
 "aanspreken",
 "sprak"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-ervaring-opdoen-met",
@@ -19379,7 +19953,8 @@
 "opdoen",
 "opgedaan"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-verantwoordelijk-zijn-voor",
@@ -19404,7 +19979,8 @@
 "accept": [
 "verantwoordelijk"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-bestaan-uit",
@@ -19430,7 +20006,8 @@
 "bestaan",
 "bestond"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-beschikken-over",
@@ -19454,7 +20031,8 @@
 "beschikt",
 "beschikte"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-nauwkeurig",
@@ -19479,7 +20057,8 @@
 "accept": [
 "nauwkeurig"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-leergierig",
@@ -19504,7 +20083,8 @@
 "accept": [
 "leergierig"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-zelfstandig",
@@ -19529,7 +20109,8 @@
 "accept": [
 "zelfstandig"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-flexibel",
@@ -19554,7 +20135,8 @@
 "accept": [
 "flexibel"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-de-troef",
@@ -19580,7 +20162,8 @@
 "troef",
 "troeven"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-het-leerdoel",
@@ -19605,7 +20188,8 @@
 "accept": [
 "leerdoel"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-toepassen-in-de-praktijk",
@@ -19634,7 +20218,8 @@
 "toegepast",
 "toepassen"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-onthalen",
@@ -19661,7 +20246,8 @@
 "onthaalde",
 "onthalen"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-het-onthaal",
@@ -19686,7 +20272,8 @@
 "accept": [
 "onthaal"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-de-mentor",
@@ -19714,7 +20301,8 @@
 "mentor",
 "stagebegeleider"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-de-werksfeer",
@@ -19739,7 +20327,8 @@
 "accept": [
 "werksfeer"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-de-werkomgeving",
@@ -19764,7 +20353,8 @@
 "accept": [
 "werkomgeving"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-verrassen",
@@ -19791,7 +20381,8 @@
 "verrast",
 "verraste"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-een-typische-stagedag",
@@ -19817,7 +20408,8 @@
 "stagedag",
 "typische"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-de-uitdaging",
@@ -19842,7 +20434,8 @@
 "accept": [
 "uitdaging"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-aanpakken",
@@ -19869,7 +20462,8 @@
 "aanpakken",
 "pakte"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-de-feedback",
@@ -19894,7 +20488,8 @@
 "accept": [
 "feedback"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-de-autonomie",
@@ -19919,34 +20514,8 @@
 "accept": [
 "autonomie"
 ],
-"collocations": []
-},
-{
-"id": "d6-ontwikkelen-2",
-"dossier": 6,
-"session": "juin",
-"page": 131,
-"theme": "Halverwege – een uitdaging",
-"nl": "ontwikkelen (ontwikkelde, h. ontwikkeld)",
-"term": "ontwikkelen",
-"article": "",
-"forms": "(ontwikkelde, h. ontwikkeld)",
-"synonyms": [],
-"antonyms": [],
-"kind": "verbe",
-"fr": "développer",
-"frMain": "développer",
-"example": "Ik heb een nieuwe vaardigheid ontwikkeld.",
-"cloze": {
-"text": "Ik heb een nieuwe vaardigheid o___.",
-"answer": "ontwikkeld"
-},
-"accept": [
-"ontwikkeld",
-"ontwikkelde",
-"ontwikkelen"
-],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-leren-uit",
@@ -19973,7 +20542,8 @@
 "leerde",
 "leren"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-terugblikken-op",
@@ -20001,7 +20571,8 @@
 "terugblikken",
 "teruggeblikt"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-vooruitkijken-naar",
@@ -20029,7 +20600,8 @@
 "vooruitgekeken",
 "vooruitkijken"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-trots-zijn-op",
@@ -20054,7 +20626,8 @@
 "accept": [
 "trots"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-het-leerproces",
@@ -20080,7 +20653,8 @@
 "leerproces",
 "sen"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-de-balans-opmaken",
@@ -20108,7 +20682,8 @@
 "opgemaakt",
 "opmaken"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d6-achteraf",
@@ -20133,7 +20708,8 @@
 "accept": [
 "achteraf"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-verder-studeren",
@@ -20161,7 +20737,8 @@
 "studeren",
 "verder"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-het-lievelingsvak",
@@ -20187,7 +20764,8 @@
 "ken",
 "lievelingsvak"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-het-buisvak",
@@ -20213,7 +20791,8 @@
 "buisvak",
 "ken"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-het-sterke-vak",
@@ -20242,7 +20821,8 @@
 "vak",
 "zwakke"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-de-studententijd",
@@ -20267,7 +20847,8 @@
 "accept": [
 "studententijd"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-de-leerkracht",
@@ -20292,7 +20873,8 @@
 "accept": [
 "leerkracht"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-de-summer-school",
@@ -20318,7 +20900,8 @@
 "school",
 "summer"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-de-comfortzone",
@@ -20343,7 +20926,8 @@
 "accept": [
 "comfortzone"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-afstuderen-als",
@@ -20369,7 +20953,8 @@
 "afstuderen",
 "als"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-de-voorkennis",
@@ -20394,7 +20979,8 @@
 "accept": [
 "voorkennis"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-het-opleidingstraject",
@@ -20419,7 +21005,8 @@
 "accept": [
 "opleidingstraject"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-het-maatschappelijk-belang",
@@ -20445,7 +21032,8 @@
 "belang",
 "maatschappelijk"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-de-brug-vormen-tussen-en",
@@ -20472,7 +21060,8 @@
 "tussen",
 "vormen"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-de-schakel",
@@ -20497,7 +21086,8 @@
 "accept": [
 "schakel"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-fungeren-als",
@@ -20525,7 +21115,8 @@
 "fungeren",
 "gefungeerd"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-belast-zijn-met",
@@ -20550,7 +21141,8 @@
 "accept": [
 "belast"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-omvatten",
@@ -20577,7 +21169,8 @@
 "omvatte",
 "omvatten"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-de-ontwikkelaar",
@@ -20605,7 +21198,8 @@
 "developer",
 "ontwikkelaar"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-de-opdrachtgever",
@@ -20630,7 +21224,8 @@
 "accept": [
 "opdrachtgever"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-het-projectteam",
@@ -20655,7 +21250,8 @@
 "accept": [
 "projectteam"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-de-requirement",
@@ -20680,7 +21276,8 @@
 "accept": [
 "requirement"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-het-bedrijfsproces",
@@ -20706,7 +21303,8 @@
 "bedrijfsproces",
 "sen"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-optimaliseren",
@@ -20733,7 +21331,8 @@
 "optimaliseerde",
 "optimaliseren"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-de-opportuniteit",
@@ -20761,7 +21360,8 @@
 "kans",
 "opportuniteit"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-haalbaar",
@@ -20789,7 +21389,8 @@
 "haalbaar",
 "onhaalbaar"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-de-aanbeveling",
@@ -20814,7 +21415,8 @@
 "accept": [
 "aanbeveling"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-documenteren",
@@ -20838,7 +21440,8 @@
 "documenteren",
 "gedocumenteerd"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-beoordelen",
@@ -20862,7 +21465,8 @@
 "beoordeelde",
 "beoordelen"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-de-impact",
@@ -20887,7 +21491,8 @@
 "accept": [
 "impact"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-het-voorstel",
@@ -20913,7 +21518,8 @@
 "len",
 "voorstel"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-opleveren",
@@ -20937,7 +21543,8 @@
 "opgeleverd",
 "opleveren"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-toetsen-aan",
@@ -20964,7 +21571,8 @@
 "toetsen",
 "toetste"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-traceerbaar",
@@ -20989,7 +21597,8 @@
 "accept": [
 "traceerbaar"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-implementeren",
@@ -21013,7 +21622,8 @@
 "implementeerde",
 "implementeren"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-het-digitaliseringsproject",
@@ -21038,7 +21648,8 @@
 "accept": [
 "digitaliseringsproject"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-actief-luisteren",
@@ -21064,7 +21675,8 @@
 "actief",
 "luisteren"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-waarde-creeren",
@@ -21092,7 +21704,8 @@
 "gecreëerd",
 "waarde"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-de-analytische-octopus",
@@ -21118,7 +21731,8 @@
 "analytische",
 "octopus"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-de-data-analist",
@@ -21143,7 +21757,8 @@
 "accept": [
 "data-analist"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-data-gedreven",
@@ -21168,7 +21783,8 @@
 "accept": [
 "data-gedreven"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-gepersonaliseerd",
@@ -21193,7 +21809,8 @@
 "accept": [
 "gepersonaliseerd"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-de-presentatievaardigheden",
@@ -21218,7 +21835,8 @@
 "accept": [
 "presentatievaardigheden"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-de-stand-up",
@@ -21244,7 +21862,8 @@
 "meeting",
 "stand-up"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d1-de-meerwaarde",
@@ -21269,7 +21888,8 @@
 "accept": [
 "meerwaarde"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-receptie",
@@ -21294,7 +21914,8 @@
 "accept": [
 "receptie"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-it-afdeling",
@@ -21319,7 +21940,8 @@
 "accept": [
 "IT-afdeling"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-marketingafdeling",
@@ -21344,7 +21966,8 @@
 "accept": [
 "marketingafdeling"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-verkoopdienst",
@@ -21372,7 +21995,8 @@
 "verkoopafdeling",
 "verkoopdienst"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-financiele-afdeling",
@@ -21402,7 +22026,8 @@
 "financiële",
 "financiën"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-klantendienst",
@@ -21427,7 +22052,8 @@
 "accept": [
 "klantendienst"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-logistiek",
@@ -21452,7 +22078,8 @@
 "accept": [
 "logistiek"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-juridische-dienst",
@@ -21478,7 +22105,8 @@
 "dienst",
 "juridische"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-vergaderruimte",
@@ -21506,7 +22134,8 @@
 "vergaderruimte",
 "vergaderzaal"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-infrastructuur",
@@ -21531,7 +22160,8 @@
 "accept": [
 "infrastructuur"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-beveiliging",
@@ -21556,7 +22186,8 @@
 "accept": [
 "beveiliging"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-het-budget",
@@ -21581,7 +22212,8 @@
 "accept": [
 "budget"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-opvolgen",
@@ -21605,7 +22237,8 @@
 "opvolgen",
 "volgde"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-factuur",
@@ -21631,7 +22264,8 @@
 "facturen",
 "factuur"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-betaling",
@@ -21656,7 +22290,8 @@
 "accept": [
 "betaling"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-investering",
@@ -21681,7 +22316,8 @@
 "accept": [
 "investering"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-het-documentenbeheer",
@@ -21706,7 +22342,8 @@
 "accept": [
 "documentenbeheer"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-het-secretariaat",
@@ -21732,7 +22369,8 @@
 "secretariaat",
 "taten"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-naleving-van-de-wetgeving",
@@ -21758,7 +22396,8 @@
 "naleving",
 "wetgeving"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-vervaardiging",
@@ -21783,7 +22422,8 @@
 "accept": [
 "vervaardiging"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-offerte",
@@ -21808,7 +22448,8 @@
 "accept": [
 "offerte"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-verkoopstrategie",
@@ -21833,7 +22474,8 @@
 "accept": [
 "verkoopstrategie"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-loonadministratie",
@@ -21858,7 +22500,8 @@
 "accept": [
 "loonadministratie"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-strategische-beslissingen-nemen",
@@ -21885,7 +22528,8 @@
 "nemen",
 "strategische"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-interne",
@@ -21911,7 +22555,8 @@
 "externe",
 "interne"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-eindgebruiker",
@@ -21936,7 +22581,8 @@
 "accept": [
 "eindgebruiker"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-leverancier",
@@ -21961,7 +22607,8 @@
 "accept": [
 "leverancier"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-aandeelhouder",
@@ -21986,7 +22633,8 @@
 "accept": [
 "aandeelhouder"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-het-eindproduct",
@@ -22011,7 +22659,8 @@
 "accept": [
 "eindproduct"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-het-kruispunt",
@@ -22036,7 +22685,8 @@
 "accept": [
 "kruispunt"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-prioriteit",
@@ -22061,7 +22711,8 @@
 "accept": [
 "prioriteit"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-nood-hebben-aan",
@@ -22087,7 +22738,8 @@
 "hebben",
 "nood"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-rekenen-op",
@@ -22114,7 +22766,8 @@
 "rekende",
 "rekenen"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-balanceren-tussen",
@@ -22140,7 +22793,8 @@
 "balanceren",
 "tussen"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-het-change-management",
@@ -22169,7 +22823,8 @@
 "management",
 "veranderingsmanagement"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-reistijd",
@@ -22194,7 +22849,8 @@
 "accept": [
 "reistijd"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-waardering-en-erkenning",
@@ -22220,7 +22876,8 @@
 "erkenning",
 "waardering"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-het-pensioen",
@@ -22245,7 +22902,8 @@
 "accept": [
 "pensioen"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-het-promotieperspectief",
@@ -22271,7 +22929,8 @@
 "promotieperspectief",
 "tieven"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-balans-tussen-werk-en-prive",
@@ -22299,7 +22958,8 @@
 "tussen",
 "werk"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-bedrijfswagen",
@@ -22324,7 +22984,8 @@
 "accept": [
 "bedrijfswagen"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-kansen-om-te-leren-en-te-groeien",
@@ -22351,7 +23012,8 @@
 "kansen",
 "leren"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-mening-geven",
@@ -22377,7 +23039,8 @@
 "geven",
 "mening"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-overtuigen-van",
@@ -22402,7 +23065,8 @@
 "accept": [
 "overtuigen"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-afgestudeerde",
@@ -22427,7 +23091,8 @@
 "accept": [
 "afgestudeerde"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-enquete",
@@ -22452,7 +23117,8 @@
 "accept": [
 "enquête"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-grafiek",
@@ -22477,7 +23143,8 @@
 "accept": [
 "grafiek"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-het-gemiddelde",
@@ -22502,7 +23169,8 @@
 "accept": [
 "gemiddelde"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-uit-blijken",
@@ -22529,7 +23197,8 @@
 "blijken",
 "gebleken"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-start-up",
@@ -22554,7 +23223,8 @@
 "accept": [
 "start-up"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-europese-instellingen",
@@ -22580,7 +23250,8 @@
 "Europese",
 "instellingen"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-openbare-sector",
@@ -22606,7 +23277,8 @@
 "openbare",
 "sector"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-het-voordeel",
@@ -22635,7 +23307,8 @@
 "nadeel",
 "voordeel"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-de-zelfstandige-ondernemer",
@@ -22661,7 +23334,8 @@
 "ondernemer",
 "zelfstandige"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d2-terechtkomen-in",
@@ -22689,7 +23363,8 @@
 "terechtgekomen",
 "terechtkomen"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-aantrekkelijk",
@@ -22717,7 +23392,8 @@
 "aantrekkelijk",
 "onaantrekkelijk"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-ambitieus",
@@ -22742,7 +23418,8 @@
 "accept": [
 "ambitieus"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-bereid-zijn-om-te",
@@ -22767,7 +23444,8 @@
 "accept": [
 "bereid"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-in-het-buitenland",
@@ -22792,7 +23470,8 @@
 "accept": [
 "buitenland"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-de-omstandigheid",
@@ -22818,7 +23497,8 @@
 "heden",
 "omstandigheid"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-het-middel",
@@ -22843,7 +23523,8 @@
 "accept": [
 "middel"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-het-visitekaartje",
@@ -22868,7 +23549,8 @@
 "accept": [
 "visitekaartje"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-de-droomstage",
@@ -22893,7 +23575,8 @@
 "droombaan",
 "droomstage"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-de-persoonlijke-gegevens",
@@ -22919,7 +23602,8 @@
 "gegevens",
 "persoonlijke"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-de-geboortedatum",
@@ -22945,7 +23629,8 @@
 "data",
 "geboortedatum"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-de-nationaliteit",
@@ -22970,7 +23655,8 @@
 "accept": [
 "nationaliteit"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-het-rijbewijs",
@@ -22996,7 +23682,8 @@
 "rijbewijs",
 "wijzen"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-de-doelstelling",
@@ -23021,7 +23708,8 @@
 "accept": [
 "doelstelling"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-de-vrije-tijd",
@@ -23047,7 +23735,8 @@
 "tijd",
 "vrije"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-het-lidmaatschap",
@@ -23073,7 +23762,8 @@
 "lidmaatschap",
 "pen"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-beknopt",
@@ -23098,7 +23788,8 @@
 "accept": [
 "beknopt"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-de-tikfout",
@@ -23123,7 +23814,8 @@
 "tikfout",
 "typfout"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-de-spelfout",
@@ -23148,7 +23840,8 @@
 "accept": [
 "spelfout"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-de-leiding-hebben-over",
@@ -23174,7 +23867,8 @@
 "hebben",
 "leiding"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-deadlines-halen",
@@ -23200,7 +23894,8 @@
 "deadlines",
 "halen"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-onder-druk-werken",
@@ -23227,7 +23922,8 @@
 "onder",
 "werken"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-de-computervaardigheden",
@@ -23252,7 +23948,8 @@
 "accept": [
 "computervaardigheden"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-de-organisatorische-vaardigheden",
@@ -23278,7 +23975,8 @@
 "organisatorische",
 "vaardigheden"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-de-eerste-indruk",
@@ -23304,7 +24002,8 @@
 "eerste",
 "indruk"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-het-pluspunt",
@@ -23329,7 +24028,8 @@
 "minpunt",
 "pluspunt"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-de-sollicitatietip",
@@ -23354,7 +24054,8 @@
 "accept": [
 "sollicitatietip"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-de-stageplaats",
@@ -23379,7 +24080,8 @@
 "accept": [
 "stageplaats"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-de-rechterhand",
@@ -23404,7 +24106,8 @@
 "accept": [
 "rechterhand"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-de-sparringpartner",
@@ -23429,7 +24132,8 @@
 "accept": [
 "sparringpartner"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-de-kostprijs",
@@ -23455,7 +24159,8 @@
 "kostprijs",
 "prijzen"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-de-kpi",
@@ -23477,7 +24182,8 @@
 "accept": [
 "KPI"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-nauwgezet",
@@ -23502,7 +24208,8 @@
 "accept": [
 "nauwgezet"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-proactief",
@@ -23527,7 +24234,8 @@
 "accept": [
 "proactief"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-zijn-mannetje-staan",
@@ -23553,7 +24261,8 @@
 "mannetje",
 "staan"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-zijn-hoofd-koel-houden",
@@ -23580,7 +24289,8 @@
 "houden",
 "koel"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-een-vlotte-pen-hebben",
@@ -23607,7 +24317,8 @@
 "pen",
 "vlotte"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-mooi-meegenomen",
@@ -23633,7 +24344,8 @@
 "meegenomen",
 "mooi"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-het-multitasken",
@@ -23661,7 +24373,8 @@
 "multitasken",
 "multitasking"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-de-spil",
@@ -23687,7 +24400,8 @@
 "len",
 "spil"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-het-profiel",
@@ -23712,7 +24426,8 @@
 "accept": [
 "profiel"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-benadrukken",
@@ -23739,7 +24454,8 @@
 "benadrukt",
 "benadrukte"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-sociaal",
@@ -23764,7 +24480,8 @@
 "accept": [
 "sociaal"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-vriendelijk",
@@ -23789,7 +24506,8 @@
 "accept": [
 "vriendelijk"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-sportief",
@@ -23814,7 +24532,8 @@
 "accept": [
 "sportief"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-creatief",
@@ -23839,7 +24558,8 @@
 "accept": [
 "creatief"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-geduldig",
@@ -23867,7 +24587,8 @@
 "geduldig",
 "ongeduldig"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-dynamisch",
@@ -23892,7 +24613,8 @@
 "accept": [
 "dynamisch"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-de-rekruteerder",
@@ -23917,7 +24639,8 @@
 "accept": [
 "rekruteerder"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d3-een-goede-indruk-maken",
@@ -23944,7 +24667,8 @@
 "indruk",
 "maken"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-het-doel",
@@ -23970,7 +24694,8 @@
 "communicatie",
 "doel"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-overbrengen",
@@ -23997,7 +24722,8 @@
 "overbrengen",
 "overgebracht"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-aanpassen-aan",
@@ -24021,7 +24747,8 @@
 "aanpassen",
 "paste"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-het-woordgebruik",
@@ -24046,7 +24773,8 @@
 "accept": [
 "woordgebruik"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-de-valkuil",
@@ -24071,7 +24799,8 @@
 "accept": [
 "valkuil"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-de-beleefdheidsformule",
@@ -24096,7 +24825,8 @@
 "accept": [
 "beleefdheidsformule"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-de-begroeting",
@@ -24121,7 +24851,8 @@
 "accept": [
 "begroeting"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-de-gesprekspartner",
@@ -24146,7 +24877,8 @@
 "accept": [
 "gesprekspartner"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-de-glimlach",
@@ -24171,7 +24903,8 @@
 "accept": [
 "glimlach"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-verstaanbaar",
@@ -24196,7 +24929,8 @@
 "accept": [
 "verstaanbaar"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-de-notitie",
@@ -24221,7 +24955,8 @@
 "accept": [
 "notitie"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-de-belofte",
@@ -24246,7 +24981,8 @@
 "accept": [
 "belofte"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-positief-afsluiten",
@@ -24272,7 +25008,8 @@
 "afsluiten",
 "positief"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-in-gesprek-zijn",
@@ -24297,7 +25034,8 @@
 "accept": [
 "gesprek"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-de-lijn-is-bezet",
@@ -24323,7 +25061,8 @@
 "bezet",
 "lijn"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-aan-de-lijn-blijven",
@@ -24349,7 +25088,8 @@
 "blijven",
 "lijn"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-aanmelden",
@@ -24376,7 +25116,8 @@
 "aanmelden",
 "meldde"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-de-naverkoopdienst",
@@ -24401,7 +25142,8 @@
 "accept": [
 "naverkoopdienst"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-verkeerd-verbonden-zijn",
@@ -24427,7 +25169,8 @@
 "verbonden",
 "verkeerd"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-spellen",
@@ -24454,7 +25197,8 @@
 "spelde",
 "spellen"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-het-misverstand",
@@ -24479,7 +25223,8 @@
 "accept": [
 "misverstand"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-verduidelijken",
@@ -24506,7 +25251,8 @@
 "verduidelijkt",
 "verduidelijkte"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-herformuleren",
@@ -24530,7 +25276,8 @@
 "herformuleerde",
 "herformuleren"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-geruststellen",
@@ -24558,7 +25305,8 @@
 "geruststellen",
 "stelde"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-rechtzetten",
@@ -24586,7 +25334,8 @@
 "rechtzetten",
 "zette"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-schikken",
@@ -24611,7 +25360,8 @@
 "passen",
 "schikken"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-afspreken",
@@ -24638,7 +25388,8 @@
 "afspreken",
 "sprak"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-de-bedrijfsleider",
@@ -24663,7 +25414,8 @@
 "accept": [
 "bedrijfsleider"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-de-levering",
@@ -24688,7 +25440,8 @@
 "accept": [
 "levering"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-het-bestelproces",
@@ -24714,7 +25467,8 @@
 "bestelproces",
 "sen"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-de-bestelpagina",
@@ -24739,7 +25493,8 @@
 "accept": [
 "bestelpagina"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-het-crm-systeem",
@@ -24765,7 +25520,8 @@
 "CRM-systeem",
 "systemen"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-handmatig",
@@ -24793,7 +25549,8 @@
 "handmatig",
 "manueel"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-de-invoer",
@@ -24818,7 +25575,8 @@
 "accept": [
 "invoer"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-het-magazijn",
@@ -24843,7 +25601,8 @@
 "accept": [
 "magazijn"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-de-verzending",
@@ -24868,7 +25627,8 @@
 "accept": [
 "verzending"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-het-trackingnummer",
@@ -24893,7 +25653,8 @@
 "accept": [
 "trackingnummer"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-technisch-haalbaar",
@@ -24919,7 +25680,8 @@
 "haalbaar",
 "technisch"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-de-veiligheid",
@@ -24944,7 +25706,8 @@
 "accept": [
 "veiligheid"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d4-de-bevinding",
@@ -24969,7 +25732,8 @@
 "accept": [
 "bevinding"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-de-privacy",
@@ -24994,7 +25758,8 @@
 "accept": [
 "privacy"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-bedreigen",
@@ -25021,7 +25786,8 @@
 "bedreigde",
 "bedreigen"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-de-sociale-media",
@@ -25047,7 +25813,8 @@
 "media",
 "sociale"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-de-deepfake",
@@ -25072,7 +25839,8 @@
 "accept": [
 "deepfake"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-de-stemkloon",
@@ -25098,7 +25866,8 @@
 "klonen",
 "stemkloon"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-manipuleren",
@@ -25125,7 +25894,8 @@
 "manipuleerde",
 "manipuleren"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-nep",
@@ -25153,7 +25923,8 @@
 "echt",
 "nep"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-op-de-hoogte-blijven",
@@ -25179,7 +25950,8 @@
 "blijven",
 "hoogte"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-beinvloeden",
@@ -25206,7 +25978,8 @@
 "beïnvloedde",
 "beïnvloeden"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-vertrouwen",
@@ -25233,7 +26006,8 @@
 "vertrouwde",
 "vertrouwen"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-onderbreken",
@@ -25260,7 +26034,8 @@
 "onderbreken",
 "onderbroken"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-zich-zorgen-maken-over",
@@ -25286,7 +26061,8 @@
 "maken",
 "zorgen"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-het-apparaat",
@@ -25316,7 +26092,8 @@
 "raten",
 "toestel"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-de-mp3-speler",
@@ -25341,7 +26118,8 @@
 "accept": [
 "mp3-speler"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-het-fototoestel",
@@ -25367,7 +26145,8 @@
 "fototoestel",
 "len"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-de-wekker",
@@ -25392,7 +26171,8 @@
 "accept": [
 "wekker"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-de-vaste-telefoon",
@@ -25418,7 +26198,8 @@
 "telefoon",
 "vaste"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-het-gps-toestel",
@@ -25444,7 +26225,8 @@
 "gps-toestel",
 "len"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-de-videorecorder",
@@ -25469,7 +26251,8 @@
 "accept": [
 "videorecorder"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-de-typemachine",
@@ -25494,7 +26277,8 @@
 "accept": [
 "typemachine"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-de-papieren-agenda",
@@ -25520,7 +26304,8 @@
 "agenda",
 "papieren"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-de-desktop-pc",
@@ -25545,7 +26330,8 @@
 "accept": [
 "desktop-pc"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-de-diskette",
@@ -25570,7 +26356,8 @@
 "accept": [
 "diskette"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-de-videocamera",
@@ -25595,7 +26382,8 @@
 "accept": [
 "videocamera"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-de-platenspeler",
@@ -25620,7 +26408,8 @@
 "accept": [
 "platenspeler"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-de-walkman",
@@ -25645,7 +26434,8 @@
 "accept": [
 "walkman"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-de-telefoon-met-draaischijf",
@@ -25671,7 +26461,8 @@
 "draaischijf",
 "telefoon"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-de-streamingdienst",
@@ -25696,7 +26487,8 @@
 "accept": [
 "streamingdienst"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-videobellen",
@@ -25723,7 +26515,8 @@
 "videobelde",
 "videobellen"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-het-slimme-apparaat",
@@ -25750,7 +26543,8 @@
 "raten",
 "slimme"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-afhankelijk-maken-van",
@@ -25776,7 +26570,8 @@
 "afhankelijk",
 "maken"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-groot",
@@ -25801,7 +26596,8 @@
 "groot",
 "klein"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-licht",
@@ -25829,7 +26625,8 @@
 "licht",
 "zwaar"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-nieuw",
@@ -25857,7 +26654,8 @@
 "nieuw",
 "oud"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-modern",
@@ -25882,7 +26680,8 @@
 "modern",
 "ouderwets"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-handig",
@@ -25910,7 +26709,8 @@
 "handig",
 "onhandig"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-duur",
@@ -25935,7 +26735,8 @@
 "duur",
 "goedkoop"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-snel",
@@ -25960,7 +26761,8 @@
 "snel",
 "traag"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-praktisch",
@@ -25988,7 +26790,8 @@
 "onpraktisch",
 "praktisch"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-populair",
@@ -26016,7 +26819,8 @@
 "onbekend",
 "populair"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-eenvoudig",
@@ -26044,7 +26848,8 @@
 "eenvoudig",
 "ingewikkeld"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-efficient",
@@ -26072,7 +26877,8 @@
 "efficiënt",
 "inefficiënt"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-comfortabel",
@@ -26097,7 +26903,8 @@
 "comfortabel",
 "ongemakkelijk"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-veilig",
@@ -26125,7 +26932,8 @@
 "onveilig",
 "veilig"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-de-digitale-transformatie",
@@ -26151,7 +26959,8 @@
 "digitale",
 "transformatie"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-het-businessmodel",
@@ -26177,7 +26986,8 @@
 "businessmodel",
 "len"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-de-strategische-partner",
@@ -26203,7 +27013,8 @@
 "partner",
 "strategische"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-de-automatisering",
@@ -26228,7 +27039,8 @@
 "accept": [
 "automatisering"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-de-werkzaamheden",
@@ -26253,7 +27065,8 @@
 "accept": [
 "werkzaamheden"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-het-tijdperk",
@@ -26275,7 +27088,8 @@
 "accept": [
 "tijdperk"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-met-zich-meebrengen",
@@ -26303,7 +27117,8 @@
 "meebrengen",
 "meegebracht"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-inzetten",
@@ -26330,7 +27145,8 @@
 "inzetten",
 "zette"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-overnemen",
@@ -26357,7 +27173,8 @@
 "overgenomen",
 "overnemen"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-de-duiding",
@@ -26382,7 +27199,8 @@
 "accept": [
 "duiding"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-de-chatbot",
@@ -26407,7 +27225,8 @@
 "accept": [
 "chatbot"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-de-retourzending",
@@ -26432,7 +27251,8 @@
 "accept": [
 "retourzending"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-de-openingsuren",
@@ -26457,7 +27277,8 @@
 "accept": [
 "openingsuren"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-het-risico-beperken",
@@ -26483,7 +27304,8 @@
 "beperken",
 "risico"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 },
 {
 "id": "d5-aanraden-om-te",
@@ -26505,6 +27327,7 @@
 "accept": [
 "aanraden"
 ],
-"collocations": []
+"collocations": [],
+"source": "complement"
 }
 ]
