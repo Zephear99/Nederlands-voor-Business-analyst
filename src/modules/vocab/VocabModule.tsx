@@ -9,26 +9,49 @@ import { Btn, cx, ExampleText, Field, inputCls, MasteryPill, selectSm, Tabs, Ter
 import ExerciseRunner from '../../components/ExerciseRunner'
 import { Articles, Cloze, Flashcards, Quiz } from './Practice'
 import { topicMastery } from '../../lib/progress'
+import { partOf } from '../../lib/parts'
 
 type Tab = 'liste' | 'flashcards' | 'quiz' | 'trous' | 'dehet' | 'syllabus'
-export interface Filters { dossier: number | 0; theme: string; status: Mastery | 'due' | ''; kind: string; q: string }
+export interface Filters { dossiers: number[]; parts: string[]; status: Mastery | 'due' | ''; kind: string; q: string }
+
+const partKey = (v: VocabEntry) => `${v.dossier}|${partOf(v)}`
 
 export default function VocabModule() {
   const { state, vocab, setSettings } = useStore()
   const [tab, setTab] = useState<Tab>('liste')
-  const [f, setF] = useState<Filters>({ dossier: 0, theme: '', status: '', kind: '', q: '' })
+  const [f, setF] = useState<Filters>({ dossiers: [], parts: [], status: '', kind: '', q: '' })
   const [showFilters, setShowFilters] = useState(false)
-  const activeFilters = [f.dossier, f.theme, f.status, f.kind].filter(Boolean).length
+  const activeFilters = [f.status, f.kind].filter(Boolean).length
 
   const sessionVocab = useMemo(() => vocab.filter((v) => inSession(v.session, state.session)), [vocab, state.session])
   const dossiers = DOSSIERS.filter((d) => sessionVocab.some((v) => v.dossier === d.id))
-  const themes = useMemo(() => [...new Set(sessionVocab.filter((v) => !f.dossier || v.dossier === f.dossier).map((v) => v.theme).filter(Boolean))], [sessionVocab, f.dossier])
+  // sous-parties de chaque dossier, dans l'ordre du syllabus, avec leur nombre de mots
+  const partsByDossier = useMemo(() => {
+    const m = new Map<number, { key: string; label: string; n: number }[]>()
+    for (const v of sessionVocab) {
+      const list = m.get(v.dossier) ?? []
+      const key = partKey(v)
+      const hit = list.find((x) => x.key === key)
+      if (hit) hit.n += 1
+      else list.push({ key, label: partOf(v), n: 1 })
+      m.set(v.dossier, list)
+    }
+    return m
+  }, [sessionVocab])
+
+  const toggleDossier = (id: number) => setF((p) => {
+    const on = p.dossiers.includes(id)
+    return { ...p, dossiers: on ? p.dossiers.filter((x) => x !== id) : [...p.dossiers, id].sort((a, b) => a - b), parts: on ? p.parts.filter((k) => !k.startsWith(id + '|')) : p.parts }
+  })
+  const togglePart = (key: string) => setF((p) => ({ ...p, parts: p.parts.includes(key) ? p.parts.filter((k) => k !== key) : [...p.parts, key] }))
 
   const filtered = useMemo(() => {
     const q = f.q.trim().toLowerCase()
+    const partDossiers = new Set(f.parts.map((k) => Number(k.split('|')[0])))
     return sessionVocab.filter((v) => {
-      if (f.dossier && v.dossier !== f.dossier) return false
-      if (f.theme && v.theme !== f.theme) return false
+      if (f.dossiers.length && !f.dossiers.includes(v.dossier)) return false
+      // si des sous-parties sont cochées pour ce dossier, on ne garde qu'elles ; sinon tout le dossier
+      if (partDossiers.has(v.dossier) && !f.parts.includes(partKey(v))) return false
       if (f.kind && v.kind !== f.kind) return false
       const c = state.cards[v.id]
       if (f.status === 'due' && !(c && isDue(c))) return false
@@ -37,6 +60,12 @@ export default function VocabModule() {
       return true
     })
   }, [sessionVocab, f, state.cards])
+
+  const chip = (on: boolean) => cx('shrink-0 whitespace-nowrap rounded-full border px-3 py-1 text-sm transition-colors', on ? 'border-accent bg-accent text-accent-ink' : 'border-line bg-surface text-muted hover:bg-hover hover:text-ink')
+  const selectionLabel = f.dossiers.length === 0 ? 'tous les dossiers' : f.dossiers.map((id) => {
+    const n = f.parts.filter((k) => k.startsWith(id + '|')).length
+    return `D${id}${n ? ` (${n} sous-partie${n > 1 ? 's' : ''})` : ''}`
+  }).join(' + ')
 
   return (
     <div className="flex flex-col gap-5">
@@ -50,14 +79,39 @@ export default function VocabModule() {
           </label>
         </div>
       </div>
-      <div role="radiogroup" aria-label="Thème (dossier)" className="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0">
-        {[{ id: 0, label: 'Tous les thèmes' }, ...dossiers.map((d) => ({ id: d.id, label: `${dossierLabel(d, state.session)} · ${sessionVocab.filter((v) => v.dossier === d.id).length}` }))].map((o) => (
-          <button key={o.id} role="radio" aria-checked={f.dossier === o.id} onClick={() => setF({ ...f, dossier: o.id, theme: '' })}
-            className={cx('shrink-0 whitespace-nowrap rounded-full border px-3 py-1 text-sm transition-colors', f.dossier === o.id ? 'border-accent bg-accent text-accent-ink' : 'border-line bg-surface text-muted hover:bg-hover hover:text-ink')}>
-            {o.label}
-          </button>
-        ))}
-      </div>
+      <section className="flex flex-col gap-3 rounded-xl border border-line bg-surface p-3 sm:p-4" aria-label="Sélection des dossiers et sous-parties">
+        <div className="flex flex-wrap items-baseline justify-between gap-2">
+          <p className="label">Dossiers — un, plusieurs ou tous</p>
+          <p className="text-sm text-muted"><span className="font-semibold text-ink tabular">{filtered.length}</span> mots · {selectionLabel}</p>
+        </div>
+        <div className="no-scrollbar -mx-3 flex gap-2 overflow-x-auto px-3 sm:mx-0 sm:flex-wrap sm:px-0">
+          <button aria-pressed={f.dossiers.length === 0} onClick={() => setF({ ...f, dossiers: [], parts: [] })} className={chip(f.dossiers.length === 0)}>Tous les dossiers</button>
+          {dossiers.map((d) => (
+            <button key={d.id} aria-pressed={f.dossiers.includes(d.id)} onClick={() => toggleDossier(d.id)} className={chip(f.dossiers.includes(d.id))}>
+              {dossierLabel(d, state.session)} <span className="opacity-70 tabular">({sessionVocab.filter((v) => v.dossier === d.id).length})</span>
+            </button>
+          ))}
+        </div>
+        {f.dossiers.length === 0 ? (
+          <p className="text-sm text-muted">Sélectionne un ou plusieurs dossiers pour choisir leurs sous-parties.</p>
+        ) : (
+          <div className="flex flex-col gap-2 border-t border-line-soft pt-3">
+            <p className="label">Sous-parties — aucune cochée = tout le dossier</p>
+            {f.dossiers.map((id) => (
+              <div key={id} className="flex flex-col gap-1.5 sm:flex-row sm:items-start sm:gap-3">
+                <span className="w-10 shrink-0 pt-1 text-sm font-semibold text-accent">D{id}</span>
+                <div className="no-scrollbar -mx-3 flex gap-2 overflow-x-auto px-3 sm:mx-0 sm:flex-wrap sm:px-0">
+                  {(partsByDossier.get(id) ?? []).map((p) => (
+                    <button key={p.key} aria-pressed={f.parts.includes(p.key)} onClick={() => togglePart(p.key)} className={chip(f.parts.includes(p.key))}>
+                      {p.label.replace(/^Woordenschat /, '')} <span className="opacity-70 tabular">({p.n})</span>
+                    </button>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        )}
+      </section>
       <div>
         <Tabs<Tab> label="Mode d’apprentissage" value={tab} onChange={setTab} options={[
           { value: 'liste', label: 'Liste' }, { value: 'flashcards', label: 'Flashcards' }, { value: 'quiz', label: 'QCM & traduction' },
@@ -72,13 +126,7 @@ export default function VocabModule() {
         </div>
       )}
       {tab !== 'syllabus' && (
-        <div className={cx('grid-cols-2 gap-3 rounded-xl border border-line bg-surface p-3 md:grid md:grid-cols-4', showFilters ? 'grid' : 'hidden')}>
-          <Field label="Sous-partie" htmlFor="f-theme">
-            <select id="f-theme" className={inputCls} value={f.theme} onChange={(e) => setF({ ...f, theme: e.target.value })} disabled={!f.dossier || themes.length < 2}>
-              <option value="">Tous</option>
-              {themes.map((t) => <option key={t} value={t}>{t}</option>)}
-            </select>
-          </Field>
+        <div className={cx('grid-cols-2 gap-3 rounded-xl border border-line bg-surface p-3 md:grid md:grid-cols-3', showFilters ? 'grid' : 'hidden')}>
           <Field label="Statut" htmlFor="f-status">
             <select id="f-status" className={inputCls} value={f.status} onChange={(e) => setF({ ...f, status: e.target.value as Filters['status'] })}>
               <option value="">Tous</option><option value="new">Non commencé</option><option value="review">À revoir</option><option value="mastered">Maîtrisé</option><option value="due">À réviser maintenant</option>

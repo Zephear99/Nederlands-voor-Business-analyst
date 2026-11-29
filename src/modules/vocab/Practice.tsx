@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { VocabEntry } from '../../types'
 import { useStore } from '../../lib/store'
+import { partOf } from '../../lib/parts'
 import { GRADE_LABELS, isDue, type Grade } from '../../lib/srs'
 import { check, checkNoun, normalize, shuffle, type Verdict } from '../../lib/answer'
 import { Btn, cx, Empty, ExampleText, inputCls, Kbd, Segmented, Term } from '../../components/ui'
@@ -14,6 +15,10 @@ function prioritize(pool: VocabEntry[], cards: Record<string, unknown>, onlyDue:
   const fresh = shuffle(pool.filter((v) => !st[v.id]))
   const rest = shuffle(pool.filter((v) => st[v.id] && !isDue(st[v.id])))
   return onlyDue ? [...due, ...fresh] : [...due, ...fresh, ...rest]
+}
+
+function Option({ label, children }: { label: string; children: React.ReactNode }) {
+  return <div className="flex min-w-0 flex-col gap-1.5"><span className="label">{label}</span>{children}</div>
 }
 
 function StartPanel({ children, onStart, count, disabled }: { children: React.ReactNode; onStart: () => void; count: number; disabled?: boolean }) {
@@ -31,14 +36,20 @@ function StartPanel({ children, onStart, count, disabled }: { children: React.Re
 // ================================================================== FLASHCARDS
 export function Flashcards({ pool }: { pool: VocabEntry[] }) {
   const { state, grade } = useStore()
-  const [onlyDue, setOnlyDue] = useState(true)
+  const [onlyDue, setOnlyDue] = useState(false)
   const [dir, setDir] = useState<'nl' | 'fr'>('nl')
-  const [size, setSize] = useState(20)
+  const [size, setSize] = useState(0) // 0 = toute la sélection
+  const [order, setOrder] = useState<'syllabus' | 'shuffle' | 'priority'>('syllabus')
   const [deck, setDeck] = useState<VocabEntry[] | null>(null)
   const [flipped, setFlipped] = useState(false)
   const [done, setDone] = useState<Record<Grade, number>>({ 0: 0, 1: 0, 2: 0, 3: 0 })
 
-  const candidates = useMemo(() => prioritize(pool, state.cards, onlyDue), [pool, state.cards, onlyDue])
+  const candidates = useMemo(() => {
+    const base = onlyDue ? pool.filter((v) => !state.cards[v.id] || isDue(state.cards[v.id])) : pool
+    return order === 'syllabus' ? base : order === 'shuffle' ? shuffle(base) : prioritize(base, state.cards, false)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [pool, onlyDue, order])
+  const deckSize = size ? Math.min(size, candidates.length) : candidates.length
   const card = deck?.[0]
 
   const rate = (g: Grade) => {
@@ -61,11 +72,21 @@ export function Flashcards({ pool }: { pool: VocabEntry[] }) {
   })
 
   if (!deck) return (
-    <StartPanel count={Math.min(size, candidates.length)} onStart={() => { setDeck(candidates.slice(0, size)); setDone({ 0: 0, 1: 0, 2: 0, 3: 0 }) }}>
-      <div className="flex flex-wrap gap-4">
-        <Segmented label="Cartes" value={onlyDue ? 'due' : 'all'} onChange={(v) => setOnlyDue(v === 'due')} options={[{ value: 'due', label: 'À revoir + nouvelles' }, { value: 'all', label: 'Toutes' }]} />
-        <Segmented label="Sens" value={dir} onChange={setDir} options={[{ value: 'nl', label: 'NL → FR' }, { value: 'fr', label: 'FR → NL' }]} />
-        <Segmented label="Taille" value={String(size)} onChange={(v) => setSize(Number(v))} options={[{ value: '10', label: '10' }, { value: '20', label: '20' }, { value: '50', label: '50' }]} />
+    <StartPanel count={deckSize} onStart={() => { setDeck(candidates.slice(0, deckSize)); setDone({ 0: 0, 1: 0, 2: 0, 3: 0 }) }}>
+      <p className="text-sm text-muted">Le paquet reprend la sélection ci-dessus (dossiers, sous-parties, filtres) : <b className="text-ink tabular">{pool.length}</b> mots.</p>
+      <div className="grid gap-3 sm:grid-cols-2">
+        <Option label="Nombre de cartes">
+          <Segmented label="Nombre de cartes" value={String(size)} onChange={(v) => setSize(Number(v))} options={[{ value: '0', label: `Toutes (${candidates.length})` }, { value: '10', label: '10' }, { value: '20', label: '20' }, { value: '50', label: '50' }, { value: '100', label: '100' }]} />
+        </Option>
+        <Option label="Cartes incluses">
+          <Segmented label="Cartes incluses" value={onlyDue ? 'due' : 'all'} onChange={(v) => setOnlyDue(v === 'due')} options={[{ value: 'all', label: 'Toute la sélection' }, { value: 'due', label: 'À revoir + nouvelles' }]} />
+        </Option>
+        <Option label="Ordre">
+          <Segmented label="Ordre" value={order} onChange={setOrder} options={[{ value: 'syllabus', label: 'Ordre du syllabus' }, { value: 'shuffle', label: 'Mélangé' }, { value: 'priority', label: 'À réviser d’abord' }]} />
+        </Option>
+        <Option label="Sens">
+          <Segmented label="Sens" value={dir} onChange={setDir} options={[{ value: 'nl', label: 'NL → FR' }, { value: 'fr', label: 'FR → NL' }]} />
+        </Option>
       </div>
       <p className="text-sm text-muted">Raccourcis : <Kbd>Espace</Kbd> retourner · <Kbd>1</Kbd> à revoir · <Kbd>2</Kbd> difficile · <Kbd>3</Kbd> moyen · <Kbd>4</Kbd> facile. Une carte ratée revient en fin de paquet.</p>
     </StartPanel>
@@ -95,7 +116,7 @@ export function Flashcards({ pool }: { pool: VocabEntry[] }) {
   return (
     <div className="flex flex-col gap-4">
       <div className="flex items-center justify-between text-sm text-muted">
-        <span className="tabular">{deck.length} carte{deck.length > 1 ? 's' : ''} restante{deck.length > 1 ? 's' : ''} · D{card.dossier}{card.theme ? ` · ${card.theme}` : ''}</span>
+        <span className="tabular">{deck.length} carte{deck.length > 1 ? 's' : ''} restante{deck.length > 1 ? 's' : ''} · D{card.dossier} · {partOf(card)}</span>
         <Btn size="sm" variant="ghost" onClick={() => setDeck(null)}>Arrêter</Btn>
       </div>
       <button className="flip w-full text-left" onClick={() => setFlipped((f) => !f)} aria-label={flipped ? 'Voir le recto' : 'Retourner la carte'}>
@@ -141,7 +162,7 @@ export function Quiz({ pool, all }: { pool: VocabEntry[]; all: VocabEntry[] }) {
   const nextRef = useRef<HTMLButtonElement>(null)
 
   const start = () => {
-    const picks = prioritize(pool, state.cards, false).slice(0, size)
+    const picks = prioritize(pool, state.cards, false).slice(0, size || pool.length)
     const opts = (v: VocabEntry) => {
       const same = all.filter((o) => o.id !== v.id && o.kind === v.kind)
       const src = same.length >= 3 ? same : all.filter((o) => o.id !== v.id)
@@ -185,12 +206,12 @@ export function Quiz({ pool, all }: { pool: VocabEntry[]; all: VocabEntry[] }) {
   const next = () => { setRes(null); setVal(''); setI((n) => n + 1) }
 
   if (!qs) return (
-    <StartPanel count={Math.min(size, pool.length)} onStart={start}>
+    <StartPanel count={size ? Math.min(size, pool.length) : pool.length} onStart={start}>
       <div className="flex flex-wrap gap-4">
         <Segmented<QuizMode> label="Type de question" value={mode} onChange={setMode} options={[
           { value: 'write-fr', label: 'Écrire FR → NL' }, { value: 'write-nl', label: 'Écrire NL → FR' }, { value: 'qcm-fr', label: 'QCM FR → NL' }, { value: 'qcm-nl', label: 'QCM NL → FR' },
         ]} />
-        <Segmented label="Nombre" value={String(size)} onChange={(v) => setSize(Number(v))} options={[{ value: '10', label: '10' }, { value: '15', label: '15' }, { value: '30', label: '30' }]} />
+        <Segmented label="Nombre" value={String(size)} onChange={(v) => setSize(Number(v))} options={[{ value: '10', label: '10' }, { value: '15', label: '15' }, { value: '30', label: '30' }, { value: '0', label: `Toutes (${pool.length})` }]} />
       </div>
       <label className="flex items-center gap-2 text-sm">
         <input type="checkbox" checked={state.settings.requireArticle} onChange={(e) => setSettings({ requireArticle: e.target.checked })} id="req-art" />
@@ -263,6 +284,7 @@ export function Quiz({ pool, all }: { pool: VocabEntry[]; all: VocabEntry[] }) {
 export function Cloze({ pool }: { pool: VocabEntry[] }) {
   const { state, grade } = useStore()
   const usable = useMemo(() => pool.filter((v) => v.cloze), [pool])
+  const [clozeSize, setClozeSize] = useState(15)
   const [qs, setQs] = useState<VocabEntry[] | null>(null)
   const [i, setI] = useState(0)
   const [val, setVal] = useState('')
@@ -295,7 +317,8 @@ export function Cloze({ pool }: { pool: VocabEntry[] }) {
 
   if (!usable.length) return <Empty title="Aucune phrase à trous pour cette sélection">Élargis les filtres (toutes les catégories, tous les thèmes).</Empty>
   if (!qs) return (
-    <StartPanel count={Math.min(15, usable.length)} onStart={() => { setQs(prioritize(usable, state.cards, false).slice(0, 15)); setI(0); setScore(0) }}>
+    <StartPanel count={clozeSize ? Math.min(clozeSize, usable.length) : usable.length} onStart={() => { setQs(prioritize(usable, state.cards, false).slice(0, clozeSize || usable.length)); setI(0); setScore(0) }}>
+      <Segmented label="Nombre de phrases" value={String(clozeSize)} onChange={(v) => setClozeSize(Number(v))} options={[{ value: '10', label: '10' }, { value: '15', label: '15' }, { value: '30', label: '30' }, { value: '0', label: `Toutes (${usable.length})` }]} />
       <p>Complète des phrases professionnelles et académiques tirées du syllabus. Si le trou commence par une lettre (« w___ »), tape le mot entier ou seulement la suite. Le mot attendu peut être conjugué ou au pluriel.</p>
     </StartPanel>
   )
