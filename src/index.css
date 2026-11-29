@@ -3,13 +3,13 @@
 /* Layout : barre supérieure ivoire + fil de progression vert sapin, navigation basse sur mobile, colonne ≤ 64rem.
    Ambiance : papier beige chaud, vert sapin (action), bordeaux (repères forts), sans dégradés ni ombres lourdes. */
 :root {
-    --bg: #fbf8f3; --surface: #fffdf9; --surface-2: #f5efe4; --hover: #f5efe4; --ink: #1f1a17; --muted: #5c534a; --line: #e6dec8; --line-soft: #eae2d3;
+    --bg: #f3ede2; --surface: #faf6ee; --surface-2: #ede5d6; --hover: #ebe2d1; --ink: #1f1a17; --muted: #5c534a; --line: #e0d5bf; --line-soft: #e8dfcd;
     --accent: #1e4d3b; --accent-hover: #123125; --accent-ink: #fffdf9; --accent-soft: #e6f2ec;
     --red: #8b2626; --red-hover: #5c1616; --red-ink: #fffdf9; --red-soft: #fbeeee;
     --de: #1e4d3b; --de-soft: #e6f2ec; --het: #8b2626; --het-soft: #f8eaea;
     --ok: #1e4d3b; --ok-soft: #e6f2ec; --ok-line: #b7dfc9; --warn: #854d0e; --warn-soft: #fdf9e6; --warn-line: #e7dec0;
     --bad: #8b2626; --bad-soft: #fef2f2; --bad-line: #f3c6c6; --new: #d6ccb8;
-    --shadow-xs: 0 1px 2px rgba(70, 50, 30, 0.05);
+    --shadow-xs: none;
   --font-sans: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
 }
@@ -105,3 +105,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 tbody tr { border-color: var(--line-soft) !important; transition: background-color .12s; }
 tbody tr:hover { background: var(--hover); }
 h1, h2, h3 { letter-spacing: -0.018em; }
+
+/* titres de page : petit repère bordeaux */
+main h2.text-2xl { display: flex; align-items: center; gap: .6rem; }
+main h2.text-2xl::before { content: ""; flex: none; width: 5px; height: .9em; border-radius: 2px; background: var(--red); }

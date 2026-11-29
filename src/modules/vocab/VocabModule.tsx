@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import type { Mastery, VocabEntry } from '../../types'
 import { useStore } from '../../lib/store'
-import { cardMastery, describeInterval, isDue } from '../../lib/srs'
+import { cardMastery, isDue } from '../../lib/srs'
 import { DOSSIERS, dossierLabel, inSession } from '../../data/course'
 import { EXERCISE_SETS } from '../../data/exerciseSets'
 import { copy, download, makeCustom, parseVocabLines, toAnki, toCsv, toQuizlet } from '../../lib/io'
@@ -21,7 +21,7 @@ export default function VocabModule() {
   const [tab, setTab] = useState<Tab>('liste')
   const [f, setF] = useState<Filters>({ dossiers: [], parts: [], status: '', kind: '', q: '' })
   const [showFilters, setShowFilters] = useState(false)
-  const activeFilters = [f.status, f.kind].filter(Boolean).length
+  const activeFilters = [f.status, f.kind, state.settings.includeComplement].filter(Boolean).length
 
   const sessionVocab = useMemo(() => vocab.filter((v) => inSession(v.session, state.session)), [vocab, state.session])
   const dossiers = DOSSIERS.filter((d) => sessionVocab.some((v) => v.dossier === d.id))
@@ -72,11 +72,7 @@ export default function VocabModule() {
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <h2 className="text-2xl font-semibold">Vocabulaire</h2>
-          <p className="text-muted">{sessionVocab.length} termes {state.settings.includeComplement ? '(Woordenschat + complément)' : 'des parties « Woordenschat »'} · programme de {state.session === 'janvier' ? 'janvier' : 'juin (toute l’année)'} · <span className="font-semibold text-de">de</span> / <span className="font-semibold text-het">het</span></p>
-          <label className="mt-2 inline-flex items-center gap-2 text-sm text-muted">
-            <input type="checkbox" checked={state.settings.includeComplement} onChange={(e) => setSettings({ includeComplement: e.target.checked })} className="accent-[var(--accent)]" />
-            Ajouter le vocabulaire complémentaire (mots des textes, listes et exercices hors « Woordenschat », taalsteun du dossier 6)
-          </label>
+          <p className="text-muted">{sessionVocab.length} mots · <span className="font-semibold text-de">de</span> / <span className="font-semibold text-het">het</span></p>
         </div>
       </div>
       <section className="flex flex-col gap-3 rounded-xl border border-line bg-surface p-3 sm:p-4" aria-label="Sélection des dossiers et sous-parties">
@@ -120,13 +116,13 @@ export default function VocabModule() {
       </div>
 
       {tab !== 'syllabus' && (
-        <div className="flex gap-2 md:hidden">
+        <div className="flex gap-2">
           <input aria-label="Recherche" className={inputCls} placeholder="Rechercher un mot NL ou FR…" value={f.q} onChange={(e) => setF({ ...f, q: e.target.value })} />
           <Btn onClick={() => setShowFilters((v) => !v)} aria-expanded={showFilters}>Filtres{activeFilters ? ` (${activeFilters})` : ''}</Btn>
         </div>
       )}
       {tab !== 'syllabus' && (
-        <div className={cx('grid-cols-2 gap-3 rounded-xl border border-line bg-surface p-3 md:grid md:grid-cols-3', showFilters ? 'grid' : 'hidden')}>
+        <div className={cx('grid-cols-2 gap-3 rounded-xl border border-line bg-surface p-3 sm:grid-cols-3', showFilters ? 'grid' : 'hidden')}>
           <Field label="Statut" htmlFor="f-status">
             <select id="f-status" className={inputCls} value={f.status} onChange={(e) => setF({ ...f, status: e.target.value as Filters['status'] })}>
               <option value="">Tous</option><option value="new">Non commencé</option><option value="review">À revoir</option><option value="mastered">Maîtrisé</option><option value="due">À réviser maintenant</option>
@@ -137,9 +133,10 @@ export default function VocabModule() {
               <option value="">Toutes</option><option value="nom">Noms (de/het)</option><option value="verbe">Verbes</option><option value="expression">Expressions</option><option value="adj./adv.">Adjectifs / adverbes</option>
             </select>
           </Field>
-          <div className="hidden md:block"><Field label="Recherche" htmlFor="f-q">
-            <input id="f-q" className={inputCls} placeholder="mot NL ou FR…" value={f.q} onChange={(e) => setF({ ...f, q: e.target.value })} />
-          </Field></div>
+          <label className="col-span-2 flex items-start gap-2 text-sm text-muted sm:col-span-1 sm:self-end sm:pb-2">
+            <input type="checkbox" checked={state.settings.includeComplement} onChange={(e) => setSettings({ includeComplement: e.target.checked })} className="mt-1 accent-[var(--accent)]" />
+            Inclure le vocabulaire hors « Woordenschat » (textes, exercices)
+          </label>
         </div>
       )}
 
@@ -239,7 +236,7 @@ function VocabList({ list }: { list: VocabEntry[] }) {
                   {v.example && <p className="italic"><ExampleText text={v.example.length > 220 ? v.example.slice(0, 220) + '…' : v.example} term={v.term} /></p>}
                   {v.collocations.length > 0 && <p className="mt-1 text-xs text-accent">{v.collocations.join(' · ')}</p>}
                 </td>
-                <td className="px-3 py-2.5"><MasteryPill m={cardMastery(state.cards[v.id])} /><div className="mt-1 text-xs text-muted">{describeInterval(state.cards[v.id])}</div></td>
+                <td className="px-3 py-2.5"><MasteryPill m={cardMastery(state.cards[v.id])} /></td>
                 <td className="px-3 py-2.5 text-right">
                   <RowActions v={v} confirm={confirmDel === v.id} onEdit={() => setEditing(v)} onAskDel={() => setConfirmDel(v.id)} onDel={() => { removeVocab(v.id); setConfirmDel(null) }} onCancel={() => setConfirmDel(null)} />
                 </td>

@@ -3,7 +3,7 @@ import { DOSSIERS, EXAMS, inSession } from '../data/course'
 import { useStore } from '../lib/store'
 import { grammarTally, irregularTally, oralTally, pct, vocabTally, type Tally } from '../lib/progress'
 import { isDue } from '../lib/srs'
-import { Btn, cx, StackBar, TallyLegend } from '../components/ui'
+import { Btn, cx, StackBar } from '../components/ui'
 
 export type Route = 'accueil' | 'vocab' | 'grammaire' | 'verbes' | 'oral' | 'donnees'
 
@@ -50,15 +50,9 @@ export default function Dashboard({ go }: { go: (r: Route) => void }) {
             const cur = k.tally(s)
             return (
               <button key={k.key} onClick={() => go(k.key)} className="flex flex-col gap-3 rounded-2xl border border-line bg-surface p-5 text-left hover:border-accent">
-                <span className="flex items-baseline justify-between gap-2"><span className="font-display text-lg font-bold">{k.label}</span><span className="tabular font-mono text-2xl font-semibold">{pct(cur)}%</span></span>
+                <span className="flex items-baseline justify-between gap-2"><span className="font-display text-lg font-bold">{k.label}</span><span className="tabular font-mono text-2xl font-semibold text-accent">{pct(cur)}%</span></span>
                 <StackBar t={cur} />
-                <TallyLegend t={cur} />
-                <span className="border-t border-line pt-2 text-xs text-muted">
-                  {(['janvier', 'juin'] as Session[]).map((x) => {
-                    const t = k.tally(x, true)
-                    return <span key={x} className="tabular mr-3 inline-block">{x === 'janvier' ? 'Janvier' : 'Ajouts juin'} : {t.mastered}/{t.total} {k.sub}</span>
-                  })}
-                </span>
+                <span className="tabular text-sm text-muted"><b className="text-ink">{cur.mastered}</b> / {cur.total} {k.sub} maîtrisés{cur.review ? <> · <b className="text-bad">{cur.review}</b> à revoir</> : null}</span>
               </button>
             )
           })}
@@ -71,7 +65,7 @@ export default function Dashboard({ go }: { go: (r: Route) => void }) {
           <table className="w-full min-w-[40rem] border-collapse text-left">
             <thead className="bg-surface-2"><tr className="label"><th className="px-4 py-2">Dossier</th><th className="px-4 py-2">Session</th><th className="px-4 py-2">Vocabulaire</th><th className="px-4 py-2">Oral</th></tr></thead>
             <tbody>
-              {DOSSIERS.map((d) => {
+              {DOSSIERS.filter((d) => inSession(d.session, s)).map((d) => {
                 const active = inSession(d.session, s) || (d.id === 6)
                 const vt = vocabTally(vocab, state, s, false, d.id)
                 const ot = oralTally(state, s, false, d.id)
@@ -87,7 +81,7 @@ export default function Dashboard({ go }: { go: (r: Route) => void }) {
             </tbody>
           </table>
         </div>
-        <p className="text-sm text-muted">Légende : <span className="font-semibold text-ok">maîtrisé</span> (mot revu avec succès à intervalle ≥ 7 jours ; fiche ≥ 80 % d’exercices justes ; oral ≥ 2,5/3), <span className="font-semibold text-warn">à revoir</span>, <span className="font-semibold">non commencé</span>.</p>
+        <p className="text-xs text-muted">Maîtrisé = mot revu avec succès après ≥ 7 jours · fiche ≥ 80 % juste · oral ≥ 2,5/3.</p>
       </section>
     </div>
   )

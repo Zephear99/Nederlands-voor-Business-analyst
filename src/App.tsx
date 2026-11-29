@@ -45,7 +45,7 @@ function applyTheme(t: Theme) {
   if (t === 'system') delete root.dataset.theme
   else root.dataset.theme = t
   const dark = t === 'dark' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches)
-  document.querySelectorAll('meta[name="theme-color"]').forEach((m) => m.setAttribute('content', dark ? '#1e1a16' : '#fffdf9'))
+  document.querySelectorAll('meta[name="theme-color"]').forEach((m) => m.setAttribute('content', dark ? '#1e1a16' : '#faf6ee'))
 }
 function useTheme() {
   const [theme, setTheme] = useState<Theme>(() => {
