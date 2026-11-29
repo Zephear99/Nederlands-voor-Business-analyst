@@ -1,5 +1,5 @@
 // Service worker minimal : l'app reste utilisable hors ligne après la première visite.
-const CACHE = 'ndls-v1'
+const CACHE = 'ndls-v2'
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', './index.html', './manifest.webmanifest'])).then(() => self.skipWaiting()))

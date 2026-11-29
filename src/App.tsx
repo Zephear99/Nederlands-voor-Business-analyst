@@ -1,6 +1,7 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { useStore } from './lib/store'
 import { cx } from './components/ui'
+import Logo from './components/Logo'
 import Dashboard, { type Route } from './modules/Dashboard'
 import VocabModule from './modules/vocab/VocabModule'
 import GrammarModule from './modules/grammar/GrammarModule'
@@ -111,7 +112,7 @@ export default function App() {
       <header className="sticky z-20 border-b border-line bg-surface" style={{ top: 'env(safe-area-inset-top, 0px)' }}>
         <div className="gutter mx-auto flex h-14 max-w-5xl items-center justify-between gap-3">
           <button onClick={() => go('accueil')} className="flex items-center gap-2.5 text-left" aria-label="NDLS Trainer, accueil">
-            <span className="grid h-7 w-7 place-items-center rounded-md bg-accent font-mono text-[0.7rem] font-semibold text-accent-ink">NL</span>
+            <Logo size={30} />
             <span className="leading-tight">
               <span className="block whitespace-nowrap text-[0.95rem] font-semibold">NDLS Trainer</span>
             </span>
