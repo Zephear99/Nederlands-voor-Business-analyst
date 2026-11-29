@@ -242,7 +242,7 @@ export function Quiz({ pool, all }: { pool: VocabEntry[]; all: VocabEntry[] }) {
         )}
 
         {res && (
-          <div className={cx('mt-4 rounded-lg p-4', res.verdict === 'exact' ? 'bg-ok-soft' : res.verdict === 'close' ? 'bg-warn-soft' : 'bg-bad-soft')} role="status">
+          <div className={cx('mt-4 rounded-lg p-4', res.verdict === 'exact' ? 'border border-ok-line bg-ok-soft' : res.verdict === 'close' ? 'border border-warn-line bg-warn-soft' : 'border border-bad-line bg-bad-soft')} role="status">
             <p className={cx('font-bold', res.verdict === 'exact' ? 'text-ok' : res.verdict === 'close' ? 'text-warn' : 'text-bad')}>
               {res.verdict === 'exact' ? 'Juste' : res.verdict === 'close' ? 'Presque juste (compté « difficile »)' : 'Faux'}
             </p>
@@ -319,7 +319,7 @@ export function Cloze({ pool }: { pool: VocabEntry[] }) {
           {!res && <><Btn type="submit" variant="primary">Vérifier</Btn><Btn type="button" variant="ghost" onClick={() => setHint(true)}>Indice</Btn></>}
         </form>
         {res && (
-          <div className={cx('mt-4 rounded-lg p-4', res.verdict === 'wrong' ? 'bg-bad-soft' : 'bg-ok-soft')} role="status">
+          <div className={cx('mt-4 rounded-lg p-4', res.verdict === 'wrong' ? 'border border-bad-line bg-bad-soft' : 'border border-ok-line bg-ok-soft')} role="status">
             <p className={cx('font-bold', res.verdict === 'wrong' ? 'text-bad' : 'text-ok')}>{res.verdict === 'exact' ? 'Juste' : res.verdict === 'close' ? 'Presque juste' : 'Faux'}</p>
             <p>Terme : <Term term={q.term} article={q.article} className="font-semibold" /> {q.forms && <span className="font-mono text-sm text-muted">{q.forms}</span>} — {q.fr}</p>
             <Btn ref={nextRef} variant="primary" className="mt-3" onClick={next}>Suivant</Btn>

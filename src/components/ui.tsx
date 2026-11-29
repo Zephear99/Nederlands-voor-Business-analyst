@@ -24,10 +24,10 @@ export function Btn({ variant = 'soft', size = 'md', className, ...p }: BtnProps
       className={cx(
         'inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-colors',
         size === 'sm' ? 'px-3 py-1.5 text-sm' : 'px-4 py-2',
-        variant === 'primary' && 'bg-accent text-accent-ink hover:opacity-90',
-        variant === 'soft' && 'border border-line bg-surface text-ink hover:bg-surface-2',
+        variant === 'primary' && 'bg-accent text-accent-ink hover:bg-accent-hover',
+        variant === 'soft' && 'border border-line bg-surface text-ink hover:bg-hover',
         variant === 'ghost' && 'text-muted hover:text-ink hover:bg-surface-2',
-        variant === 'danger' && 'bg-bad-soft text-bad hover:opacity-90',
+        variant === 'danger' && 'border border-bad-line bg-bad-soft text-bad hover:bg-red hover:text-red-ink',
         className,
       )}
     />
@@ -58,9 +58,9 @@ export function Term({ term, article, className }: { term: string; article: stri
 const M_LABEL: Record<Mastery, string> = { mastered: 'Maîtrisé', review: 'À revoir', new: 'Non commencé' }
 export function MasteryPill({ m }: { m: Mastery }) {
   return (
-    <span className={cx('inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-2 py-0.5 text-xs font-semibold',
-      m === 'mastered' && 'bg-ok-soft text-ok', m === 'review' && 'bg-warn-soft text-warn', m === 'new' && 'bg-surface-2 text-muted')}>
-      <span className={cx('h-1.5 w-1.5 rounded-full', m === 'mastered' && 'bg-ok', m === 'review' && 'bg-warn', m === 'new' && 'bg-new')} />
+    <span className={cx('inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border px-2 py-0.5 text-xs font-semibold',
+      m === 'mastered' && 'border-ok-line bg-ok-soft text-ok', m === 'review' && 'border-bad-line', m === 'new' && 'border-line', m === 'review' && 'bg-bad-soft text-bad', m === 'new' && 'bg-surface-2 text-muted')}>
+      <span className={cx('h-1.5 w-1.5 rounded-full', m === 'mastered' && 'bg-ok', m === 'review' && 'bg-bad', m === 'new' && 'bg-new')} />
       {M_LABEL[m]}
     </span>
   )
@@ -72,7 +72,7 @@ export function StackBar({ t, className }: { t: Tally; className?: string }) {
     <div className={cx('flex h-2.5 w-full overflow-hidden rounded-full bg-surface-2', className)} role="img"
       aria-label={`${t.mastered} maîtrisés, ${t.review} à revoir, ${t.new} non commencés sur ${t.total}`}>
       <div className="bg-ok" style={{ width: w(t.mastered) }} />
-      <div className="bg-warn" style={{ width: w(t.review) }} />
+      <div className="bg-bad/70" style={{ width: w(t.review) }} />
     </div>
   )
 }
@@ -81,7 +81,7 @@ export function TallyLegend({ t }: { t: Tally }) {
   return (
     <div className="tabular flex flex-wrap gap-x-3 gap-y-1 text-xs text-muted">
       <span><b className="text-ok">{t.mastered}</b> maîtrisés</span>
-      <span><b className="text-warn">{t.review}</b> à revoir</span>
+      <span><b className="text-bad">{t.review}</b> à revoir</span>
       <span><b className="text-ink">{t.new}</b> non commencés</span>
     </div>
   )

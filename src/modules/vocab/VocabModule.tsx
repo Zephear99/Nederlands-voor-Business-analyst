@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react'
 import type { Mastery, VocabEntry } from '../../types'
 import { useStore } from '../../lib/store'
 import { cardMastery, describeInterval, isDue } from '../../lib/srs'
-import { DOSSIERS, inSession } from '../../data/course'
+import { DOSSIERS, dossierLabel, inSession } from '../../data/course'
 import { EXERCISE_SETS } from '../../data/exerciseSets'
 import { copy, download, makeCustom, parseVocabLines, toAnki, toCsv, toQuizlet } from '../../lib/io'
 import { Btn, cx, ExampleText, Field, inputCls, MasteryPill, selectSm, Tabs, Term } from '../../components/ui'
@@ -46,6 +46,14 @@ export default function VocabModule() {
           <p className="text-muted">{sessionVocab.length} termes au programme de {state.session === 'janvier' ? 'janvier' : 'juin (toute l’année)'} · couleurs : <span className="font-semibold text-de">de</span> / <span className="font-semibold text-het">het</span></p>
         </div>
       </div>
+      <div role="radiogroup" aria-label="Thème (dossier)" className="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0">
+        {[{ id: 0, label: 'Tous les thèmes' }, ...dossiers.map((d) => ({ id: d.id, label: dossierLabel(d, state.session) }))].map((o) => (
+          <button key={o.id} role="radio" aria-checked={f.dossier === o.id} onClick={() => setF({ ...f, dossier: o.id, theme: '' })}
+            className={cx('shrink-0 whitespace-nowrap rounded-full border px-3 py-1 text-sm transition-colors', f.dossier === o.id ? 'border-accent bg-accent text-accent-ink' : 'border-line bg-surface text-muted hover:bg-hover hover:text-ink')}>
+            {o.label}
+          </button>
+        ))}
+      </div>
       <div>
         <Tabs<Tab> label="Mode d’apprentissage" value={tab} onChange={setTab} options={[
           { value: 'liste', label: 'Liste' }, { value: 'flashcards', label: 'Flashcards' }, { value: 'quiz', label: 'QCM & traduction' },
@@ -60,15 +68,9 @@ export default function VocabModule() {
         </div>
       )}
       {tab !== 'syllabus' && (
-        <div className={cx('grid-cols-2 gap-3 rounded-xl border border-line bg-surface p-3 md:grid md:grid-cols-5', showFilters ? 'grid' : 'hidden')}>
-          <Field label="Dossier" htmlFor="f-dossier">
-            <select id="f-dossier" className={inputCls} value={f.dossier} onChange={(e) => setF({ ...f, dossier: Number(e.target.value), theme: '' })}>
-              <option value={0}>Tous</option>
-              {dossiers.map((d) => <option key={d.id} value={d.id}>D{d.id} · {d.nl}</option>)}
-            </select>
-          </Field>
-          <Field label="Thème" htmlFor="f-theme">
-            <select id="f-theme" className={inputCls} value={f.theme} onChange={(e) => setF({ ...f, theme: e.target.value })} disabled={!themes.length}>
+        <div className={cx('grid-cols-2 gap-3 rounded-xl border border-line bg-surface p-3 md:grid md:grid-cols-4', showFilters ? 'grid' : 'hidden')}>
+          <Field label="Sous-partie" htmlFor="f-theme">
+            <select id="f-theme" className={inputCls} value={f.theme} onChange={(e) => setF({ ...f, theme: e.target.value })} disabled={!f.dossier || themes.length < 2}>
               <option value="">Tous</option>
               {themes.map((t) => <option key={t} value={t}>{t}</option>)}
             </select>

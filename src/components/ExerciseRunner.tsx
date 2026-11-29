@@ -94,7 +94,7 @@ export default function ExerciseRunner({ exercises, title, onExit }: Props) {
           </div>
           <ExerciseView key={ex.id + runKey} ex={ex} disabled={!!result} onSubmit={submit} />
           {result && (
-            <div className={cx('mt-4 rounded-lg p-4', result.ok ? 'bg-ok-soft' : 'bg-bad-soft')} role="status">
+            <div className={cx('mt-4 rounded-lg p-4', result.ok ? 'border border-ok-line bg-ok-soft' : 'border border-bad-line bg-bad-soft')} role="status">
               <p className={cx('font-bold', result.ok ? 'text-ok' : 'text-bad')}>{result.ok ? 'Correct' : 'Pas tout à fait'}</p>
               {result.detail.map((d, k) => <p key={k} className="mt-1 text-ink"><Rich text={d} /></p>)}
               {ex.explain && <p className="mt-2 text-ink"><span className="font-semibold">Règle : </span><Rich text={ex.explain} /></p>}

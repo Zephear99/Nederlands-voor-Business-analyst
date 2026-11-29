@@ -42,7 +42,7 @@ function Bank({ questions, onLaunch }: { questions: OralQuestion[]; onLaunch: (i
     <div className="flex flex-col gap-4">
       <div className="flex flex-wrap gap-2">
         <Btn size="sm" variant={dossier === 0 ? 'primary' : 'soft'} onClick={() => setDossier(0)}>Tous</Btn>
-        {ds.map((d) => <Btn key={d.id} size="sm" variant={dossier === d.id ? 'primary' : 'soft'} onClick={() => setDossier(d.id)} title={d.nl}>D{d.id}<span className="hidden sm:inline"> · {d.nl}</span></Btn>)}
+        {ds.map((d) => <Btn key={d.id} size="sm" variant={dossier === d.id ? 'primary' : 'soft'} onClick={() => setDossier(d.id)} title={d.nl}><span className="sm:hidden">D{d.id}</span><span className="hidden sm:inline">{d.id}. {d.nl}{d.id === 6 && state.session === 'janvier' ? ' (punten 1-2)' : ''}</span></Btn>)}
       </div>
       {ds.filter((d) => !dossier || d.id === dossier).map((d) => (
         <section key={d.id} className="flex flex-col gap-2">
@@ -98,7 +98,7 @@ function QuestionDetail({ q, onLaunch }: { q: OralQuestion; onLaunch: () => void
 function Model({ q }: { q: OralQuestion }) {
   if (!q.model) return null
   return (
-    <div className="rounded-xl bg-accent-soft p-4">
+    <div className="rounded-lg border border-ok-line bg-accent-soft p-4">
       <p className="label">Réponse modèle (niveau B1-B2) — remplace les [ ] par tes informations réelles</p>
       <div className="mt-2 flex flex-col gap-1 leading-relaxed">{q.model.text.split('\n').map((l, k) => <p key={k}>{l}</p>)}</div>
       <p className="label mt-4">Pourquoi cette réponse fonctionne</p>
@@ -224,7 +224,7 @@ function Simulation({ questions, initialId }: { questions: OralQuestion[]; initi
       </div>
 
       {(phase === 'prep' || phase === 'speak') && (
-        <div className={cx('rounded-xl p-5', phase === 'prep' ? 'bg-accent-soft' : 'bg-warn-soft')}>
+        <div className={cx('rounded-xl p-5', phase === 'prep' ? 'border border-ok-line bg-accent-soft' : 'border border-bad-line bg-red-soft')}>
           <div className="flex flex-wrap items-center justify-between gap-4">
             <div>
               <p className="label">{phase === 'prep' ? 'Préparation' : 'Prise de parole'}</p>
@@ -235,7 +235,7 @@ function Simulation({ questions, initialId }: { questions: OralQuestion[]; initi
               <Btn variant="primary" onClick={() => setPhase(phase === 'prep' ? 'speak' : 'eval')}>{phase === 'prep' ? 'Je suis prêt·e : parler' : 'Terminer'}</Btn>
             </div>
           </div>
-          <div className="mt-3 h-2 overflow-hidden rounded-full bg-surface"><div className={cx('h-full', phase === 'prep' ? 'bg-accent' : 'bg-warn')} style={{ width: `${(left / total) * 100}%`, transition: 'width 1s linear' }} /></div>
+          <div className="mt-3 h-2 overflow-hidden rounded-full bg-surface"><div className={cx('h-full', phase === 'prep' ? 'bg-accent' : 'bg-red')} style={{ width: `${(left / total) * 100}%`, transition: 'width 1s linear' }} /></div>
           {phase === 'prep' ? (
             <>
               <label className="label mt-4 block" htmlFor="sim-notes">Mes mots-clés (pas de phrases complètes)</label>

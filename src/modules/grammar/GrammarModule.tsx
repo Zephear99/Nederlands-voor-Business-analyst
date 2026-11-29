@@ -90,8 +90,8 @@ function TopicView({ topic, onBack }: { topic: GrammarTopic; onBack: () => void 
 
 function BlockView({ b }: { b: Block }) {
   if (b.t === 'p') return <p><Rich text={b.text} /></p>
-  if (b.t === 'warn') return <p className="rounded-lg border-l-4 border-warn bg-warn-soft px-4 py-3"><Rich text={b.text} /></p>
-  if (b.t === 'tip') return <p className="rounded-lg border-l-4 border-accent bg-accent-soft px-4 py-3"><Rich text={b.text} /></p>
+  if (b.t === 'warn') return <p className="rounded-lg border border-l-4 border-warn-line border-l-warn bg-warn-soft px-4 py-3"><Rich text={b.text} /></p>
+  if (b.t === 'tip') return <p className="rounded-lg border border-l-4 border-ok-line border-l-accent bg-accent-soft px-4 py-3"><Rich text={b.text} /></p>
   if (b.t === 'table') return (
     <div className="overflow-x-auto rounded-xl border border-line bg-surface">
       <table className="w-full border-collapse text-left text-[0.95rem]">
@@ -201,7 +201,7 @@ function IrregularDrill() {
             {!res && <div className="sm:col-span-3"><Btn type="submit" variant="primary">Vérifier</Btn></div>}
           </form>
           {res && (
-            <div className={cx('mt-4 rounded-lg p-4', res.ovt && res.vd && res.aux ? 'bg-ok-soft' : 'bg-bad-soft')} role="status">
+            <div className={cx('mt-4 rounded-lg p-4', res.ovt && res.vd && res.aux ? 'border border-ok-line bg-ok-soft' : 'border border-bad-line bg-bad-soft')} role="status">
               <p className="font-semibold">{cur.inf} – {cur.ovt} – {cur.vd} <span className="text-muted">({cur.aux})</span></p>
               <Btn ref={nextRef} variant="primary" className="mt-3" onClick={next}>Suivant</Btn>
             </div>

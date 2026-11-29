@@ -7,6 +7,7 @@ import GrammarModule from './modules/grammar/GrammarModule'
 import OralModule from './modules/oral/OralModule'
 import DataModule from './modules/DataModule'
 import type { Session } from './types'
+import { grammarTally, oralTally, vocabTally } from './lib/progress'
 
 // ------------------------------------------------------------------ icônes (trait 1.6 px, style sobre)
 const I = ({ children }: { children: ReactNode }) => (
@@ -41,7 +42,7 @@ function applyTheme(t: Theme) {
   if (t === 'system') delete root.dataset.theme
   else root.dataset.theme = t
   const dark = t === 'dark' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches)
-  document.querySelectorAll('meta[name="theme-color"]').forEach((m) => m.setAttribute('content', dark ? '#181a1d' : '#ffffff'))
+  document.querySelectorAll('meta[name="theme-color"]').forEach((m) => m.setAttribute('content', dark ? '#1e1a16' : '#fffdf9'))
 }
 function useTheme() {
   const [theme, setTheme] = useState<Theme>(() => {
@@ -73,7 +74,7 @@ function SessionSwitch({ value, onChange }: { value: Session; onChange: (s: Sess
     <div role="radiogroup" aria-label="Session d’examen" className="inline-flex rounded-lg border border-line p-0.5 text-sm">
       {(['janvier', 'juin'] as Session[]).map((s) => (
         <button key={s} role="radio" aria-checked={value === s} onClick={() => onChange(s)}
-          className={cx('whitespace-nowrap rounded-md px-2.5 py-1 font-medium sm:px-3', value === s ? 'bg-accent text-accent-ink' : 'text-muted hover:text-ink')}>
+          className={cx('whitespace-nowrap rounded-md px-2.5 py-1 font-medium sm:px-3', value === s ? 'bg-red text-red-ink' : 'text-muted hover:text-ink')}>
           <span className="xl:hidden">{s === 'janvier' ? 'Janvier' : 'Juin'}</span>
           <span className="hidden xl:inline">Examen de {s}</span>
         </button>
@@ -83,7 +84,10 @@ function SessionSwitch({ value, onChange }: { value: Session; onChange: (s: Sess
 }
 
 export default function App() {
-  const { state, setSession } = useStore()
+  const { state, vocab, setSession } = useStore()
+  // fil de progression global (mots + fiches + consignes maîtrisés) pour la session choisie
+  const tallies = [vocabTally(vocab, state, state.session), grammarTally(state, state.session), oralTally(state, state.session)]
+  const overall = Math.round((tallies.reduce((a, t) => a + (t.total ? t.mastered / t.total : 0), 0) / tallies.length) * 100)
   const [route, setRoute] = useState<Route>(readHash)
   const [navKey, setNavKey] = useState(0) // cliquer sur un module le ramène à son accueil
 
@@ -112,7 +116,7 @@ export default function App() {
           <nav aria-label="Modules" className="hidden items-center gap-1 lg:flex">
             {ROUTES.map((r) => (
               <button key={r.id} onClick={() => go(r.id)} aria-current={route === r.id ? 'page' : undefined}
-                className={cx('whitespace-nowrap rounded-md px-3 py-1.5 text-sm transition-colors', route === r.id ? 'bg-surface-2 font-semibold text-ink' : 'text-muted hover:text-ink')}>
+                className={cx('whitespace-nowrap rounded-md px-3 py-1.5 text-sm transition-colors', route === r.id ? 'bg-accent-soft font-semibold text-accent' : 'text-muted hover:bg-hover hover:text-ink')}>
                 {r.label}
               </button>
             ))}
@@ -121,6 +125,9 @@ export default function App() {
             <SessionSwitch value={state.session} onChange={setSession} />
             <ThemeButton />
           </div>
+        </div>
+        <div className="h-[3px] w-full bg-line-soft" role="progressbar" aria-label={`Progression globale ${state.session}`} aria-valuenow={overall} aria-valuemin={0} aria-valuemax={100} title={`Progression ${state.session} : ${overall} % maîtrisé`}>
+          <div className="h-full bg-accent transition-[width] duration-500" style={{ width: `${overall}%` }} />
         </div>
       </header>
 
