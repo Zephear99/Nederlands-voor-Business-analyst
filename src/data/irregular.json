@@ -1,0 +1,1108 @@
+[
+{
+"inf": "bakken",
+"ovt": "bakte",
+"vd": "gebakken",
+"fr": "cuire",
+"aux": "hebben"
+},
+{
+"inf": "bedriegen",
+"ovt": "bedroog",
+"vd": "bedrogen",
+"fr": "tromper",
+"aux": "hebben"
+},
+{
+"inf": "beginnen",
+"ovt": "begon",
+"vd": "begonnen",
+"fr": "commencer",
+"aux": "zijn"
+},
+{
+"inf": "bergen",
+"ovt": "borg",
+"vd": "geborgen",
+"fr": "ranger",
+"aux": "hebben"
+},
+{
+"inf": "bevelen",
+"ovt": "beval, bevalen",
+"vd": "bevolen",
+"fr": "ordonner",
+"aux": "hebben"
+},
+{
+"inf": "bidden",
+"ovt": "bad, baden",
+"vd": "gebeden",
+"fr": "prier",
+"aux": "hebben"
+},
+{
+"inf": "bieden",
+"ovt": "bood",
+"vd": "geboden",
+"fr": "offrir",
+"aux": "hebben"
+},
+{
+"inf": "bijten",
+"ovt": "beet",
+"vd": "gebeten",
+"fr": "mordre",
+"aux": "hebben"
+},
+{
+"inf": "binden",
+"ovt": "bond",
+"vd": "gebonden",
+"fr": "lier",
+"aux": "hebben"
+},
+{
+"inf": "blazen",
+"ovt": "blies",
+"vd": "geblazen",
+"fr": "souffler",
+"aux": "hebben"
+},
+{
+"inf": "blijken",
+"ovt": "bleek",
+"vd": "gebleken",
+"fr": "apparaître, s'avérer",
+"aux": "zijn"
+},
+{
+"inf": "blijven",
+"ovt": "bleef",
+"vd": "gebleven",
+"fr": "rester",
+"aux": "zijn"
+},
+{
+"inf": "blinken",
+"ovt": "blonk",
+"vd": "geblonken",
+"fr": "briller",
+"aux": "hebben"
+},
+{
+"inf": "breken",
+"ovt": "brak, braken",
+"vd": "gebroken",
+"fr": "casser",
+"aux": "hebben/zijn"
+},
+{
+"inf": "brengen",
+"ovt": "bracht",
+"vd": "gebracht",
+"fr": "apporter",
+"aux": "hebben"
+},
+{
+"inf": "buigen",
+"ovt": "boog",
+"vd": "gebogen",
+"fr": "courber",
+"aux": "hebben"
+},
+{
+"inf": "denken",
+"ovt": "dacht",
+"vd": "gedacht",
+"fr": "penser",
+"aux": "hebben"
+},
+{
+"inf": "doen",
+"ovt": "deed",
+"vd": "gedaan",
+"fr": "faire",
+"aux": "hebben"
+},
+{
+"inf": "dragen",
+"ovt": "droeg",
+"vd": "gedragen",
+"fr": "porter",
+"aux": "hebben"
+},
+{
+"inf": "drijven",
+"ovt": "dreef",
+"vd": "gedreven",
+"fr": "flotter",
+"aux": "hebben/zijn"
+},
+{
+"inf": "drinken",
+"ovt": "dronk",
+"vd": "gedronken",
+"fr": "boire",
+"aux": "hebben"
+},
+{
+"inf": "duiken",
+"ovt": "dook",
+"vd": "gedoken",
+"fr": "plonger",
+"aux": "hebben/zijn"
+},
+{
+"inf": "dwingen",
+"ovt": "dwong",
+"vd": "gedwongen",
+"fr": "forcer",
+"aux": "hebben"
+},
+{
+"inf": "eten",
+"ovt": "at, aten",
+"vd": "gegeten",
+"fr": "manger",
+"aux": "hebben"
+},
+{
+"inf": "fluiten",
+"ovt": "floot",
+"vd": "gefloten",
+"fr": "siffler",
+"aux": "hebben"
+},
+{
+"inf": "gaan",
+"ovt": "ging",
+"vd": "gegaan",
+"fr": "aller",
+"aux": "zijn"
+},
+{
+"inf": "gelden",
+"ovt": "gold",
+"vd": "gegolden",
+"fr": "valoir",
+"aux": "hebben"
+},
+{
+"inf": "genezen",
+"ovt": "genas, genazen",
+"vd": "genezen",
+"fr": "guérir",
+"aux": "hebben/zijn"
+},
+{
+"inf": "genieten",
+"ovt": "genoot",
+"vd": "genoten",
+"fr": "jouir",
+"aux": "hebben"
+},
+{
+"inf": "geven",
+"ovt": "gaf, gaven",
+"vd": "gegeven",
+"fr": "donner",
+"aux": "hebben"
+},
+{
+"inf": "gieten",
+"ovt": "goot",
+"vd": "gegoten",
+"fr": "verser",
+"aux": "hebben"
+},
+{
+"inf": "glijden",
+"ovt": "gleed",
+"vd": "gegleden",
+"fr": "glisser",
+"aux": "hebben/zijn"
+},
+{
+"inf": "glimmen",
+"ovt": "glom",
+"vd": "geglommen",
+"fr": "luire",
+"aux": "hebben"
+},
+{
+"inf": "graven",
+"ovt": "groef",
+"vd": "gegraven",
+"fr": "creuser",
+"aux": "hebben"
+},
+{
+"inf": "grijpen",
+"ovt": "greep",
+"vd": "gegrepen",
+"fr": "saisir",
+"aux": "hebben"
+},
+{
+"inf": "hangen",
+"ovt": "hing",
+"vd": "gehangen",
+"fr": "pendre",
+"aux": "hebben"
+},
+{
+"inf": "hebben",
+"ovt": "had",
+"vd": "gehad",
+"fr": "avoir",
+"aux": "hebben"
+},
+{
+"inf": "heffen",
+"ovt": "hief",
+"vd": "geheven",
+"fr": "soulever",
+"aux": "hebben"
+},
+{
+"inf": "helpen",
+"ovt": "hielp",
+"vd": "geholpen",
+"fr": "aider",
+"aux": "hebben"
+},
+{
+"inf": "heten",
+"ovt": "heette",
+"vd": "geheten",
+"fr": "s'appeler",
+"aux": "hebben"
+},
+{
+"inf": "houden",
+"ovt": "hield",
+"vd": "gehouden",
+"fr": "tenir",
+"aux": "hebben"
+},
+{
+"inf": "jagen",
+"ovt": "joeg / jaagde",
+"vd": "gejaagd",
+"fr": "chasser",
+"aux": "hebben"
+},
+{
+"inf": "kiezen",
+"ovt": "koos",
+"vd": "gekozen",
+"fr": "choisir",
+"aux": "hebben"
+},
+{
+"inf": "kijken",
+"ovt": "keek",
+"vd": "gekeken",
+"fr": "regarder",
+"aux": "hebben"
+},
+{
+"inf": "klimmen",
+"ovt": "klom",
+"vd": "geklommen",
+"fr": "grimper",
+"aux": "hebben/zijn"
+},
+{
+"inf": "klinken",
+"ovt": "klonk",
+"vd": "geklonken",
+"fr": "résonner",
+"aux": "hebben"
+},
+{
+"inf": "komen",
+"ovt": "kwam",
+"vd": "gekomen",
+"fr": "venir",
+"aux": "zijn"
+},
+{
+"inf": "kopen",
+"ovt": "kocht",
+"vd": "gekocht",
+"fr": "acheter",
+"aux": "hebben"
+},
+{
+"inf": "krijgen",
+"ovt": "kreeg",
+"vd": "gekregen",
+"fr": "recevoir",
+"aux": "hebben"
+},
+{
+"inf": "krimpen",
+"ovt": "kromp",
+"vd": "gekrompen",
+"fr": "rétrécir",
+"aux": "zijn"
+},
+{
+"inf": "kruipen",
+"ovt": "kroop",
+"vd": "gekropen",
+"fr": "ramper",
+"aux": "hebben/zijn"
+},
+{
+"inf": "kunnen",
+"ovt": "kon, konden",
+"vd": "gekund",
+"fr": "pouvoir",
+"aux": "hebben"
+},
+{
+"inf": "lachen",
+"ovt": "lachte",
+"vd": "gelachen",
+"fr": "rire",
+"aux": "hebben"
+},
+{
+"inf": "laden",
+"ovt": "laadde",
+"vd": "geladen",
+"fr": "charger",
+"aux": "hebben"
+},
+{
+"inf": "laten",
+"ovt": "liet",
+"vd": "gelaten",
+"fr": "laisser",
+"aux": "hebben"
+},
+{
+"inf": "lezen",
+"ovt": "las, lazen",
+"vd": "gelezen",
+"fr": "lire",
+"aux": "hebben"
+},
+{
+"inf": "liegen",
+"ovt": "loog",
+"vd": "gelogen",
+"fr": "mentir",
+"aux": "hebben"
+},
+{
+"inf": "liggen",
+"ovt": "lag, lagen",
+"vd": "gelegen",
+"fr": "être couché",
+"aux": "hebben"
+},
+{
+"inf": "lijden",
+"ovt": "leed",
+"vd": "geleden",
+"fr": "souffrir",
+"aux": "hebben"
+},
+{
+"inf": "lijken",
+"ovt": "leek",
+"vd": "geleken",
+"fr": "paraître",
+"aux": "hebben"
+},
+{
+"inf": "lopen",
+"ovt": "liep",
+"vd": "gelopen",
+"fr": "marcher",
+"aux": "hebben/zijn"
+},
+{
+"inf": "meten",
+"ovt": "mat, maten",
+"vd": "gemeten",
+"fr": "mesurer",
+"aux": "hebben"
+},
+{
+"inf": "moeten",
+"ovt": "moest",
+"vd": "gemoeten",
+"fr": "devoir",
+"aux": "hebben"
+},
+{
+"inf": "mogen",
+"ovt": "mocht",
+"vd": "gemogen",
+"fr": "pouvoir (permission)",
+"aux": "hebben"
+},
+{
+"inf": "nemen",
+"ovt": "nam, namen",
+"vd": "genomen",
+"fr": "prendre",
+"aux": "hebben"
+},
+{
+"inf": "ontmoeten",
+"ovt": "ontmoette",
+"vd": "ontmoet",
+"fr": "rencontrer",
+"aux": "hebben"
+},
+{
+"inf": "prijzen",
+"ovt": "prees",
+"vd": "geprezen",
+"fr": "louer, vanter",
+"aux": "hebben"
+},
+{
+"inf": "raden",
+"ovt": "raadde",
+"vd": "geraden",
+"fr": "deviner",
+"aux": "hebben"
+},
+{
+"inf": "rijden",
+"ovt": "reed",
+"vd": "gereden",
+"fr": "rouler, aller (véhicule)",
+"aux": "hebben/zijn"
+},
+{
+"inf": "roepen",
+"ovt": "riep",
+"vd": "geroepen",
+"fr": "appeler",
+"aux": "hebben"
+},
+{
+"inf": "ruiken",
+"ovt": "rook",
+"vd": "geroken",
+"fr": "sentir",
+"aux": "hebben"
+},
+{
+"inf": "scheiden",
+"ovt": "scheidde",
+"vd": "gescheiden",
+"fr": "séparer",
+"aux": "hebben/zijn"
+},
+{
+"inf": "schelden",
+"ovt": "schold",
+"vd": "gescholden",
+"fr": "insulter",
+"aux": "hebben"
+},
+{
+"inf": "schenken",
+"ovt": "schonk",
+"vd": "geschonken",
+"fr": "offrir",
+"aux": "hebben"
+},
+{
+"inf": "scheppen",
+"ovt": "schiep",
+"vd": "geschapen",
+"fr": "créer",
+"aux": "hebben"
+},
+{
+"inf": "scheren",
+"ovt": "schoor",
+"vd": "geschoren",
+"fr": "raser",
+"aux": "hebben"
+},
+{
+"inf": "schieten",
+"ovt": "schoot",
+"vd": "geschoten",
+"fr": "tirer (arme)",
+"aux": "hebben"
+},
+{
+"inf": "schijnen",
+"ovt": "scheen",
+"vd": "geschenen",
+"fr": "sembler",
+"aux": "hebben"
+},
+{
+"inf": "schrijven",
+"ovt": "schreef",
+"vd": "geschreven",
+"fr": "écrire",
+"aux": "hebben"
+},
+{
+"inf": "schrikken",
+"ovt": "schrok",
+"vd": "geschrokken",
+"fr": "prendre peur",
+"aux": "zijn"
+},
+{
+"inf": "schuiven",
+"ovt": "schoof",
+"vd": "geschoven",
+"fr": "glisser",
+"aux": "hebben"
+},
+{
+"inf": "slaan",
+"ovt": "sloeg",
+"vd": "geslagen",
+"fr": "frapper",
+"aux": "hebben"
+},
+{
+"inf": "slapen",
+"ovt": "sliep",
+"vd": "geslapen",
+"fr": "dormir",
+"aux": "hebben"
+},
+{
+"inf": "slijten",
+"ovt": "sleet",
+"vd": "gesleten",
+"fr": "s'user",
+"aux": "zijn"
+},
+{
+"inf": "sluiten",
+"ovt": "sloot",
+"vd": "gesloten",
+"fr": "fermer",
+"aux": "hebben"
+},
+{
+"inf": "smelten",
+"ovt": "smolt",
+"vd": "gesmolten",
+"fr": "fondre",
+"aux": "hebben/zijn"
+},
+{
+"inf": "smijten",
+"ovt": "smeet",
+"vd": "gesmeten",
+"fr": "jeter",
+"aux": "hebben"
+},
+{
+"inf": "snijden",
+"ovt": "sneed",
+"vd": "gesneden",
+"fr": "couper",
+"aux": "hebben"
+},
+{
+"inf": "snuiven",
+"ovt": "snoof",
+"vd": "gesnoven",
+"fr": "renifler",
+"aux": "hebben"
+},
+{
+"inf": "spannen",
+"ovt": "spande",
+"vd": "gespannen",
+"fr": "tendre",
+"aux": "hebben"
+},
+{
+"inf": "splijten",
+"ovt": "spleet",
+"vd": "gespleten",
+"fr": "fendre",
+"aux": "hebben"
+},
+{
+"inf": "spreken",
+"ovt": "sprak, spraken",
+"vd": "gesproken",
+"fr": "parler",
+"aux": "hebben"
+},
+{
+"inf": "springen",
+"ovt": "sprong",
+"vd": "gesprongen",
+"fr": "sauter",
+"aux": "hebben/zijn"
+},
+{
+"inf": "spuiten",
+"ovt": "spoot",
+"vd": "gespoten",
+"fr": "jaillir (=jet)",
+"aux": "hebben"
+},
+{
+"inf": "staan",
+"ovt": "stond",
+"vd": "gestaan",
+"fr": "être debout",
+"aux": "hebben"
+},
+{
+"inf": "steken",
+"ovt": "stak, staken",
+"vd": "gestoken",
+"fr": "piquer, fourrer",
+"aux": "hebben"
+},
+{
+"inf": "stelen",
+"ovt": "stal, stalen",
+"vd": "gestolen",
+"fr": "voler (=dérober)",
+"aux": "hebben"
+},
+{
+"inf": "sterven",
+"ovt": "stierf",
+"vd": "gestorven",
+"fr": "mourir",
+"aux": "zijn"
+},
+{
+"inf": "stijgen",
+"ovt": "steeg",
+"vd": "gestegen",
+"fr": "augmenter",
+"aux": "zijn"
+},
+{
+"inf": "strijden",
+"ovt": "streed",
+"vd": "gestreden",
+"fr": "lutter",
+"aux": "hebben"
+},
+{
+"inf": "strijken",
+"ovt": "streek",
+"vd": "gestreken",
+"fr": "repasser",
+"aux": "hebben"
+},
+{
+"inf": "treden",
+"ovt": "trad, traden",
+"vd": "getreden",
+"fr": "marcher",
+"aux": "zijn"
+},
+{
+"inf": "treffen",
+"ovt": "trof",
+"vd": "getroffen",
+"fr": "toucher, atteindre",
+"aux": "hebben"
+},
+{
+"inf": "trekken",
+"ovt": "trok",
+"vd": "getrokken",
+"fr": "tirer",
+"aux": "hebben/zijn"
+},
+{
+"inf": "vallen",
+"ovt": "viel",
+"vd": "gevallen",
+"fr": "tomber",
+"aux": "zijn"
+},
+{
+"inf": "vangen",
+"ovt": "ving",
+"vd": "gevangen",
+"fr": "attraper",
+"aux": "hebben"
+},
+{
+"inf": "varen",
+"ovt": "voer",
+"vd": "gevaren",
+"fr": "naviguer",
+"aux": "hebben/zijn"
+},
+{
+"inf": "vechten",
+"ovt": "vocht",
+"vd": "gevochten",
+"fr": "se battre",
+"aux": "hebben"
+},
+{
+"inf": "verdwijnen",
+"ovt": "verdween",
+"vd": "verdwenen",
+"fr": "disparaître",
+"aux": "zijn"
+},
+{
+"inf": "vergeten",
+"ovt": "vergat",
+"vd": "vergeten",
+"fr": "oublier",
+"aux": "hebben/zijn"
+},
+{
+"inf": "verliezen",
+"ovt": "verloor",
+"vd": "verloren",
+"fr": "perdre",
+"aux": "hebben"
+},
+{
+"inf": "verzinnen",
+"ovt": "verzon",
+"vd": "verzonnen",
+"fr": "imaginer",
+"aux": "hebben"
+},
+{
+"inf": "vinden",
+"ovt": "vond",
+"vd": "gevonden",
+"fr": "trouver",
+"aux": "hebben"
+},
+{
+"inf": "vliegen",
+"ovt": "vloog",
+"vd": "gevlogen",
+"fr": "voler (=dans l'air)",
+"aux": "hebben/zijn"
+},
+{
+"inf": "vragen",
+"ovt": "vroeg",
+"vd": "gevraagd",
+"fr": "demander",
+"aux": "hebben"
+},
+{
+"inf": "vriezen",
+"ovt": "vroor",
+"vd": "gevroren",
+"fr": "geler",
+"aux": "hebben/zijn"
+},
+{
+"inf": "wassen",
+"ovt": "waste",
+"vd": "gewassen",
+"fr": "laver",
+"aux": "hebben"
+},
+{
+"inf": "wegen",
+"ovt": "woog",
+"vd": "gewogen",
+"fr": "peser",
+"aux": "hebben"
+},
+{
+"inf": "werpen",
+"ovt": "wierp",
+"vd": "geworpen",
+"fr": "jeter",
+"aux": "hebben"
+},
+{
+"inf": "weten",
+"ovt": "wist",
+"vd": "geweten",
+"fr": "savoir",
+"aux": "hebben"
+},
+{
+"inf": "wijten",
+"ovt": "weet",
+"vd": "geweten",
+"fr": "attribuer",
+"aux": "hebben"
+},
+{
+"inf": "wijzen",
+"ovt": "wees",
+"vd": "gewezen",
+"fr": "montrer",
+"aux": "hebben"
+},
+{
+"inf": "winden",
+"ovt": "wond",
+"vd": "gewonden",
+"fr": "enrouler",
+"aux": "hebben"
+},
+{
+"inf": "winnen",
+"ovt": "won",
+"vd": "gewonnen",
+"fr": "gagner",
+"aux": "hebben"
+},
+{
+"inf": "worden",
+"ovt": "werd",
+"vd": "geworden",
+"fr": "devenir",
+"aux": "zijn"
+},
+{
+"inf": "wreken",
+"ovt": "wreekte",
+"vd": "gewroken",
+"fr": "venger",
+"aux": "hebben"
+},
+{
+"inf": "wrijven",
+"ovt": "wreef",
+"vd": "gewreven",
+"fr": "frotter",
+"aux": "hebben"
+},
+{
+"inf": "wringen",
+"ovt": "wrong",
+"vd": "gewrongen",
+"fr": "tordre",
+"aux": "hebben"
+},
+{
+"inf": "zeggen",
+"ovt": "zei, zeiden",
+"vd": "gezegd",
+"fr": "dire",
+"aux": "hebben"
+},
+{
+"inf": "zenden",
+"ovt": "zond",
+"vd": "gezonden",
+"fr": "envoyer",
+"aux": "hebben"
+},
+{
+"inf": "zien",
+"ovt": "zag, zagen",
+"vd": "gezien",
+"fr": "voir",
+"aux": "hebben"
+},
+{
+"inf": "zijn",
+"ovt": "was, waren",
+"vd": "geweest",
+"fr": "être",
+"aux": "zijn"
+},
+{
+"inf": "zingen",
+"ovt": "zong",
+"vd": "gezongen",
+"fr": "chanter",
+"aux": "hebben"
+},
+{
+"inf": "zinken",
+"ovt": "zonk",
+"vd": "gezonken",
+"fr": "couler (= sombrer)",
+"aux": "zijn"
+},
+{
+"inf": "zitten",
+"ovt": "zat, zaten",
+"vd": "gezeten",
+"fr": "être assis",
+"aux": "hebben"
+},
+{
+"inf": "zoeken",
+"ovt": "zocht",
+"vd": "gezocht",
+"fr": "chercher",
+"aux": "hebben"
+},
+{
+"inf": "zuigen",
+"ovt": "zoog",
+"vd": "gezogen",
+"fr": "sucer",
+"aux": "hebben"
+},
+{
+"inf": "zwellen",
+"ovt": "zwol",
+"vd": "gezwollen",
+"fr": "enfler",
+"aux": "zijn"
+},
+{
+"inf": "zwemmen",
+"ovt": "zwom",
+"vd": "gezwommen",
+"fr": "nager",
+"aux": "hebben/zijn"
+},
+{
+"inf": "zweren",
+"ovt": "zwoer / zweerde",
+"vd": "gezworen / gezweerd",
+"fr": "jurer",
+"aux": "hebben"
+},
+{
+"inf": "zwerven",
+"ovt": "zwierf",
+"vd": "gezworven",
+"fr": "errer",
+"aux": "hebben/zijn"
+},
+{
+"inf": "zwijgen",
+"ovt": "zweeg",
+"vd": "gezwegen",
+"fr": "se taire",
+"aux": "hebben"
+},
+{
+"inf": "verbieden",
+"ovt": "verbood",
+"vd": "verboden",
+"fr": "interdire",
+"aux": "hebben",
+"extra": true
+},
+{
+"inf": "bezitten",
+"ovt": "bezat, bezaten",
+"vd": "bezeten",
+"fr": "posséder",
+"aux": "hebben",
+"extra": true
+},
+{
+"inf": "ontslaan",
+"ovt": "ontsloeg",
+"vd": "ontslagen",
+"fr": "licencier",
+"aux": "hebben",
+"extra": true
+},
+{
+"inf": "aanbieden",
+"ovt": "bood aan",
+"vd": "aangeboden",
+"fr": "offrir, proposer",
+"aux": "hebben",
+"extra": true
+},
+{
+"inf": "toenemen",
+"ovt": "nam toe",
+"vd": "toegenomen",
+"fr": "augmenter",
+"aux": "zijn",
+"extra": true
+},
+{
+"inf": "afnemen",
+"ovt": "nam af",
+"vd": "afgenomen",
+"fr": "diminuer",
+"aux": "zijn",
+"extra": true
+},
+{
+"inf": "voldoen",
+"ovt": "voldeed",
+"vd": "voldaan",
+"fr": "satisfaire à",
+"aux": "hebben",
+"extra": true
+},
+{
+"inf": "aanwerven",
+"ovt": "wierf aan",
+"vd": "aangeworven",
+"fr": "recruter",
+"aux": "hebben",
+"extra": true
+},
+{
+"inf": "opdoen",
+"ovt": "deed op",
+"vd": "opgedaan",
+"fr": "acquérir (expérience)",
+"aux": "hebben",
+"extra": true
+},
+{
+"inf": "afwijzen",
+"ovt": "wees af",
+"vd": "afgewezen",
+"fr": "refuser",
+"aux": "hebben",
+"extra": true
+},
+{
+"inf": "bespreken",
+"ovt": "besprak, bespraken",
+"vd": "besproken",
+"fr": "discuter de",
+"aux": "hebben",
+"extra": true
+},
+{
+"inf": "ontvangen",
+"ovt": "ontving",
+"vd": "ontvangen",
+"fr": "recevoir",
+"aux": "hebben",
+"extra": true
+},
+{
+"inf": "begrijpen",
+"ovt": "begreep",
+"vd": "begrepen",
+"fr": "comprendre",
+"aux": "hebben",
+"extra": true
+},
+{
+"inf": "beslissen",
+"ovt": "besliste",
+"vd": "beslist",
+"fr": "décider (régulier !)",
+"aux": "hebben",
+"extra": true
+}
+]

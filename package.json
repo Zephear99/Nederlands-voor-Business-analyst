@@ -1,0 +1,30 @@
+{
+  "name": "ndls-trainer",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "vocab": "python3 tools/build_vocab.py",
+    "validate": "node -e \"require('esbuild').buildSync({entryPoints:['tools/validate.ts'],bundle:true,platform:'node',outfile:'node_modules/.cache/validate.cjs',format:'cjs',logLevel:'error'})\" && node node_modules/.cache/validate.cjs",
+    "build:single": "tsc -b && vite build --mode single"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.2.5",
+    "@fontsource/ibm-plex-sans": "^5.2.5",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.8",
+    "@types/react": "^19.1.6",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.5.2",
+    "tailwindcss": "^4.1.8",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vite-plugin-singlefile": "^2.2.0"
+  }
+}

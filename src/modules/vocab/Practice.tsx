@@ -1,0 +1,413 @@
+import { useEffect, useMemo, useRef, useState } from 'react'
+import type { VocabEntry } from '../../types'
+import { useStore } from '../../lib/store'
+import { GRADE_LABELS, isDue, type Grade } from '../../lib/srs'
+import { check, checkNoun, normalize, shuffle, type Verdict } from '../../lib/answer'
+import { Btn, cx, Empty, ExampleText, inputCls, Kbd, Segmented, Term } from '../../components/ui'
+
+const bareTerm = (v: VocabEntry) => v.term.replace(/^(de\/het|het\/de|de|het)\s+/, '')
+
+/** Priorité : cartes dues, puis nouvelles, puis le reste (mélangé dans chaque groupe). */
+function prioritize(pool: VocabEntry[], cards: Record<string, unknown>, onlyDue: boolean) {
+  const st = cards as Record<string, import('../../types').CardState>
+  const due = shuffle(pool.filter((v) => st[v.id] && isDue(st[v.id])))
+  const fresh = shuffle(pool.filter((v) => !st[v.id]))
+  const rest = shuffle(pool.filter((v) => st[v.id] && !isDue(st[v.id])))
+  return onlyDue ? [...due, ...fresh] : [...due, ...fresh, ...rest]
+}
+
+function StartPanel({ children, onStart, count, disabled }: { children: React.ReactNode; onStart: () => void; count: number; disabled?: boolean }) {
+  return (
+    <div className="flex flex-col gap-4 rounded-xl border border-line bg-surface p-5">
+      {children}
+      <div className="flex flex-wrap items-center gap-3">
+        <Btn variant="primary" onClick={onStart} disabled={disabled || !count}>Commencer ({count} carte{count > 1 ? 's' : ''})</Btn>
+        <span className="text-sm text-muted">Utilise les filtres ci-dessus pour cibler un dossier ou un thème.</span>
+      </div>
+    </div>
+  )
+}
+
+// ================================================================== FLASHCARDS
+export function Flashcards({ pool }: { pool: VocabEntry[] }) {
+  const { state, grade } = useStore()
+  const [onlyDue, setOnlyDue] = useState(true)
+  const [dir, setDir] = useState<'nl' | 'fr'>('nl')
+  const [size, setSize] = useState(20)
+  const [deck, setDeck] = useState<VocabEntry[] | null>(null)
+  const [flipped, setFlipped] = useState(false)
+  const [done, setDone] = useState<Record<Grade, number>>({ 0: 0, 1: 0, 2: 0, 3: 0 })
+
+  const candidates = useMemo(() => prioritize(pool, state.cards, onlyDue), [pool, state.cards, onlyDue])
+  const card = deck?.[0]
+
+  const rate = (g: Grade) => {
+    if (!card) return
+    grade(card.id, g)
+    setDone((d) => ({ ...d, [g]: d[g] + 1 }))
+    setFlipped(false)
+    setDeck((d) => (d ? (g === 0 ? [...d.slice(1), d[0]] : d.slice(1)) : d))
+  }
+
+  useEffect(() => {
+    if (!card) return
+    const h = (e: KeyboardEvent) => {
+      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement || e.target instanceof HTMLSelectElement) return
+      if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); setFlipped((f) => !f) }
+      else if (flipped && ['1', '2', '3', '4'].includes(e.key)) rate((Number(e.key) - 1) as Grade)
+    }
+    window.addEventListener('keydown', h)
+    return () => window.removeEventListener('keydown', h)
+  })
+
+  if (!deck) return (
+    <StartPanel count={Math.min(size, candidates.length)} onStart={() => { setDeck(candidates.slice(0, size)); setDone({ 0: 0, 1: 0, 2: 0, 3: 0 }) }}>
+      <div className="flex flex-wrap gap-4">
+        <Segmented label="Cartes" value={onlyDue ? 'due' : 'all'} onChange={(v) => setOnlyDue(v === 'due')} options={[{ value: 'due', label: 'À revoir + nouvelles' }, { value: 'all', label: 'Toutes' }]} />
+        <Segmented label="Sens" value={dir} onChange={setDir} options={[{ value: 'nl', label: 'NL → FR' }, { value: 'fr', label: 'FR → NL' }]} />
+        <Segmented label="Taille" value={String(size)} onChange={(v) => setSize(Number(v))} options={[{ value: '10', label: '10' }, { value: '20', label: '20' }, { value: '50', label: '50' }]} />
+      </div>
+      <p className="text-sm text-muted">Raccourcis : <Kbd>Espace</Kbd> retourner · <Kbd>1</Kbd> à revoir · <Kbd>2</Kbd> difficile · <Kbd>3</Kbd> moyen · <Kbd>4</Kbd> facile. Une carte ratée revient en fin de paquet.</p>
+    </StartPanel>
+  )
+
+  if (!card) return (
+    <div className="rounded-xl border border-line bg-surface p-6">
+      <p className="font-display text-2xl font-bold">Paquet terminé</p>
+      <p className="tabular mt-1 text-muted">Facile {done[3]} · Moyen {done[2]} · Difficile {done[1]} · Raté {done[0]}</p>
+      <Btn variant="primary" className="mt-4" onClick={() => setDeck(null)}>Nouveau paquet</Btn>
+    </div>
+  )
+
+  const front = dir === 'nl'
+    ? <><Term term={card.term} article={card.article} className="font-display text-3xl font-bold sm:text-4xl" />{card.forms && <p className="mt-2 font-mono text-sm text-muted">{card.forms}</p>}</>
+    : <><p className="font-display text-3xl font-bold sm:text-4xl">{card.frMain}</p>{card.kind === 'nom' && <p className="mt-2 text-sm text-muted">nom — pense à l’article</p>}</>
+  const back = (
+    <div className="flex flex-col gap-2">
+      {dir === 'nl' ? <p className="font-display text-2xl font-bold">{card.fr}</p> : <Term term={card.term} article={card.article} className="font-display text-2xl font-bold" />}
+      {dir === 'fr' && card.forms && <p className="font-mono text-sm text-muted">{card.forms}</p>}
+      {(card.synonyms.length > 0 || card.antonyms.length > 0) && <p className="text-sm text-muted">{card.synonyms.map((s) => `= ${s}`).join('  ')} {card.antonyms.map((s) => `>< ${s}`).join('  ')}</p>}
+      {card.example && <p className="italic"><ExampleText text={card.example.length > 260 ? card.example.slice(0, 260) + '…' : card.example} term={card.term} /></p>}
+      {card.collocations.length > 0 && <p className="text-sm text-accent">{card.collocations.join(' · ')}</p>}
+    </div>
+  )
+
+  return (
+    <div className="flex flex-col gap-4">
+      <div className="flex items-center justify-between text-sm text-muted">
+        <span className="tabular">{deck.length} carte{deck.length > 1 ? 's' : ''} restante{deck.length > 1 ? 's' : ''} · D{card.dossier}{card.theme ? ` · ${card.theme}` : ''}</span>
+        <Btn size="sm" variant="ghost" onClick={() => setDeck(null)}>Arrêter</Btn>
+      </div>
+      <button className="flip w-full text-left" onClick={() => setFlipped((f) => !f)} aria-label={flipped ? 'Voir le recto' : 'Retourner la carte'}>
+        <div className={cx('flip-inner min-h-64', flipped && 'on')}>
+          <div className="flip-face flex min-h-64 flex-col items-center justify-center rounded-2xl border border-line bg-surface p-6 text-center">
+            {front}
+            <p className="mt-6 text-xs text-muted"><span className="sm:hidden">Touche la carte pour la retourner</span><span className="hidden sm:inline">Clique ou <Kbd>Espace</Kbd> pour retourner</span></p>
+          </div>
+          <div className="flip-face flip-back flex min-h-64 flex-col justify-center overflow-auto rounded-2xl border-2 border-accent bg-surface p-6">{back}</div>
+        </div>
+      </button>
+      <div className={cx('grid grid-cols-2 gap-2 sm:grid-cols-4', !flipped && 'invisible')} aria-hidden={!flipped}>
+        {([0, 1, 2, 3] as Grade[]).map((g) => (
+          <button key={g} onClick={() => rate(g)} tabIndex={flipped ? 0 : -1}
+            className={cx('rounded-lg px-3 py-2.5 font-semibold', g === 0 && 'bg-bad-soft text-bad', g === 1 && 'bg-warn-soft text-warn', g === 2 && 'bg-accent-soft text-accent', g === 3 && 'bg-ok-soft text-ok')}>
+            <Kbd>{g + 1}</Kbd> {GRADE_LABELS[g]}
+          </button>
+        ))}
+      </div>
+    </div>
+  )
+}
+
+// ================================================================== QCM & TRADUCTION ACTIVE
+type QuizMode = 'qcm-nl' | 'qcm-fr' | 'write-fr' | 'write-nl'
+interface Q { v: VocabEntry; options?: string[] }
+
+const frVariants = (fr: string) => fr
+  .split(/,|;|\/|=|><|\bou\b/)
+  .map((s) => s.replace(/\(.*?\)/g, '').replace(/^\s*(le|la|les|l’|l'|un|une|des)\s*/i, '').trim())
+  .filter((s) => s.length > 1)
+
+export function Quiz({ pool, all }: { pool: VocabEntry[]; all: VocabEntry[] }) {
+  const { state, grade, setSettings } = useStore()
+  const [mode, setMode] = useState<QuizMode>('write-fr')
+  const [size, setSize] = useState(15)
+  const [qs, setQs] = useState<Q[] | null>(null)
+  const [i, setI] = useState(0)
+  const [val, setVal] = useState('')
+  const [res, setRes] = useState<{ verdict: Verdict; note: string; override?: boolean } | null>(null)
+  const [score, setScore] = useState(0)
+  const inputRef = useRef<HTMLInputElement>(null)
+  const nextRef = useRef<HTMLButtonElement>(null)
+
+  const start = () => {
+    const picks = prioritize(pool, state.cards, false).slice(0, size)
+    const opts = (v: VocabEntry) => {
+      const same = all.filter((o) => o.id !== v.id && o.kind === v.kind)
+      const src = same.length >= 3 ? same : all.filter((o) => o.id !== v.id)
+      const field = (o: VocabEntry) => (mode === 'qcm-nl' ? o.frMain : o.term)
+      const uniq = [...new Set(shuffle(src).map(field))].filter((x) => x !== field(v)).slice(0, 3)
+      return shuffle([field(v), ...uniq])
+    }
+    setQs(picks.map((v) => ({ v, options: mode.startsWith('qcm') ? opts(v) : undefined })))
+    setI(0); setScore(0); setRes(null); setVal('')
+  }
+  const q = qs?.[i]
+  useEffect(() => { if (q && !res) inputRef.current?.focus(); if (res) nextRef.current?.focus() }, [q, res])
+
+  const finish = (verdict: Verdict, note = '') => {
+    if (!q) return
+    setRes({ verdict, note })
+    grade(q.v.id, verdict === 'exact' ? 2 : verdict === 'close' ? 1 : 0)
+    if (verdict !== 'wrong') setScore((s) => s + 1)
+  }
+  const submitWrite = () => {
+    if (!q || res) return
+    const v = q.v
+    if (mode === 'write-fr') {
+      if (v.kind === 'nom' && v.article) {
+        const r = checkNoun(val, v.term, v.article, v.synonyms, state.settings.requireArticle)
+        return finish(r.verdict, r.note)
+      }
+      const accepted = [v.term, v.term.replace(/^(zich|iets)\s+/, ''), ...v.synonyms.map((s) => s.replace(/\(.*?\)/g, '').trim())]
+      const r = check(val, accepted, true)
+      return finish(r.verdict, r.verdict === 'close' ? 'Presque : attention à l’orthographe.' : '')
+    }
+    const r = check(val.replace(/^\s*(le|la|les|l’|l'|un|une)\s*/i, ''), frVariants(v.fr), true)
+    finish(r.verdict, r.verdict === 'close' ? 'Presque juste.' : '')
+  }
+  const override = () => {
+    if (!q || !res) return
+    grade(q.v.id, 2)
+    setScore((s) => s + 1)
+    setRes({ ...res, verdict: 'exact', note: 'Corrigé manuellement : compté comme juste.', override: true })
+  }
+  const next = () => { setRes(null); setVal(''); setI((n) => n + 1) }
+
+  if (!qs) return (
+    <StartPanel count={Math.min(size, pool.length)} onStart={start}>
+      <div className="flex flex-wrap gap-4">
+        <Segmented<QuizMode> label="Type de question" value={mode} onChange={setMode} options={[
+          { value: 'write-fr', label: 'Écrire FR → NL' }, { value: 'write-nl', label: 'Écrire NL → FR' }, { value: 'qcm-fr', label: 'QCM FR → NL' }, { value: 'qcm-nl', label: 'QCM NL → FR' },
+        ]} />
+        <Segmented label="Nombre" value={String(size)} onChange={(v) => setSize(Number(v))} options={[{ value: '10', label: '10' }, { value: '15', label: '15' }, { value: '30', label: '30' }]} />
+      </div>
+      <label className="flex items-center gap-2 text-sm">
+        <input type="checkbox" checked={state.settings.requireArticle} onChange={(e) => setSettings({ requireArticle: e.target.checked })} id="req-art" />
+        <span>Exiger l’article <b className="text-de">de</b>/<b className="text-het">het</b> pour les noms (FR → NL)</span>
+      </label>
+      <p className="text-sm text-muted">Tolérance : une faute de frappe sur un mot de 5 lettres et plus est acceptée et signalée. Un mauvais article compte comme une erreur.</p>
+    </StartPanel>
+  )
+
+  if (!q) return (
+    <div className="rounded-xl border border-line bg-surface p-6">
+      <p className="font-display text-2xl font-bold tabular">{score} / {qs.length}</p>
+      <p className="text-muted">Chaque réponse a mis à jour la répétition espacée du mot.</p>
+      <Btn variant="primary" className="mt-4" onClick={() => setQs(null)}>Nouvelle série</Btn>
+    </div>
+  )
+
+  const correctDisplay = mode === 'qcm-nl' || mode === 'write-nl' ? q.v.fr : `${q.v.term}${q.v.forms ? ' ' + q.v.forms : ''}`
+  return (
+    <div className="flex flex-col gap-4">
+      <div className="flex items-center justify-between text-sm text-muted">
+        <span className="tabular">Question {i + 1} / {qs.length} · score {score}</span>
+        <Btn size="sm" variant="ghost" onClick={() => setQs(null)}>Arrêter</Btn>
+      </div>
+      <div className="rounded-xl border border-line bg-surface p-5 sm:p-6">
+        <p className="label">{mode === 'qcm-nl' || mode === 'write-nl' ? 'Traduis en français' : 'Traduis en néerlandais'}</p>
+        <p className="mt-2 font-display text-2xl font-semibold">
+          {mode === 'qcm-nl' || mode === 'write-nl' ? <Term term={q.v.term} article={q.v.article} /> : q.v.frMain}
+        </p>
+        {mode.endsWith('fr') && <p className="mt-1 text-sm text-muted">{q.v.kind}{q.v.kind === 'nom' ? ' (avec article)' : ''}{q.v.kind === 'verbe' ? ' (infinitif)' : ''}</p>}
+
+        {q.options ? (
+          <div className="mt-4 grid gap-2 sm:grid-cols-2">
+            {q.options.map((o) => {
+              const correct = o === (mode === 'qcm-nl' ? q.v.frMain : q.v.term)
+              return (
+                <button key={o} disabled={!!res} onClick={() => { setVal(o); finish(correct ? 'exact' : 'wrong') }}
+                  className={cx('rounded-lg border px-4 py-2.5 text-left', !res && 'border-line hover:border-accent hover:bg-accent-soft', res && correct && 'border-ok bg-ok-soft', res && !correct && val === o && 'border-bad bg-bad-soft', res && !correct && val !== o && 'border-line opacity-60')}>
+                  {mode === 'qcm-fr' ? <Term term={o} article={(o.match(/^(de|het)\s/) ?? [])[1] ?? ''} /> : o}
+                </button>
+              )
+            })}
+          </div>
+        ) : (
+          <form className="mt-4 flex flex-col gap-2 sm:flex-row" onSubmit={(e) => { e.preventDefault(); if (res) next(); else submitWrite() }}>
+            <input ref={inputRef} aria-label="Ta réponse" className={cx(inputCls, 'text-lg')} value={val} onChange={(e) => setVal(e.target.value)} disabled={!!res} autoComplete="off" autoCapitalize="off" spellCheck={false} placeholder={mode === 'write-fr' ? 'de / het …' : 'en français…'} />
+            {!res && <Btn type="submit" variant="primary">Vérifier</Btn>}
+          </form>
+        )}
+
+        {res && (
+          <div className={cx('mt-4 rounded-lg p-4', res.verdict === 'exact' ? 'bg-ok-soft' : res.verdict === 'close' ? 'bg-warn-soft' : 'bg-bad-soft')} role="status">
+            <p className={cx('font-bold', res.verdict === 'exact' ? 'text-ok' : res.verdict === 'close' ? 'text-warn' : 'text-bad')}>
+              {res.verdict === 'exact' ? 'Juste' : res.verdict === 'close' ? 'Presque juste (compté « difficile »)' : 'Faux'}
+            </p>
+            {res.note && <p>{res.note}</p>}
+            <p className="mt-1">Réponse : <b>{correctDisplay}</b></p>
+            {q.v.example && <p className="mt-1 text-sm italic text-muted"><ExampleText text={q.v.example.length > 200 ? q.v.example.slice(0, 200) + '…' : q.v.example} term={q.v.term} /></p>}
+            <div className="mt-3 flex flex-wrap gap-2">
+              <Btn ref={nextRef} variant="primary" onClick={next}>Suivant</Btn>
+              {res.verdict === 'wrong' && !q.options && !res.override && <Btn variant="ghost" onClick={override}>J’avais juste (synonyme)</Btn>}
+            </div>
+          </div>
+        )}
+      </div>
+    </div>
+  )
+}
+// ================================================================== PHRASES À TROUS
+export function Cloze({ pool }: { pool: VocabEntry[] }) {
+  const { state, grade } = useStore()
+  const usable = useMemo(() => pool.filter((v) => v.cloze), [pool])
+  const [qs, setQs] = useState<VocabEntry[] | null>(null)
+  const [i, setI] = useState(0)
+  const [val, setVal] = useState('')
+  const [hint, setHint] = useState(false)
+  const [res, setRes] = useState<{ verdict: Verdict; expected: string } | null>(null)
+  const [score, setScore] = useState(0)
+  const inputRef = useRef<HTMLInputElement>(null)
+  const nextRef = useRef<HTMLButtonElement>(null)
+  const q = qs?.[i]
+  useEffect(() => { if (q && !res) inputRef.current?.focus(); if (res) nextRef.current?.focus() }, [q, res])
+
+  const submit = () => {
+    if (!q?.cloze || res) return
+    const prefix = q.cloze.text.match(/(\p{L}{1,3})___/u)?.[1] ?? ''
+    const accepted = [...(q.cloze.answer ? [q.cloze.answer] : []), ...q.accept, bareTerm(q)]
+    const tries = [val, prefix + val]
+    let best: { verdict: Verdict; best: string } = { verdict: 'wrong', best: q.cloze.answer ?? bareTerm(q) }
+    for (const t of tries) {
+      const r = check(t, accepted, true)
+      if (r.verdict === 'exact') { best = r; break }
+      if (r.verdict === 'close') best = r
+    }
+    // si le trou commence par une lettre, la réponse doit commencer par cette lettre
+    if (best.verdict !== 'wrong' && prefix && !normalize(prefix + val).startsWith(normalize(prefix)) && !normalize(val).startsWith(normalize(prefix))) best = { ...best, verdict: 'wrong' }
+    setRes({ verdict: best.verdict, expected: q.cloze.answer ?? bareTerm(q) })
+    grade(q.id, best.verdict === 'exact' ? (hint ? 1 : 2) : best.verdict === 'close' ? 1 : 0)
+    if (best.verdict !== 'wrong') setScore((s) => s + 1)
+  }
+  const next = () => { setRes(null); setVal(''); setHint(false); setI((n) => n + 1) }
+
+  if (!usable.length) return <Empty title="Aucune phrase à trous pour cette sélection">Élargis les filtres (toutes les catégories, tous les thèmes).</Empty>
+  if (!qs) return (
+    <StartPanel count={Math.min(15, usable.length)} onStart={() => { setQs(prioritize(usable, state.cards, false).slice(0, 15)); setI(0); setScore(0) }}>
+      <p>Complète des phrases professionnelles et académiques tirées du syllabus. Si le trou commence par une lettre (« w___ »), tape le mot entier ou seulement la suite. Le mot attendu peut être conjugué ou au pluriel.</p>
+    </StartPanel>
+  )
+  if (!q?.cloze) return (
+    <div className="rounded-xl border border-line bg-surface p-6">
+      <p className="font-display text-2xl font-bold tabular">{score} / {qs.length}</p>
+      <Btn variant="primary" className="mt-4" onClick={() => setQs(null)}>Nouvelle série</Btn>
+    </div>
+  )
+  const [before, after] = q.cloze.text.replace(/\p{L}{0,3}___/u, '§').split('§')
+  const hintPrefix = q.cloze.text.match(/(\p{L}{1,3})___/u)?.[1] ?? ''
+  return (
+    <div className="flex flex-col gap-4">
+      <div className="flex items-center justify-between text-sm text-muted"><span className="tabular">Phrase {i + 1} / {qs.length} · score {score}</span><Btn size="sm" variant="ghost" onClick={() => setQs(null)}>Arrêter</Btn></div>
+      <div className="rounded-xl border border-line bg-surface p-5 sm:p-6">
+        <p className="label">Indice FR : {q.frMain}</p>
+        <p className="mt-3 text-xl leading-relaxed sm:text-2xl">{before}<span className={cx('mx-1 rounded px-2 font-semibold', res ? (res.verdict === 'wrong' ? 'bg-bad-soft text-bad' : 'bg-ok-soft text-ok') : 'bg-accent-soft text-accent')}>{res ? res.expected : (hintPrefix ? hintPrefix + '____' : '_____')}</span>{after}</p>
+        {hint && !res && <p className="mt-2 text-sm text-muted">Mot du syllabus : <Term term={q.term} article={q.article} /> {q.forms}</p>}
+        <form className="mt-4 flex flex-col gap-2 sm:flex-row" onSubmit={(e) => { e.preventDefault(); if (res) next(); else submit() }}>
+          <input ref={inputRef} aria-label="Mot manquant" className={cx(inputCls, 'text-lg')} value={val} onChange={(e) => setVal(e.target.value)} disabled={!!res} autoComplete="off" autoCapitalize="off" spellCheck={false} />
+          {!res && <><Btn type="submit" variant="primary">Vérifier</Btn><Btn type="button" variant="ghost" onClick={() => setHint(true)}>Indice</Btn></>}
+        </form>
+        {res && (
+          <div className={cx('mt-4 rounded-lg p-4', res.verdict === 'wrong' ? 'bg-bad-soft' : 'bg-ok-soft')} role="status">
+            <p className={cx('font-bold', res.verdict === 'wrong' ? 'text-bad' : 'text-ok')}>{res.verdict === 'exact' ? 'Juste' : res.verdict === 'close' ? 'Presque juste' : 'Faux'}</p>
+            <p>Terme : <Term term={q.term} article={q.article} className="font-semibold" /> {q.forms && <span className="font-mono text-sm text-muted">{q.forms}</span>} — {q.fr}</p>
+            <Btn ref={nextRef} variant="primary" className="mt-3" onClick={next}>Suivant</Btn>
+          </div>
+        )}
+      </div>
+    </div>
+  )
+}
+
+// ================================================================== DE / HET
+function articleRule(word: string): string {
+  const w = word.toLowerCase()
+  if (/(heid|ing|tie|sie|teit|ij|ie)$/.test(w)) return 'Suffixe -heid, -ing, -tie, -sie, -teit, -ij, -ie → presque toujours « de ».'
+  if (/(je|ment|um|isme|sel)$/.test(w)) return 'Diminutif -je ou suffixe -ment, -um, -isme, -sel → « het ».'
+  if (/^(be|ge|ver|ont)/.test(w) && w.length <= 9) return 'Mots courts en be-, ge-, ver-, ont- → souvent « het » (het beleid, het gesprek, het verslag).'
+  return ''
+}
+
+export function Articles({ pool }: { pool: VocabEntry[] }) {
+  const { state, recordExercise } = useStore()
+  const nouns = useMemo(() => pool.filter((v) => v.article === 'de' || v.article === 'het'), [pool])
+  const [qs, setQs] = useState<VocabEntry[] | null>(null)
+  const [i, setI] = useState(0)
+  const [ans, setAns] = useState<'de' | 'het' | null>(null)
+  const [score, setScore] = useState({ ok: 0, streak: 0, best: 0 })
+  const q = qs?.[i]
+
+  const answer = (a: 'de' | 'het') => {
+    if (!q || ans) return
+    setAns(a)
+    const ok = a === q.article
+    recordExercise('art-' + q.id, ok)
+    setScore((s) => ({ ok: s.ok + (ok ? 1 : 0), streak: ok ? s.streak + 1 : 0, best: Math.max(s.best, ok ? s.streak + 1 : 0) }))
+    if (ok) setTimeout(() => { setAns(null); setI((n) => n + 1) }, 650)
+  }
+  useEffect(() => {
+    const h = (e: KeyboardEvent) => {
+      if (!q) return
+      if (ans && ans !== q.article && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); setAns(null); setI((n) => n + 1); return }
+      if (e.key === 'd' || e.key === 'ArrowLeft') answer('de')
+      if (e.key === 'h' || e.key === 'ArrowRight') answer('het')
+    }
+    window.addEventListener('keydown', h)
+    return () => window.removeEventListener('keydown', h)
+  })
+
+  if (!nouns.length) return <Empty title="Aucun nom dans cette sélection" />
+  if (!qs) {
+    const wrongFirst = nouns.filter((v) => state.exercises['art-' + v.id] && !state.exercises['art-' + v.id].ok)
+    return (
+      <StartPanel count={Math.min(25, nouns.length)} onStart={() => { setQs([...shuffle(wrongFirst), ...shuffle(nouns.filter((v) => !wrongFirst.includes(v)))].slice(0, 25)); setI(0); setScore({ ok: 0, streak: 0, best: 0 }) }}>
+        <p>Choisis l’article de chaque nom du syllabus ({nouns.length} noms dans la sélection{wrongFirst.length ? `, dont ${wrongFirst.length} déjà ratés : ils passent en premier` : ''}).</p>
+        <p className="text-sm text-muted">Raccourcis : <Kbd>D</Kbd> ou <Kbd>←</Kbd> = de · <Kbd>H</Kbd> ou <Kbd>→</Kbd> = het. Rappel : au pluriel, toujours « de ».</p>
+      </StartPanel>
+    )
+  }
+  if (!q) return (
+    <div className="rounded-xl border border-line bg-surface p-6">
+      <p className="font-display text-2xl font-bold tabular">{score.ok} / {qs.length}</p>
+      <p className="text-muted">Meilleure série : {score.best}</p>
+      <Btn variant="primary" className="mt-4" onClick={() => setQs(null)}>Nouvelle série</Btn>
+    </div>
+  )
+  const word = bareTerm(q)
+  const wrong = ans && ans !== q.article
+  return (
+    <div className="flex flex-col gap-4">
+      <div className="flex items-center justify-between text-sm text-muted"><span className="tabular">{i + 1} / {qs.length} · {score.ok} justes · série {score.streak}</span><Btn size="sm" variant="ghost" onClick={() => setQs(null)}>Arrêter</Btn></div>
+      <div className="rounded-2xl border border-line bg-surface p-6 text-center">
+        <p className="font-display text-4xl font-bold sm:text-5xl">
+          {ans ? <span className={cx('mr-2', q.article === 'het' ? 'text-het' : 'text-de')}>{q.article}</span> : <span className="mr-2 text-muted">___</span>}
+          {word}
+        </p>
+        <p className="mt-2 text-muted">{q.fr}</p>
+        <div className="mx-auto mt-6 grid max-w-sm grid-cols-2 gap-3">
+          <button onClick={() => answer('de')} disabled={!!ans} className={cx('rounded-xl py-4 font-display text-2xl font-bold', ans === 'de' ? (q.article === 'de' ? 'bg-ok text-accent-ink' : 'bg-bad text-accent-ink') : 'bg-de-soft text-de')}>de</button>
+          <button onClick={() => answer('het')} disabled={!!ans} className={cx('rounded-xl py-4 font-display text-2xl font-bold', ans === 'het' ? (q.article === 'het' ? 'bg-ok text-accent-ink' : 'bg-bad text-accent-ink') : 'bg-het-soft text-het')}>het</button>
+        </div>
+        {wrong && (
+          <div className="mt-5 rounded-lg bg-bad-soft p-3 text-left" role="status">
+            <p className="font-semibold text-bad">C’est « {q.article} {word} ».</p>
+            {articleRule(word) && <p className="text-sm">{articleRule(word)}</p>}
+            <Btn variant="primary" className="mt-2" autoFocus onClick={() => { setAns(null); setI((n) => n + 1) }}>Suivant</Btn>
+          </div>
+        )}
+      </div>
+    </div>
+  )
+}
+

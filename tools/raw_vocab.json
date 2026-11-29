@@ -1,0 +1,5189 @@
+[
+{
+"dossier": 1,
+"page": 13,
+"nl": "de hogeschool (hogescholen)",
+"ex": "Ik heb mijn traject in de hogeschool Ichec gevolgd.",
+"fr": "haute école"
+},
+{
+"dossier": 1,
+"page": 13,
+"nl": "het keuzevak (keuzevakken)",
+"ex": "In mijn eerste jaar koos ik het keuzevak data-analyse.",
+"fr": "cours à option"
+},
+{
+"dossier": 1,
+"page": 13,
+"nl": "de opleiding (-en)",
+"ex": "Ik heb gekozen voor de opleiding BA",
+"fr": "la formation la formation complémentaire"
+},
+{
+"dossier": 1,
+"page": 13,
+"nl": "de aanvullende opleiding de duale opleiding = het duaal leren",
+"ex": "Onze studenten in de richting BA volgen een duale opleiding: ze krijgen lessen op school en doen tegelijk stage in een bedrijf.",
+"fr": "la formation en alternance"
+},
+{
+"dossier": 1,
+"page": 13,
+"nl": "de herinnering (herinneringen)",
+"ex": "Mijn beste herinnering aan mijn studies is een groepsproject.",
+"fr": "le souvenir"
+},
+{
+"dossier": 1,
+"page": 13,
+"nl": "het geheugen",
+"ex": "Ik heb geen goed geheugen, ik vergeet altijd alles.",
+"fr": "la mémoire"
+},
+{
+"dossier": 1,
+"page": 13,
+"nl": "zich herinneren – herinnerde/herinnerden - herinnerd",
+"ex": "Ik herinner me nog goed mijn eerste dag aan de hogeschool.",
+"fr": "se souvenir"
+},
+{
+"dossier": 1,
+"page": 13,
+"nl": "onthouden – onthield/onthielden - onthouden",
+"ex": "Probeer dat te onthouden, het is belangrijk!",
+"fr": "retenir"
+},
+{
+"dossier": 1,
+"page": 13,
+"nl": "vergeten – vergat/vergaten - vergeten",
+"ex": "Ik heb mijn boek thuis vergeten. (oubli concret) Ik ben jouw naam vergeten. (oubli cognitif)",
+"fr": "oublier"
+},
+{
+"dossier": 1,
+"page": 13,
+"nl": "geïnteresseerd zijn in = interesse / belangstelling hebben voor",
+"ex": "Ik ben niet in politiek geïnteresseerd, maar ik heb veel belangstelling voor cultuur.",
+"fr": "être intéressé par qqch"
+},
+{
+"dossier": 1,
+"page": 13,
+"nl": "het schema (schema’s)",
+"ex": "Maak eerst een schema voor je de tekst gaat schrijven.",
+"fr": "le schéma"
+},
+{
+"dossier": 1,
+"page": 13,
+"nl": "de moeilijkheid ( -heden) >< het gemak met gemak",
+"ex": "Hij heeft wat moeilijkheden met de cursus boekhouding. Ze kan met gemak één kilometer zwemmen.",
+"fr": "la difficulté la facilité"
+},
+{
+"dossier": 1,
+"page": 13,
+"nl": "het traject (trajecten)",
+"ex": "Salah heeft een interessant traject in het hoger onderwijs.",
+"fr": "parcours"
+},
+{
+"dossier": 1,
+"page": 14,
+"nl": "het vak (vakken)",
+"ex": "Voor mij was statistiek het moeilijkste vak.",
+"fr": "cours / matière"
+},
+{
+"dossier": 1,
+"page": 14,
+"nl": "de leraar (leraars/leraren)",
+"ex": "De leraar economie heeft mij het meest geholpen.",
+"fr": "professeur"
+},
+{
+"dossier": 1,
+"page": 14,
+"nl": "beslissen – besliste/beslisten – beslist",
+"ex": "Waarom heb je beslist om verder te studeren?",
+"fr": "décider"
+},
+{
+"dossier": 1,
+"page": 14,
+"nl": "kiezen – koos/kozen – gekozen",
+"ex": "Waarom heb je voor deze opleiding gekozen?",
+"fr": "choisir"
+},
+{
+"dossier": 1,
+"page": 14,
+"nl": "de studie (studies)",
+"ex": "Zijn studies economie waren niet gemakkelijk.",
+"fr": "études"
+},
+{
+"dossier": 1,
+"page": 14,
+"nl": "de getuigenis (getuigenissen)",
+"ex": "We luisteren naar de getuigenis van een business analyst.",
+"fr": "témoignage"
+},
+{
+"dossier": 1,
+"page": 14,
+"nl": "de verantwoordelijkheid (verantwoordelijkheden)",
+"ex": "De verantwoordelijkheid van een BA is processen analyseren.",
+"fr": "responsabilité"
+},
+{
+"dossier": 1,
+"page": 14,
+"nl": "iets in kaart brengen – bracht/brachten – in kaart gebracht",
+"ex": "Een BA moet de noden van stakeholders in kaart brengen.",
+"fr": "cartographier"
+},
+{
+"dossier": 1,
+"page": 14,
+"nl": "de belanghebbende (belanghebbenden)",
+"ex": "Een BA is de brug tussen de belanghebbenden en het projectteam.",
+"fr": "partie prenante"
+},
+{
+"dossier": 1,
+"page": 14,
+"nl": "de wens (wensen)",
+"ex": "De BA verzamelt de wensen van de klant.",
+"fr": "souhait"
+},
+{
+"dossier": 1,
+"page": 14,
+"nl": "de eis (eisen)",
+"ex": "Hij legt de eisen van de organisatie vast.",
+"fr": "exigence"
+},
+{
+"dossier": 1,
+"page": 14,
+"nl": "het proces (processen)",
+"ex": "Het proces moet aangepast worden aan de nieuwe situatie.",
+"fr": "processus"
+},
+{
+"dossier": 1,
+"page": 14,
+"nl": "analyseren – analyseerde(n) – geanalyseerd",
+"ex": "De BA analyseert de bedrijfsgegevens.",
+"fr": "analyser"
+},
+{
+"dossier": 1,
+"page": 14,
+"nl": "de oplossing (oplossingen)",
+"ex": "Hij presenteert een oplossing aan het management.",
+"fr": "solution"
+},
+{
+"dossier": 1,
+"page": 14,
+"nl": "de specificatie (specificaties)",
+"ex": "Hij vertaalt de eisen naar technische specificaties.",
+"fr": "spécification"
+},
+{
+"dossier": 1,
+"page": 15,
+"nl": "de competentie (competenties)",
+"ex": "Een belangrijke competentie voor een BA is kritisch denken.",
+"fr": "compétence"
+},
+{
+"dossier": 1,
+"page": 15,
+"nl": "de vaardigheid (vaardigheden)",
+"ex": "Communicatieve vaardigheden zijn essentieel voor een BA.",
+"fr": "aptitude"
+},
+{
+"dossier": 1,
+"page": 15,
+"nl": "kritisch nadenken – dacht/dachten na – nagedacht",
+"ex": "Een BA moet kritisch nadenken om problemen op te lossen.",
+"fr": "réfléchir de manière critique"
+},
+{
+"dossier": 1,
+"page": 15,
+"nl": "presenteren – presenteerde(n) – gepresenteerd",
+"ex": "Een BA moet resultaten duidelijk presenteren.",
+"fr": "présenter"
+},
+{
+"dossier": 1,
+"page": 15,
+"nl": "samenwerken – werkte(n) samen – samengewerkt",
+"ex": "Een BA werkt samen met verschillende afdelingen.",
+"fr": "collaborer"
+},
+{
+"dossier": 1,
+"page": 15,
+"nl": "de kennis (geen mv)",
+"ex": "Een goede BA heeft uitgebreide kennis van bedrijfsprocessen.",
+"fr": "connaissance"
+},
+{
+"dossier": 1,
+"page": 15,
+"nl": "de analyse (analyses)",
+"ex": "Zijn analyse van de data bracht nieuwe inzichten.",
+"fr": "analyse"
+},
+{
+"dossier": 1,
+"page": 15,
+"nl": "de verantwoordelijkheid (verantwoordelijkheden)",
+"ex": "Hij draagt verantwoordelijkheid voor het project.",
+"fr": "responsabilité"
+},
+{
+"dossier": 1,
+"page": 15,
+"nl": "de gegevens (altijd mv)",
+"ex": "Een data-analist structureert chaos in gegevens.",
+"fr": "données"
+},
+{
+"dossier": 1,
+"page": 15,
+"nl": "structureren – structureerde(n) – gestructureerd",
+"ex": "Hij structureert de informatie uit de database.",
+"fr": "structurer"
+},
+{
+"dossier": 1,
+"page": 15,
+"nl": "het inzicht (inzichten)",
+"ex": "De analyse levert interessante inzichten op.",
+"fr": "aperçu / compréhension"
+},
+{
+"dossier": 1,
+"page": 15,
+"nl": "de programmeertaal (programmeertalen)",
+"ex": "Python is een belangrijke programmeertaal voor data- analysten.",
+"fr": "langage de programmation"
+},
+{
+"dossier": 1,
+"page": 15,
+"nl": "de statistiek (statistieken)",
+"ex": "Kennis van statistiek is essentieel voor data-analyse.",
+"fr": "statistique"
+},
+{
+"dossier": 1,
+"page": 15,
+"nl": "de gebruiker (gebruikers)",
+"ex": "Netflix verzamelt gegevens van zijn gebruikers.",
+"fr": "utilisateur"
+},
+{
+"dossier": 1,
+"page": 16,
+"nl": "delen – deelde(n) – gedeeld",
+"ex": "Een data-analist moet de resultaten met de organisatie delen.",
+"fr": "partager"
+},
+{
+"dossier": 1,
+"page": 16,
+"nl": "toepassen – paste(n) toe – toegepast",
+"ex": "De inzichten worden toegepast in nieuwe producten.",
+"fr": "appliquer"
+},
+{
+"dossier": 1,
+"page": 16,
+"nl": "de afdeling (afdelingen)",
+"ex": "Ik heb contact met de afdeling marketing.",
+"fr": "département"
+},
+{
+"dossier": 1,
+"page": 16,
+"nl": "de samenwerking (samenwerkingen)",
+"ex": "De samenwerking tussen finance en IT is belangrijk.",
+"fr": "collaboration"
+},
+{
+"dossier": 1,
+"page": 16,
+"nl": "de communicatie (communicaties)",
+"ex": "Goede communicatie tussen teams is essentieel.",
+"fr": "communication"
+},
+{
+"dossier": 1,
+"page": 16,
+"nl": "de leiding (leidingen)",
+"ex": "De directie neemt de leiding over strategische beslissingen.",
+"fr": "direction"
+},
+{
+"dossier": 1,
+"page": 16,
+"nl": "de klant (klanten)",
+"ex": "De klant verwacht duidelijke oplossingen.",
+"fr": "client"
+},
+{
+"dossier": 1,
+"page": 16,
+"nl": "de klacht (klachten)",
+"ex": "De dienst behandelt klachten van klanten.",
+"fr": "plainte"
+},
+{
+"dossier": 1,
+"page": 16,
+"nl": "het contract (contracten)",
+"ex": "De juridische afdeling beheert de contracten.",
+"fr": "contrat"
+},
+{
+"dossier": 1,
+"page": 16,
+"nl": "de wetgeving (wetgevingen)",
+"ex": "Hij moet rekening houden met de wetgeving.",
+"fr": "législation"
+},
+{
+"dossier": 1,
+"page": 16,
+"nl": "de productie (producties)",
+"ex": "De productieafdeling levert de diensten.",
+"fr": "production"
+},
+{
+"dossier": 1,
+"page": 16,
+"nl": "de aankoop (aankopen)",
+"ex": "De aankoopafdeling beheert de bestellingen.",
+"fr": "achat"
+},
+{
+"dossier": 1,
+"page": 16,
+"nl": "de voorraad (voorraden)",
+"ex": "We hebben een grote voorraad laptops.",
+"fr": "stock"
+},
+{
+"dossier": 1,
+"page": 16,
+"nl": "het transport (transporten)",
+"ex": "Het transport van de goederen gebeurt per vrachtwagen.",
+"fr": "transport"
+},
+{
+"dossier": 1,
+"page": 16,
+"nl": "de distributie (distributies)",
+"ex": "De distributie verloopt via meerdere kanalen.",
+"fr": "distribution"
+},
+{
+"dossier": 1,
+"page": 16,
+"nl": "de reclame (reclames)",
+"ex": "De marketingafdeling maakt nieuwe reclames.",
+"fr": "publicité"
+},
+{
+"dossier": 1,
+"page": 17,
+"nl": "het merk (merken)",
+"ex": "Apple is een sterk merk.",
+"fr": "marque"
+},
+{
+"dossier": 1,
+"page": 17,
+"nl": "de onderhandeling (onderhandelingen)",
+"ex": "De BA was aanwezig bij de onderhandelingen met de klant.",
+"fr": "négociation"
+},
+{
+"dossier": 1,
+"page": 17,
+"nl": "de verkoop (verkopen)",
+"ex": "De verkoopcijfers zijn gestegen dit jaar.",
+"fr": "vente"
+},
+{
+"dossier": 1,
+"page": 17,
+"nl": "de rekrutering (rekruteringsprocessen)",
+"ex": "HR is verantwoordelijk voor de rekrutering.",
+"fr": "recrutement"
+},
+{
+"dossier": 1,
+"page": 17,
+"nl": "het welzijn (geen mv)",
+"ex": "HR zorgt voor het welzijn van de werknemers.",
+"fr": "bien-être"
+},
+{
+"dossier": 1,
+"page": 17,
+"nl": "de stakeholder (stakeholders)",
+"ex": "De stakeholders hebben verschillende verwachtingen.",
+"fr": "partie prenante"
+},
+{
+"dossier": 1,
+"page": 17,
+"nl": "de verwachting (verwachtingen)",
+"ex": "Wij hebben hoge verwachtingen van de BA.",
+"fr": "attente"
+},
+{
+"dossier": 1,
+"page": 17,
+"nl": "de nood (noden)",
+"ex": "Wij hebben nood aan duidelijke communicatie.",
+"fr": "besoin"
+},
+{
+"dossier": 1,
+"page": 17,
+"nl": "de behoefte (behoeften)",
+"ex": "Onze organisatie heeft behoefte aan efficiëntie.",
+"fr": "besoin / nécessité"
+},
+{
+"dossier": 1,
+"page": 17,
+"nl": "afhankelijk zijn van – was/waren afhankelijk – afhankelijk geweest",
+"ex": "Veel afdelingen zijn afhankelijk van de analyse van de BA.",
+"fr": "dépendre de"
+},
+{
+"dossier": 1,
+"page": 17,
+"nl": "het gebruiksgemak (geen mv)",
+"ex": "De BA moet ook letten op het gebruiksgemak.",
+"fr": "facilité d’utilisation"
+},
+{
+"dossier": 1,
+"page": 17,
+"nl": "de waarde (waardes/waarden)",
+"ex": "Strategisch moet een BA waarde creëren.",
+"fr": "valeur"
+},
+{
+"dossier": 1,
+"page": 17,
+"nl": "verbeteren – verbeterde(n) – verbeterd",
+"ex": "De BA helpt processen te verbeteren.",
+"fr": "améliorer"
+},
+{
+"dossier": 1,
+"page": 17,
+"nl": "opzoeken – zocht(en) op - opgezocht",
+"ex": "Je moet de betekenis van dat woord in het woordenboek opzoeken.",
+"fr": "rechercher, faire une recherche"
+},
+{
+"dossier": 1,
+"page": 17,
+"nl": "de stage (-s)",
+"ex": "Na Allerheiligen moeten onze",
+"fr": "faire un stage auprès d’une"
+},
+{
+"dossier": 1,
+"page": 17,
+"nl": "stage lopen bij een bedrijf – liep(en) - gelopen",
+"ex": "studenten stage lopen bij een bedrijf.",
+"fr": "entreprise"
+},
+{
+"dossier": 1,
+"page": 17,
+"nl": "een examen afleggen (legde af, heeft afgelegd)",
+"ex": "Ik had 12/20 voor mijn examen Nederlands en ben er",
+"fr": "passer un examen"
+},
+{
+"dossier": 1,
+"page": 17,
+"nl": "slagen voor een examen (slaagde, is geslaagd) >< zakken voor een examen (zakte, is gezakt) = buizen (buisde, is gebuisd) (informeel)",
+"ex": "dus voor geslaagd. Voor boekhouding ben ik jammer genoeg gezakt. Dat examen moet ik in augustus dus opnieuw afleggen.",
+"fr": "réussir un examen >< rater un examen"
+},
+{
+"dossier": 1,
+"page": 18,
+"nl": "de afdeling (-en) = het departement (-en)",
+"ex": "Er werken 30 mensen op de afdeling Talen van onze hogeschool.",
+"fr": "le département"
+},
+{
+"dossier": 1,
+"page": 18,
+"nl": "een jaar overdoen (deed over, h. overgedaan) = overzitten (zat over, heeft overgezeten) (BE) = bissen (biste, h. gebist) (studententaal, BE) = dubbelen (dubbelde, h. gedubbeld) (BE) = doubleren (doubleerde, h. gedoubleerd) (NL)",
+"ex": "Wegens een gebrek aan vooropleiding ben ik een jaar blijven zitten.",
+"fr": "redoubler une année"
+},
+{
+"dossier": 1,
+"page": 18,
+"nl": "de vrijstelling (-en)",
+"ex": "Ik moet bissen, maar ik heb een paar vrijstellingen.",
+"fr": "la dispense"
+},
+{
+"dossier": 1,
+"page": 18,
+"nl": "de deliberatie (-s)",
+"ex": "Tijdens de deliberatie beslist de jury of een student al dan niet geslaagd is.",
+"fr": "la délibération"
+},
+{
+"dossier": 1,
+"page": 18,
+"nl": "de proclamatie (-s)",
+"ex": "De resultaten worden tijdens de proclamatie meegedeeld.",
+"fr": "la proclamation"
+},
+{
+"dossier": 1,
+"page": 18,
+"nl": "afstuderen (studeerde af, is afgestudeerd) afgestudeerd zijn",
+"ex": "Ik zal dit jaar in september afstuderen.",
+"fr": "achever ses études"
+},
+{
+"dossier": 1,
+"page": 18,
+"nl": "het diploma (-'s)",
+"ex": "Om een diploma te behalen,",
+"fr": "le diplôme"
+},
+{
+"dossier": 1,
+"page": 18,
+"nl": "een diploma behalen (behaalde, h. behaald)",
+"ex": "moet je meestal hard werken.",
+"fr": "obtenir un diplôme"
+},
+{
+"dossier": 1,
+"page": 18,
+"nl": "de diploma-uitreiking",
+"ex": "De diploma-uitreiking vindt plaats op vrijdag 28 juni in de grote aula",
+"fr": "la remise des diplômes"
+},
+{
+"dossier": 2,
+"page": 34,
+"nl": "de arbeidsmarkt",
+"fr": "le marché du travail",
+"ex": "Als je een diploma hebt, heb je meer kansen op de a .........................."
+},
+{
+"dossier": 2,
+"page": 34,
+"nl": "de werkgever (-s)",
+"fr": "l’employeur",
+"ex": "De w........................... zoekt gemotiveerde werknemers."
+},
+{
+"dossier": 2,
+"page": 34,
+"nl": "de werknemer (-s)",
+"fr": "l'employé, le salarié",
+"ex": "De w........................... werkt voor een werkgever en krijgt een salaris."
+},
+{
+"dossier": 2,
+"page": 34,
+"nl": "de jobstudent (-en)",
+"fr": "l'étudiant jobiste",
+"ex": "Een j......................... werkt vaak in de zomer."
+},
+{
+"dossier": 2,
+"page": 34,
+"nl": "de medewerker (-s)",
+"fr": "l'employé, le collaborateur",
+"ex": "Elke m........................... in het bedrijf heeft zijn eigen taken en verantwoordelijkheden."
+},
+{
+"dossier": 2,
+"page": 34,
+"nl": "de hoogopgeleide (-n)",
+"fr": "la personne hautement qualifiée / diplômée de l’enseignement supérieur",
+"ex": "Bedrijven zoeken vaak h........................... omdat zij een diploma van de universiteit of hogeschool hebben."
+},
+{
+"dossier": 2,
+"page": 34,
+"nl": "de laagopgeleide (-n)",
+"fr": "la personne peu qualifiée, peu diplômée",
+"ex": "In sommige sectoren is het moeilijk om werk te vinden voor l..........................., omdat veel banen een diploma vereisen."
+},
+{
+"dossier": 2,
+"page": 34,
+"nl": "de studentenjob (-s)",
+"fr": "le job étudiant",
+"ex": "Met een s.............................. kan je werkervaring opdoen."
+},
+{
+"dossier": 2,
+"page": 34,
+"nl": "de opleiding (-en)",
+"fr": "la formation",
+"ex": "Wie werkloos is, kan een o....................................volgen via de VDAB."
+},
+{
+"dossier": 2,
+"page": 34,
+"nl": "de referentie (-s)",
+"fr": "la référence",
+"ex": "Mijn vorige werkgever schreef een positieve r..................."
+},
+{
+"dossier": 2,
+"page": 34,
+"nl": "solliciteren (solliciteerde(n), h. gesolliciteerd)",
+"fr": "postuler",
+"ex": "Studenten s............................. vaak online voor een job."
+},
+{
+"dossier": 2,
+"page": 34,
+"nl": "het sollicitatiegesprek (-ken)",
+"fr": "l'entretien d'embauche",
+"ex": "Na de sollicitatiebrief volgt een s............................................ met de werkgever."
+},
+{
+"dossier": 2,
+"page": 34,
+"nl": "de sollicitant (-en) = de kandidaat (-daten)",
+"fr": "le candidat (qui postule) le candidat (qui postule mais aussi général)",
+"ex": "Elke s.............................. moet een cv opsturen. De k.............................. moet zijn motivatie en ervaring duidelijk uitleggen tijdens het gesprek. Hij is een geschikte k.............................. voor het voorzitterschap van de vereniging."
+},
+{
+"dossier": 2,
+"page": 35,
+"nl": "de vacature (-s)",
+"fr": "l'offre d'emploi, l'emploi vacant",
+"ex": "Ik heb een interessante v........................... gezien op de website van de VDAB."
+},
+{
+"dossier": 2,
+"page": 35,
+"nl": "de motivatiebrief (-ven)",
+"fr": "la lettre de motivation",
+"ex": "In de m............................... leg ik uit waarom ik deze job wil."
+},
+{
+"dossier": 2,
+"page": 35,
+"nl": "de aanwervings- procedure (-s)",
+"fr": "la procédure de recrutement",
+"ex": "De a........................................ bestaat uit drie stappen: een interview, een test en een gesprek met de manager."
+},
+{
+"dossier": 2,
+"page": 35,
+"nl": "de selectie (-s)",
+"fr": "la sélection",
+"ex": "De s....................... van kandidaten duurt enkele weken."
+},
+{
+"dossier": 2,
+"page": 35,
+"nl": "het evaluatiegesprek (-ken)",
+"fr": "l'entretien d'évaluation",
+"ex": "Tijdens het e.......................... werd zijn werk besproken."
+},
+{
+"dossier": 2,
+"page": 35,
+"nl": "de proefperiode (-s)",
+"fr": "la période d'essai",
+"ex": "De p...................................... leidt niet automatisch tot een vast contract."
+},
+{
+"dossier": 2,
+"page": 35,
+"nl": "de aanwerving (-en)",
+"fr": "le recrutement",
+"ex": "De a.................................... van de beste kandidaat nam heel wat tijd in beslag."
+},
+{
+"dossier": 2,
+"page": 35,
+"nl": "aanwerven (wierf/wierven aan, h. aangeworven)",
+"fr": "recruter",
+"ex": "Het bedrijf wil nieuwe medewerkers a............................ om verder te groeien."
+},
+{
+"dossier": 2,
+"page": 35,
+"nl": "de afwijzing (-en)",
+"fr": "le rejet",
+"ex": "De a..................... was een teleurstelling aangezien ik echt op deze job gehoopt had."
+},
+{
+"dossier": 2,
+"page": 35,
+"nl": "afwijzen (wees/wezen af, h. afgewezen)",
+"fr": "rejeter sur la base de / refuser en raison de",
+"ex": "Een sollicitant mag niet a........................... worden op zijn leeftijd of afkomst."
+},
+{
+"dossier": 2,
+"page": 35,
+"nl": "de jobbeurs (-beurzen)",
+"fr": "le salon d'emploi",
+"ex": "Op de j........................ kunnen werkzoekenden rechtstreeks in contact komen met werkgevers."
+},
+{
+"dossier": 2,
+"page": 35,
+"nl": "de functiebeschrijving (-en)",
+"fr": "la description de fonction",
+"ex": "De f..................................... geeft een duidelijk overzicht van taken en verantwoordelijkheden."
+},
+{
+"dossier": 2,
+"page": 35,
+"nl": "het takenpakket (-ten)",
+"fr": "l'ensemble des tâches",
+"ex": "Het t........................... van deze job is zeer gevarieerd."
+},
+{
+"dossier": 2,
+"page": 35,
+"nl": "de jobinhoud (-)",
+"fr": "le contenu du poste",
+"ex": "Tijdens het gesprek lichtte de recruiter de j..................................... van de functie toe."
+},
+{
+"dossier": 2,
+"page": 35,
+"nl": "de vaardigheid (-heden) = de competentie (-s)",
+"fr": "la compétence = la compétence",
+"ex": "Studentenjobs zijn goed voor toekomstige v............................. Een belangrijke c............................. is dat je je snel kunt aanpassen aan nieuwe taken en veranderingen op het werk."
+},
+{
+"dossier": 2,
+"page": 36,
+"nl": "de beroepskeuze (-s)",
+"fr": "le choix de profession",
+"ex": "Jongeren krijgen begeleiding bij hun b......................"
+},
+{
+"dossier": 2,
+"page": 36,
+"nl": "de motivatie (-)",
+"fr": "la motivation",
+"ex": "Tijdens een sollicitatiegesprek wordt er vaak gepeild naar de intrinsieke m...................... van de kandidaat."
+},
+{
+"dossier": 2,
+"page": 36,
+"nl": "de inzet (-)",
+"fr": "l'engagement, les efforts",
+"ex": "Dankzij de i........................... van het hele team heeft het bedrijf zijn doelen bereikt."
+},
+{
+"dossier": 2,
+"page": 36,
+"nl": "de ervaring (-en)",
+"fr": "l'expérience",
+"ex": "Op hun cv zetten sollicitanten normaal gezien hun relevante e........................."
+},
+{
+"dossier": 2,
+"page": 36,
+"nl": "de werkervaring (-en)",
+"fr": "l’expérience professionnelle",
+"ex": "Ik heb al w................................... opgedaan als winkelmedewerker tijdens de zomer."
+},
+{
+"dossier": 2,
+"page": 36,
+"nl": "de vrijwilliger (-s)",
+"fr": "le bénévole",
+"ex": "Marc werkt al jaren als v...................... voor het Rode Kruis."
+},
+{
+"dossier": 2,
+"page": 36,
+"nl": "het sterke punt (-en) >< het zwakke punt (-en)",
+"fr": "le point fort le point faible)",
+"ex": "S......................... p......................... op de arbeidsmarkt zijn flexibiliteit, digitale vaardigheden en de bereidheid om bij te leren. Naast sterke punten had de kandidaat helaas ook enkele z................. p....................."
+},
+{
+"dossier": 2,
+"page": 36,
+"nl": "overtuigen (overtuigde(n), h. overtuigd)",
+"fr": "convaincre",
+"ex": "Bij een sollicitatiegesprek moet je de recruiter en de leidinggevende proberen te o.......................... van jouw kwaliteiten."
+},
+{
+"dossier": 2,
+"page": 36,
+"nl": "de soft skill (-s) >< de hard skill (-s)",
+"fr": "les compétences relationnelles les compétences techniques",
+"ex": "Communicatie, flexibiliteit en creativiteit zijn voorbeelden van s............ s................ H............ s............ zijn concrete vaardigheden die je tijdens een opleiding leert, zoals werken met een computerprogramma."
+},
+{
+"dossier": 2,
+"page": 36,
+"nl": "de digitale vaardigheid (-heden)",
+"fr": "les compétences numériques",
+"ex": "Voor veel jobs zijn d............................ v.......................... nodig, zoals werken met computers."
+},
+{
+"dossier": 2,
+"page": 36,
+"nl": "de communicatie (-)",
+"fr": "la communication",
+"ex": "Goede c................................. is belangrijk om duidelijk met collega’s te spreken."
+},
+{
+"dossier": 2,
+"page": 36,
+"nl": "stressbestendig",
+"fr": "résistant(e) au stress",
+"ex": "Hij werkt niet goed onder druk en is dus niet s........................"
+},
+{
+"dossier": 2,
+"page": 37,
+"nl": "georganiseerd",
+"fr": "organisé/e",
+"ex": "Als boekhouder is het belangrijk dat je een goede planning en structuur hebt: je moet heel g...................... zijn."
+},
+{
+"dossier": 2,
+"page": 37,
+"nl": "verantwoordelijk",
+"fr": "responsable",
+"ex": "De CEO is v...................... voor de resultaten van zijn bedrijf."
+},
+{
+"dossier": 2,
+"page": 37,
+"nl": "stipt = punctueel",
+"fr": "ponctuel = ponctuel",
+"ex": "Bij een bezoek aan een klant is het belangrijk om s...................... op tijd aan te komen. Een .......................... werknemer komt altijd op tijd."
+},
+{
+"dossier": 2,
+"page": 37,
+"nl": "betrouwbaar",
+"fr": "fiable",
+"ex": "Om op je collega's te kunnen rekenen, moeten ze b...................... zijn."
+},
+{
+"dossier": 2,
+"page": 37,
+"nl": "klantvriendelijk",
+"fr": "orienté client",
+"ex": "In de verkoop is het belangrijk om k............................... te zijn."
+},
+{
+"dossier": 2,
+"page": 37,
+"nl": "de nieuwsgierigheid (-)",
+"fr": "la curiosité",
+"ex": "Door n............................................................ leer je nieuwe dingen en groei je in je job."
+},
+{
+"dossier": 2,
+"page": 37,
+"nl": "voorbereid",
+"fr": "préparé",
+"ex": "Hij had veel informatie over het bedrijf opgezocht en ging dus goed v.......................... naar het sollicitatiegesprek."
+},
+{
+"dossier": 2,
+"page": 37,
+"nl": "beschikbaar",
+"fr": "disponible",
+"ex": "Ik ben vanaf maandag b.......................... voor een nieuwe job."
+},
+{
+"dossier": 2,
+"page": 37,
+"nl": "initiatief tonen",
+"fr": "faire preuve d'initiative",
+"ex": "Werkgevers waarderen werknemers die i.................................... t......................"
+},
+{
+"dossier": 2,
+"page": 37,
+"nl": "het teamwork (-)",
+"fr": "le travail d’équipe",
+"ex": "Goed t................................. betekent samenwerken en elkaar helpen."
+},
+{
+"dossier": 2,
+"page": 37,
+"nl": "de creativiteit (-)",
+"fr": "la créativité",
+"ex": "Met c.............................. vind je nieuwe oplossingen voor problemen."
+},
+{
+"dossier": 2,
+"page": 37,
+"nl": "de flexibiliteit (-)",
+"fr": "la flexibilité",
+"ex": "Werkgevers waarderen f.......................... bij veranderingen."
+},
+{
+"dossier": 2,
+"page": 37,
+"nl": "een luisterend oor",
+"fr": "offrir une oreille",
+"ex": "Als collega’s problemen hebben, kan je hen een"
+},
+{
+"dossier": 2,
+"page": 37,
+"nl": "bieden (bood/boden, h. geboden)",
+"fr": "attentive",
+"ex": "l................................. oor b......................."
+},
+{
+"dossier": 2,
+"page": 37,
+"nl": "het timemanagement (-)",
+"fr": "la gestion du temps",
+"ex": "Goed t..................................... betekent dat je je werk plant en taken op tijd afwerkt."
+},
+{
+"dossier": 2,
+"page": 37,
+"nl": "vindingrijk",
+"fr": "ingénieux, inventif",
+"ex": "V.......................... betekent dat je creatief en slim oplossingen kunt bedenken voor problemen."
+},
+{
+"dossier": 2,
+"page": 38,
+"nl": "het aanpassings- vermogen (-)",
+"fr": "la capacité d’adaptation",
+"ex": "Met een goed a.......................... kan je omgaan met nieuwe situaties."
+},
+{
+"dossier": 2,
+"page": 38,
+"nl": "bijverdienen (verdiende(n) bij, h. bijverdiend)",
+"fr": "gagner un complément d'argent, gagner de l'argent en plus",
+"ex": "Veel studenten willen b................................. tijdens hun studies."
+},
+{
+"dossier": 2,
+"page": 38,
+"nl": "de druk (-)",
+"fr": "la pression",
+"ex": "De d................... op studenten neemt toe door werk en studies."
+},
+{
+"dossier": 2,
+"page": 38,
+"nl": "het statuut (-tuten)",
+"fr": "le statut",
+"ex": "Studenten werken onder een voordelig s......................."
+},
+{
+"dossier": 2,
+"page": 38,
+"nl": "de studieprestatie (-s)",
+"fr": "les résultats scolaires",
+"ex": "Te veel werken kan de s............................... schaden."
+},
+{
+"dossier": 2,
+"page": 38,
+"nl": "de afwisseling (-en)",
+"fr": "la diversité, la variété",
+"ex": "Variatie en a.......................... zijn voor veel mensen een pluspunt in een job."
+},
+{
+"dossier": 2,
+"page": 38,
+"nl": "het beleid (-)",
+"fr": "la politique, la ligne de conduite",
+"ex": "Het bedrijf heeft een nieuw b....................... om meer vrouwen aan te werven op leidinggevende functies."
+},
+{
+"dossier": 2,
+"page": 38,
+"nl": "het beheer (-)",
+"fr": "la gestion",
+"ex": "Hij houdt zich bezig met de planning en het b................... van de vergaderzalen."
+},
+{
+"dossier": 2,
+"page": 38,
+"nl": "de afdeling (-en)",
+"fr": "le département",
+"ex": "De a........................ communicatie houdt zich onder meer bezig met de sociale media."
+},
+{
+"dossier": 2,
+"page": 38,
+"nl": "de functie (-s)",
+"fr": "la fonction",
+"ex": "Mijn officiële f........................ is marketingdirecteur."
+},
+{
+"dossier": 2,
+"page": 38,
+"nl": "de zelfstandige (-n)",
+"fr": "l'indépendant",
+"ex": "Aangezien ze geen baas meer wilde hebben, besloot ze de sprong te maken als z........................"
+},
+{
+"dossier": 2,
+"page": 38,
+"nl": "de collega (-'s)",
+"fr": "le collègue",
+"ex": "Voor een aangename werksfeer is het belangrijk om te kunnen rekenen op goede c........................."
+},
+{
+"dossier": 2,
+"page": 38,
+"nl": "de arbeidsovereen- komst (-en)",
+"fr": "le contrat de travail",
+"ex": "Hij tekende vorige week de a............................ voor zijn nieuwe job."
+},
+{
+"dossier": 2,
+"page": 38,
+"nl": "voltijds = fulltime",
+"fr": "à temps plein = à temps plein",
+"ex": "Iemand die 100% werkt, is v................................ in dienst. Zij werkt f..................... in een marketingbureau."
+},
+{
+"dossier": 2,
+"page": 38,
+"nl": "deeltijds = parttime",
+"fr": "à temps partiel = à temps partiel",
+"ex": "Iemand die minder dan 100% werkt, is d..................... in dienst. Hij heeft een p..................... job naast zijn studies."
+},
+{
+"dossier": 2,
+"page": 39,
+"nl": "halftijds",
+"fr": "à mi-temps",
+"ex": "Na overleg koos de werknemer voor een h..................... tewerkstelling."
+},
+{
+"dossier": 2,
+"page": 39,
+"nl": "overuren presteren",
+"fr": "faire des heures supplémentaires",
+"ex": "Hoewel ik maar betaald word tot 17.00 uur blijf ik soms langer en p...................... ik dus o........................"
+},
+{
+"dossier": 2,
+"page": 39,
+"nl": "het werkuur (-en)",
+"fr": "le temps de travail",
+"ex": "De w........................... in dat bedrijf zijn flexibel: je moet niet per se van 9.00 u. tot 17.00 u. op kantoor zijn."
+},
+{
+"dossier": 2,
+"page": 39,
+"nl": "de vakantiedag (-en)",
+"fr": "le jour de congé",
+"ex": "Wanneer je begint te werken, heb je in België recht op minstens 20 v.................................."
+},
+{
+"dossier": 2,
+"page": 39,
+"nl": "het verlof (-ven)",
+"fr": "le congé",
+"ex": "Hij heeft een v....................... aangevraagd voor volgende vrijdag."
+},
+{
+"dossier": 2,
+"page": 39,
+"nl": "de verlofdag (-en)",
+"fr": "le jour de congé",
+"ex": "Werknemers hebben recht op een bepaald aantal v................................... per jaar."
+},
+{
+"dossier": 2,
+"page": 39,
+"nl": "thuiswerken (werkte(n) thuis, h. thuisgewerkt)",
+"fr": "travailler à domicile",
+"ex": "In veel bedrijven kan je tot drie dagen t........................"
+},
+{
+"dossier": 2,
+"page": 39,
+"nl": "ondertekenen (ondertekende(n), h. ondertekend)",
+"fr": "signer",
+"ex": "We hebben al een mondeling akkoord maar ik moet het contract nog o........................"
+},
+{
+"dossier": 2,
+"page": 39,
+"nl": "het extralegale voordeel (-delen)",
+"fr": "avantages extra- légaux",
+"ex": "Veel bedrijven geven naast het salaros ook e.......................... v.........................., zoals een bedrijfswagen of maaltijdcheques."
+},
+{
+"dossier": 2,
+"page": 39,
+"nl": "het contract (-en) van onbepaalde duur = een vast contract (-en)",
+"fr": "le contrat à durée indéterminée = le contrat à durée indéterminée",
+"ex": "Na een positieve evaluatie krijg je een contract van o............................ d................. Een v................. c................. is een arbeidsovereenkomst zonder einddatum."
+},
+{
+"dossier": 2,
+"page": 39,
+"nl": "het contract (-en) van bepaalde duur = een tijdelijk contract (-en)",
+"fr": "le contrat à durée déterminée = le contrat à durée déterminée",
+"ex": "Hij werkt met een contract van b....................... d...................... van zes maanden. Een t........................... c........................... is een arbeidsovereenkomst met een vaste einddatum."
+},
+{
+"dossier": 2,
+"page": 39,
+"nl": "beperkt >< onbeperkt",
+"fr": "limité illimité",
+"ex": "De jobmogelijkheden zijn b.............................. voor mensen zonder diploma of werkervaring. Sommige studenten willen o................................ bijverdienen."
+},
+{
+"dossier": 2,
+"page": 40,
+"nl": "de verantwoordelijk- heid (-heden)",
+"fr": "la responsabilité",
+"ex": "Als werknemer neem je v........................................... voor je taken."
+},
+{
+"dossier": 2,
+"page": 40,
+"nl": "het loon (lonen) = het salaris (-sen)",
+"fr": "le salaire = le salaire",
+"ex": "Het l........................... voor deze studentenjob is 14 euro per uur, exclusief voordelen. Het s........................... hangt vaak af van ervaring, opleiding en de functie."
+},
+{
+"dossier": 2,
+"page": 40,
+"nl": "het netwerk (-en)",
+"fr": "le réseau",
+"ex": "Een sterk professioneel n............................... kan helpen bij het vinden van een job."
+},
+{
+"dossier": 2,
+"page": 40,
+"nl": "de werkgelegenheid (-)",
+"fr": "l’emploi / les opportunités d’emploi",
+"ex": "W................................... is het geheel van beschikbare jobs of arbeidsplaatsen in een land, regio of sector."
+},
+{
+"dossier": 2,
+"page": 40,
+"nl": "de tewerkstelling (-)",
+"fr": "l'emploi",
+"ex": "Het artikel bevat de meest recente statistieken over de t................................... in de Europese Unie."
+},
+{
+"dossier": 2,
+"page": 40,
+"nl": "de loopbaan (-banen) = de carrière (-s)",
+"fr": "la carrière = la carrière",
+"ex": "Hij wil zijn l................................... beginnen in een internationaal bedrijf. Na een lange en succesvolle c................................... ging ze met pensioen."
+},
+{
+"dossier": 2,
+"page": 40,
+"nl": "de werkloosheid (-)",
+"fr": "le chômage",
+"ex": "De w................................... onder jongeren is de laatste jaren gedaald."
+},
+{
+"dossier": 2,
+"page": 40,
+"nl": "de doorgroeimoge- lijkheid (-heden)",
+"fr": "les possibilités de carrière",
+"ex": "Deze job biedt interessante d....................................... binnen het bedrijf."
+},
+{
+"dossier": 2,
+"page": 40,
+"nl": "de werkzekerheid (-)",
+"fr": "la sécurité de l'emploi",
+"ex": "W..................................... is een belangrijk criterium voor veel jonge werknemers."
+},
+{
+"dossier": 2,
+"page": 40,
+"nl": "de werkdruk (-)",
+"fr": "la pression de travail",
+"ex": "In drukke periodes is de w.................... soms erg hoog."
+},
+{
+"dossier": 2,
+"page": 40,
+"nl": "de beschikbaarheid (-heden)",
+"fr": "la disponibilité",
+"ex": "Kan je jouw b.................................. doorgeven, zodat ik de planning kan opmaken?"
+},
+{
+"dossier": 2,
+"page": 40,
+"nl": "de werkhouding (-)",
+"fr": "l'attitude professionnelle",
+"ex": "Een positieve w........................... wordt erg gewaardeerd door werkgevers."
+},
+{
+"dossier": 2,
+"page": 40,
+"nl": "evalueren (evalueerde(n), h. geëvalueerd)",
+"fr": "évaluer",
+"ex": "Na zes maanden zal je werkgever je prestaties e......................................"
+},
+{
+"dossier": 2,
+"page": 40,
+"nl": "de contractverlenging (-en)",
+"fr": "la prolongation du contrat",
+"ex": "Bij goede resultaten volgt vaak een c...................................."
+},
+{
+"dossier": 2,
+"page": 41,
+"nl": "verlengen (verlengde(n), h. verlengd)",
+"fr": "prolonger",
+"ex": "Het contract wordt v.................................. als de werknemer goed presteert en het bedrijf tevreden is."
+},
+{
+"dossier": 2,
+"page": 41,
+"nl": "de werkplek (-en)",
+"fr": "le lieu de travail",
+"ex": "Een veilige w....................... is belangrijk voor werknemers."
+},
+{
+"dossier": 2,
+"page": 41,
+"nl": "de werkvloer (-)",
+"fr": "le lieu de travail",
+"ex": "Op de w........................... werken mensen van verschillende leeftijden en culturen samen aan hetzelfde project."
+},
+{
+"dossier": 2,
+"page": 41,
+"nl": "de bedrijfscultuur (-turen)",
+"fr": "la culture d'entreprise",
+"ex": "Een positieve b.................................. zorgt ervoor dat werknemers zich goed voelen en gemotiveerd blijven."
+},
+{
+"dossier": 2,
+"page": 41,
+"nl": "de leidinggevende (-en)",
+"fr": "le supérieur hiérarchique",
+"ex": "Bij vragen kan je terecht bij je l................................."
+},
+{
+"dossier": 2,
+"page": 41,
+"nl": "de teamspirit (-)",
+"fr": "l'esprit d'équipe",
+"ex": "Een goede t....................... zorgt voor samenwerking."
+},
+{
+"dossier": 2,
+"page": 41,
+"nl": "de carrièremogelijkheid (-heden)",
+"fr": "la possibilité de carrière",
+"ex": "Dit bedrijf biedt interessante c................................... op lange termijn."
+},
+{
+"dossier": 2,
+"page": 41,
+"nl": "de arbeidsvoorwaarde (-n)",
+"fr": "les conditions de travail",
+"ex": "De a.................................. staan duidelijk vermeld in het contract."
+},
+{
+"dossier": 2,
+"page": 41,
+"nl": "de functie beschrijving (-en)",
+"fr": "la description de fonction",
+"ex": "In de f............................. staan de taken van de job."
+},
+{
+"dossier": 2,
+"page": 41,
+"nl": "de loonschaal (-schalen)",
+"fr": "l'échelle salariale",
+"ex": "Een l............................. is een systeem dat bepaalt hoeveel iemand verdient, op basis van functie en ervaring."
+},
+{
+"dossier": 2,
+"page": 41,
+"nl": "de samenwerking (-en)",
+"fr": "la collaboration",
+"ex": "Goede s.......................... is essentieel op de werkvloer."
+},
+{
+"dossier": 2,
+"page": 41,
+"nl": "de loonverwachting (-en)",
+"fr": "l'attente salariale",
+"ex": "Tijdens het sollicitatiegesprek besprak ze haar l........................ met de recruiter."
+},
+{
+"dossier": 2,
+"page": 41,
+"nl": "de werklast (-)",
+"fr": "la charge de travail",
+"ex": "De w........................ is hoger tijdens drukke periodes, zoals aan het einde van het jaar."
+},
+{
+"dossier": 2,
+"page": 41,
+"nl": "de personeelsdienst (-en) human resources = hr",
+"fr": "le service du personnel = les ressources humaines le RH",
+"ex": "De p............................. regelt contracten en verlof. De afdeling h........................ r........................ is verantwoordelijk voor de aanwerving en begeleiding van werknemers. Binnen een bedrijf speelt h.... een belangrijke rol bij de aanwerving en begeleiding van nieuwe werknemers."
+},
+{
+"dossier": 2,
+"page": 42,
+"nl": "de arbeidsrelatie (-s)",
+"fr": "la relation de travail",
+"ex": "Een goede a.................................. tussen werkgever en werknemer is belangrijk voor een vlotte samenwerking."
+},
+{
+"dossier": 2,
+"page": 42,
+"nl": "de loopbaan- onderbreking (-en)",
+"fr": "la pause carrière",
+"ex": "Een l........................................... geeft werknemers de mogelijkheid om tijdelijk minder of niet te werken."
+},
+{
+"dossier": 2,
+"page": 42,
+"nl": "de werkhervatting (-en)",
+"fr": "la reprise du travail",
+"ex": "Na een loopbaanonderbreking is w......................... niet altijd gemakkelijk."
+},
+{
+"dossier": 2,
+"page": 42,
+"nl": "de loopbaanbegeleiding (-en)",
+"fr": "l'accompagnement de carrière",
+"ex": "Via de VDAB kan je l.......................... krijgen."
+},
+{
+"dossier": 2,
+"page": 42,
+"nl": "de werkzoekende (-n)",
+"fr": "le demandeur d'emploi",
+"ex": "Elke w.............................. moet zich inschrijven bij de VDAB."
+},
+{
+"dossier": 2,
+"page": 42,
+"nl": "de arbeidssituatie (-s)",
+"fr": "la situation professionnelle",
+"ex": "Zijn a............................. veranderde na de promotie."
+},
+{
+"dossier": 2,
+"page": 42,
+"nl": "het werkrooster (-s)",
+"fr": "l'horaire de travail",
+"ex": "Het w........................... hangt af van de afdeling."
+},
+{
+"dossier": 2,
+"page": 42,
+"nl": "de loonfiche (-s)",
+"fr": "la fiche de paie",
+"ex": "Op de l........................... zie je je nettoloon."
+},
+{
+"dossier": 2,
+"page": 42,
+"nl": "het brutoloon = het brutosalaris >< het nettoloon = het nettosalaris",
+"fr": "le salaire brut = le salaire brut >< le salaire net = le salaire net",
+"ex": "Het b........................... wordt gebruikt om belastingen en sociale bijdragen te berekenen. Het brutosalaris ligt hoger dan het nettosalaris. Het n......................... wordt maandelijks gestort. Het brutoloon is het loon vóór belastingen en bijdragen, terwijl het n......................... het bedrag is dat de werknemer effectief ontvangt."
+},
+{
+"dossier": 2,
+"page": 42,
+"nl": "de loononderhandeling (-en)",
+"fr": "la négociation salariale",
+"ex": "De l........................... vond plaats na het gesprek."
+},
+{
+"dossier": 2,
+"page": 42,
+"nl": "de arbeids-geschiktheid (-) >< de arbeidsonge- schiktheid (-)",
+"fr": "l'aptitude au travail >< l’incapacité de travail",
+"ex": "De arts beoordeelt de a................................ A...................................... betekent dat iemand tijdelijk of langdurig niet kan werken door ziekte of een ongeval."
+},
+{
+"dossier": 2,
+"page": 43,
+"nl": "de pendelaar (-s)",
+"fr": "le navetteur",
+"ex": "Als p.............................. reist hij elke dag naar Brussel."
+},
+{
+"dossier": 2,
+"page": 43,
+"nl": "het knelpuntberoep (-en)",
+"fr": "le métier en pénurie",
+"ex": "Voor een k.......................... zijn er veel vacatures."
+},
+{
+"dossier": 2,
+"page": 43,
+"nl": "de vakbond (-en) = het syndicaat (-caten)",
+"fr": "le syndicat = le syndicat",
+"ex": "De v.......................... verdedigt de rechten en belangen van werknemers. De s.......................... onderhandelen met de werkgever over loon- en arbeidsvoorwaarden."
+},
+{
+"dossier": 2,
+"page": 43,
+"nl": "het ontslag (-en)",
+"fr": "le licenciement",
+"ex": "De werknemer krijgt o.......................... na een reorganisatie van het bedrijf."
+},
+{
+"dossier": 2,
+"page": 43,
+"nl": "ontslaan (ontsloeg(en), h. ontslagen)",
+"fr": "licencier qn",
+"ex": "Na de herstructurering moest de werkgever vijf werknemers o.........................."
+},
+{
+"dossier": 2,
+"page": 43,
+"nl": "ontslagen worden",
+"fr": "être licencié",
+"ex": "Door de crisis w.......................... meerdere werknemers o.........................."
+},
+{
+"dossier": 2,
+"page": 43,
+"nl": "de sociale bijdrage (-n)",
+"fr": "les cotisations sociales",
+"ex": "Op je loon betaal je s........................ b....................."
+},
+{
+"dossier": 2,
+"page": 43,
+"nl": "de pensioenleeftijd (-)",
+"fr": "l'âge de la retraite",
+"ex": "De p......................................... ligt hoger dan vroeger."
+},
+{
+"dossier": 2,
+"page": 43,
+"nl": "de vervanger (-s)",
+"fr": "le remplaçant",
+"ex": "Aangezien hij langdurig afwezig was, moest het bedrijf op zoek naar een v......................."
+},
+{
+"dossier": 2,
+"page": 43,
+"nl": "vervangen (verving(en), h. vervangen)",
+"fr": "remplacer",
+"ex": "Ik heb hem gisteren v....................... omdat hij ziek was."
+},
+{
+"dossier": 3,
+"page": 58,
+"nl": "de arbeidsmarkt (enkel SING.)",
+"ex": "Op de arbeidsmarkt blijft de vraag naar ervaren handelsingenieurs stijgen.",
+"fr": "le marché du travail/de l’emploi"
+},
+{
+"dossier": 3,
+"page": 58,
+"nl": "de werkgelegenheid (enkel SING.)",
+"ex": "Uit een enquête blijkt dat de werkgelegenheid in ons land stabiel blijft.",
+"fr": "les possibilités sur le marché de l’emploi"
+},
+{
+"dossier": 3,
+"page": 58,
+"nl": "vaststellen (stelde vast, h. vastgesteld) = constateren (constateerde, h. geconstateerd)",
+"ex": "Ik stel vast dat heel veel studenten hun studies in functie van de behoeftes op de arbeidsmarkt kiezen.",
+"fr": "constater"
+},
+{
+"dossier": 3,
+"page": 58,
+"nl": "de vaststelling (-en) = de constatering (-en)",
+"ex": "We zijn tot de vaststelling gekomen dat studenten die tijdens hun studies stage lopen, hun kansen op de arbeidsmarkt verhogen.",
+"fr": "la constatation"
+},
+{
+"dossier": 3,
+"page": 58,
+"nl": "de toestand (-en) = de situatie (-s)",
+"ex": "",
+"fr": "la situation"
+},
+{
+"dossier": 3,
+"page": 58,
+"nl": "de actuele / huidige economische",
+"ex": "Door de huidige economische",
+"fr": ""
+},
+{
+"dossier": 3,
+"page": 58,
+"nl": "situatie/toestand",
+"ex": "toestand zijn er minder jongeren die hun eigen bedrijf willen opstarten.",
+"fr": "la situation économique actuelle"
+},
+{
+"dossier": 3,
+"page": 58,
+"nl": "tegenwoordig = vandaag de dag = de dag van vandaag",
+"ex": "Tegenwoordig zijn er veel studenten die hun studies met een studentenjob proberen te combineren.",
+"fr": "actuellement"
+},
+{
+"dossier": 3,
+"page": 58,
+"nl": "de sector (-en/-s)",
+"ex": "",
+"fr": "le secteur"
+},
+{
+"dossier": 3,
+"page": 58,
+"nl": "de primaire sector (enkel SING.)",
+"ex": "",
+"fr": "le secteur primaire"
+},
+{
+"dossier": 3,
+"page": 58,
+"nl": "de secundaire sector (enkel SING.)",
+"ex": "",
+"fr": "le secteur secondaire"
+},
+{
+"dossier": 3,
+"page": 58,
+"nl": "de tertiaire sector, de dienstensector (enkel SING.)",
+"ex": "De dienstensector in China kent een sterke groei.",
+"fr": "le secteur tertiaire, le secteur des services"
+},
+{
+"dossier": 3,
+"page": 58,
+"nl": "de quartaire sector (enkel SING.)",
+"ex": "",
+"fr": "le secteur quarternaire"
+},
+{
+"dossier": 3,
+"page": 58,
+"nl": "de behoefte (-n/-s)",
+"ex": "België heeft behoefte aan",
+"fr": "le besoin"
+},
+{
+"dossier": 3,
+"page": 58,
+"nl": "behoefte hebben aan",
+"ex": "groene energie.",
+"fr": "avoir besoin de"
+},
+{
+"dossier": 3,
+"page": 58,
+"nl": "het tekort aan = het gebrek aan",
+"ex": "Weinig jongeren hebben interesse voor een beroep in het onderwijs en dat resulteert in een tekort aan leerkrachten.",
+"fr": "le manque de"
+},
+{
+"dossier": 3,
+"page": 58,
+"nl": "het aanbod",
+"ex": "Door het ruime aanbod aan",
+"fr": "l’offre"
+},
+{
+"dossier": 3,
+"page": 58,
+"nl": "het aanbod aan >< de vraag",
+"ex": "studierichtingen, vinden studenten het moeilijk een keuze te maken. Er is een grote vraag naar flexibele werknemers.",
+"fr": ">< la demande"
+},
+{
+"dossier": 3,
+"page": 58,
+"nl": "de vraag naar",
+"ex": "",
+"fr": "58"
+},
+{
+"dossier": 3,
+"page": 59,
+"nl": "het knelpuntberoep (-en)",
+"ex": "Een knelpuntberoep is een beroep waarvoor de vraag veel groter is dan het aanbod.",
+"fr": "le métier en pénurie"
+},
+{
+"dossier": 3,
+"page": 59,
+"nl": "het aantal (-len)",
+"ex": "Het aantal werknemers in de dienstensector is fors toegenomen.",
+"fr": "le nombre"
+},
+{
+"dossier": 3,
+"page": 59,
+"nl": "stijgen (steeg, is gestegen) = toenemen (nam toe, is toegenomen)",
+"ex": "Het aantal studenten in het hoger onderwijs blijft stijgen.",
+"fr": "augmenter"
+},
+{
+"dossier": 3,
+"page": 59,
+"nl": ">< dalen (daalde, is gedaald) = afnemen (nam af, is afgenomen)",
+"ex": "",
+"fr": ">< diminuer"
+},
+{
+"dossier": 3,
+"page": 59,
+"nl": "de stijging (-en) >< de daling (-en)",
+"ex": "Door de stijging van het aantal leerlingen in het secundair onderwijs zullen er in Brussel nieuwe scholen gebouwd moeten worden.",
+"fr": "l’augmentation >< la diminution/la baisse"
+},
+{
+"dossier": 3,
+"page": 59,
+"nl": "iets verhogen (verhoogde, h. verhoogd) >< iets verlagen (verlaagde, h. verlaagd)",
+"ex": "Gedurende de koopjesperiode verlagen de meeste winkels hun prijzen.",
+"fr": "augmenter qqch. >< diminuer qqch."
+},
+{
+"dossier": 3,
+"page": 59,
+"nl": "de verhoging (-en) >< de verlaging (-en) SOLLICITEREN EN CARRIÈRE MAKEN",
+"ex": "In Engeland klagen de studenten over de verhoging van de inschrijvingskosten.",
+"fr": "l’augmentation >< la diminution/la baisse"
+},
+{
+"dossier": 3,
+"page": 59,
+"nl": "de interviewer (-s)",
+"ex": "",
+"fr": "l’intervieuwer"
+},
+{
+"dossier": 3,
+"page": 59,
+"nl": "de recruiter",
+"ex": "",
+"fr": "le recruteur"
+},
+{
+"dossier": 3,
+"page": 59,
+"nl": "de jobadvertentie (-s)",
+"ex": "Ik bekijk regelmatig de jobadvertenties op www.stepstone.be.",
+"fr": "l’offre d’emploi"
+},
+{
+"dossier": 3,
+"page": 59,
+"nl": "de vacature (-s)",
+"ex": "Ondanks de hoge werkloosheid zijn er nog veel openstaande vacatures.",
+"fr": "le poste vacant"
+},
+{
+"dossier": 3,
+"page": 59,
+"nl": "voorlopig = vooralsnog (formeel)",
+"ex": "We hebben voorlopig geen vacatures.",
+"fr": "momentanément, temporairement"
+},
+{
+"dossier": 3,
+"page": 59,
+"nl": "de sollicitatie (-s)",
+"ex": "We verwachten de sollicitaties voor het einde van de maand.",
+"fr": "la candidature"
+},
+{
+"dossier": 3,
+"page": 59,
+"nl": "solliciteren naar (solliciteerde, h. gesolliciteerd)",
+"ex": "Toen ik naar die studentenjob solliciteerde, wist ik niet dat er zo veel kandidaten waren.",
+"fr": "postuler un emploi"
+},
+{
+"dossier": 3,
+"page": 59,
+"nl": "de sollicitant (-en) = de kandidaat (-daten)",
+"ex": "Hoeveel sollicitanten hebben jullie al gecontacteerd?",
+"fr": "le candidat"
+},
+{
+"dossier": 3,
+"page": 59,
+"nl": "zich kandidaat stellen (voor de f unctie van)",
+"ex": "",
+"fr": "poser sa candidature (au poste de)"
+},
+{
+"dossier": 3,
+"page": 60,
+"nl": "de stagiair (-s)",
+"ex": "",
+"fr": "le stagiaire"
+},
+{
+"dossier": 3,
+"page": 60,
+"nl": "als stagiair werken bij Unilever",
+"ex": "",
+"fr": "travailler comme stagiaire chez Unilever"
+},
+{
+"dossier": 3,
+"page": 60,
+"nl": "de trainingsbegeleider",
+"ex": "",
+"fr": "Le maitre de stage"
+},
+{
+"dossier": 3,
+"page": 60,
+"nl": "de sollicitatiebrief (-brieven)",
+"ex": "Zorg ervoor dat je sollicitatiebrief de aandacht trekt!",
+"fr": "la lettre de candidature"
+},
+{
+"dossier": 3,
+"page": 60,
+"nl": "het cv (-’s) = het curriculum vitae",
+"ex": "Heb je je cv al opgesteld?",
+"fr": "le CV"
+},
+{
+"dossier": 3,
+"page": 60,
+"nl": "aanraden (raadde aan, h. aangeraden)",
+"ex": "Als je een baan wil vinden, raad ik je aan je cv online te",
+"fr": "conseiller"
+},
+{
+"dossier": 3,
+"page": 60,
+"nl": "˃˂ afraden (raadde af, h. afgeraden)",
+"ex": "zetten.",
+"fr": "˃˂ déconseiller"
+},
+{
+"dossier": 3,
+"page": 60,
+"nl": "het sollicitatiegesprek (-ken) = het jobinterview (-s)",
+"ex": "In ons bedrijf verlopen sollicitatiegesprekken systematisch in beide talen.",
+"fr": "l’entretien d’embauche"
+},
+{
+"dossier": 3,
+"page": 60,
+"nl": "het onderhoud (enkel SING.) = de bespreking (-en)",
+"ex": "Gisteren had ik een onderhoud met de HR-manager van Bpost.",
+"fr": "l’entretien (dans le sens de ‘conversation’)"
+},
+{
+"dossier": 3,
+"page": 60,
+"nl": "de uitnodiging (-en)",
+"ex": "Heb je je uitnodiging meegebracht?",
+"fr": "l’invitation"
+},
+{
+"dossier": 3,
+"page": 60,
+"nl": "het interimkantoor (-toren) = het uitzendbureau (-s)",
+"ex": "Ik heb een studentenjob via een interimkantoor gevonden.",
+"fr": "le bureau d’intérim l’agence d’intérim"
+},
+{
+"dossier": 3,
+"page": 60,
+"nl": "de bevestiging (-en) >< de ontkenning (-en)",
+"ex": "Ik heb net de bevestiging gekregen dat ik de job krijg.",
+"fr": "la confirmation"
+},
+{
+"dossier": 3,
+"page": 60,
+"nl": "bevestigen (bevestigde, h. bevestigd) >< ontkennen (ontkende, h. ontkend)",
+"ex": "Kunt u mij onze afspraak per e-confirmer mail bevestigen?",
+"fr": ""
+},
+{
+"dossier": 3,
+"page": 60,
+"nl": "de uitzendkracht (-en) = de interimaris (-sen)",
+"ex": "Ondanks de crisis blijft de vraag naar uitzendkrachten constant.",
+"fr": "l’intérimaire"
+},
+{
+"dossier": 3,
+"page": 60,
+"nl": "beslissend = doorslaggevend",
+"ex": "De ervaring waarover de kandidaat beschikt, speelde een doorslaggevende rol.",
+"fr": "déterminant"
+},
+{
+"dossier": 3,
+"page": 60,
+"nl": "aan de slag gaan (ging aan de slag, is aan de slag gegaan)",
+"ex": "Steeds meer studenten gaan in de horeca aan de slag.",
+"fr": "se mettre au travail"
+},
+{
+"dossier": 3,
+"page": 60,
+"nl": "in dienst treden (trad, is getreden) (formeel)",
+"ex": "Wanneer ben je hier in dienst getreden?",
+"fr": "entrer en fonction"
+},
+{
+"dossier": 3,
+"page": 60,
+"nl": "werkzaam zijn",
+"ex": "De meerderheid van onze studenten is werkzaam in de privésector.",
+"fr": "Travailler (dans le sens de ‘être actif dans’)"
+},
+{
+"dossier": 3,
+"page": 61,
+"nl": "de specialist (-en)",
+"ex": "De firma is op zoek naar een",
+"fr": "le spécialiste"
+},
+{
+"dossier": 3,
+"page": 61,
+"nl": "de specialiste (-s) = de expert (-en) = de deskundige (-n)",
+"ex": "marketingspecialist.",
+"fr": "la spécialiste"
+},
+{
+"dossier": 3,
+"page": 61,
+"nl": "de taal (talen)",
+"ex": "",
+"fr": "la langue"
+},
+{
+"dossier": 3,
+"page": 61,
+"nl": "de talenkennis (enkel SING.)",
+"ex": "Voor die job is een goede talenkennis vereist.",
+"fr": "la connaissances des langues"
+},
+{
+"dossier": 3,
+"page": 61,
+"nl": "de moedertaal (-talen) >< de vreemde taal (talen)",
+"ex": "Frans is mijn moedertaal.",
+"fr": "la langue maternelle"
+},
+{
+"dossier": 3,
+"page": 61,
+"nl": "de voertaal (-talen)",
+"ex": "Het Engels wordt in steeds meer bedrijven de voertaal.",
+"fr": "la langue véhiculaire"
+},
+{
+"dossier": 3,
+"page": 61,
+"nl": "tweetalig",
+"ex": "Er wordt hier tweetalig personeel gevraagd.",
+"fr": "bilingue"
+},
+{
+"dossier": 3,
+"page": 61,
+"nl": "drietalig",
+"ex": "",
+"fr": "trilingue"
+},
+{
+"dossier": 3,
+"page": 61,
+"nl": "de ervaring (-en)",
+"ex": "Ik raad je aan eerst wat",
+"fr": "l’expérience"
+},
+{
+"dossier": 3,
+"page": 61,
+"nl": "ervaring opdoen (deed op, h. opgedaan)",
+"ex": "ervaring op te doen voordat je naar die baan solliciteert.",
+"fr": "acquérir de l’expérience"
+},
+{
+"dossier": 3,
+"page": 61,
+"nl": "ervaren >< onervaren",
+"ex": "Op de arbeidsmarkt zijn er veel vacatures voor ervaren verkopers.",
+"fr": "expérimenté"
+},
+{
+"dossier": 3,
+"page": 61,
+"nl": "de vaardigheid (-heden)",
+"ex": "Weet je over welke vaardigheden sollicitanten moeten beschikken?",
+"fr": "la compétence, l’aptitude"
+},
+{
+"dossier": 3,
+"page": 61,
+"nl": "de bekwaamheid (-heden)",
+"ex": "Als HR-manager moet ik de bekwaamheid van de kandidaten evalueren.",
+"fr": "la capacité"
+},
+{
+"dossier": 3,
+"page": 61,
+"nl": "voldoen aan (voldeed, h. voldaan)",
+"ex": "We hebben een kandidaat",
+"fr": "satisfaire à"
+},
+{
+"dossier": 3,
+"page": 61,
+"nl": "aan de eisen voldoen",
+"ex": "gevonden die aan al onze eisen voldoet.",
+"fr": "satisfaire aux exigences"
+},
+{
+"dossier": 3,
+"page": 61,
+"nl": "de loopbaan (-banen) = de carrière (-s)",
+"ex": "Steeds minder jongeren kiezen voor een loopbaan in het onderwijs.",
+"fr": "la carrière"
+},
+{
+"dossier": 3,
+"page": 61,
+"nl": "carrière maken",
+"ex": "Vrouwen die kinderen hebben, vinden het soms moeilijk om carrière te maken.",
+"fr": "faire carrière"
+},
+{
+"dossier": 3,
+"page": 61,
+"nl": "professioneel = beroeps- >< amateuristisch",
+"ex": "De picknick wordt verzorgd door professionele koks. Dat heb je heel professioneel aangepakt!",
+"fr": "professionnel"
+},
+{
+"dossier": 3,
+"page": 61,
+"nl": "afwisselend = gevarieerd >< saai, eentonig",
+"ex": "Als architect heb ik afwisselend werk. Ik zou het saai vinden als ik elke dag dezelfde taken had.",
+"fr": "varié >< ennuyeux, monotone"
+},
+{
+"dossier": 3,
+"page": 61,
+"nl": "de uitdaging (-en)",
+"ex": "Heb je geen uitdaging nodig om gemotiveerd te blijven?",
+"fr": "le défi, le challenge"
+},
+{
+"dossier": 3,
+"page": 62,
+"nl": "het vooruitzicht (-en) = het perspectief (-tieven)",
+"ex": "De vooruitzichten zijn helaas niet zo gunstig.",
+"fr": "la perspective"
+},
+{
+"dossier": 3,
+"page": 62,
+"nl": "de carrièreperspectieven",
+"ex": "Ik heb die baan aanvaard voor de goede carrièreperspectieven die het bedrijf te bieden heeft.",
+"fr": "les perspectives de carrière"
+},
+{
+"dossier": 3,
+"page": 62,
+"nl": "de promotie (-s) = de bevordering (-en)",
+"ex": "",
+"fr": "la promotion"
+},
+{
+"dossier": 3,
+"page": 62,
+"nl": "promotie maken",
+"ex": "Ik hoop binnenkort bij dit bedrijf promotie te maken.",
+"fr": "accéder à un niveau hiérarchique supérieur"
+},
+{
+"dossier": 3,
+"page": 62,
+"nl": "de kans (-en) = de mogelijkheid (-heden) = de gelegenheid (-heden) = de opportuniteit (-en) (BE)",
+"ex": "Veel bedrijven zien kansen in een samenwerking met het Verre Oosten.",
+"fr": "la chance, l’opportunité"
+},
+{
+"dossier": 3,
+"page": 62,
+"nl": "kans op iets maken",
+"ex": "Maak je nu kans op promotie?",
+"fr": "avoir une chance de"
+},
+{
+"dossier": 3,
+"page": 62,
+"nl": "de mogelijkheid (-heden) REKRUTEREN",
+"ex": "Is er hier een mogelijkheid om stage te lopen?",
+"fr": "la possibilité"
+},
+{
+"dossier": 3,
+"page": 62,
+"nl": "het personeel (enkel SING.)",
+"ex": "De leden van het personeel beschikken allemaal over een groepsverzekering.",
+"fr": "le personnel"
+},
+{
+"dossier": 3,
+"page": 62,
+"nl": "aan personeel komen = personeel vinden",
+"ex": "Ondanks de hoge werkloosheid komen veel bedrijven moeilijk aan geschoold personeel.",
+"fr": "trouver du personnel"
+},
+{
+"dossier": 3,
+"page": 62,
+"nl": "aanvaarden (aanvaardde, h. aanvaard) = accepteren (accepteerde, h. geaccepteerd) ˃˂ weigeren, afslaan",
+"ex": "De kandidaat heeft de job niet aanvaard omdat hij het brutosalaris te laag vond.",
+"fr": "accepter"
+},
+{
+"dossier": 3,
+"page": 62,
+"nl": "weigeren (weigerde, h. geweigerd) = afslaan (sloeg af, h. afgeslagen) >< aanvaarden, accepteren",
+"ex": "Weet je waarom hij die job heeft geweigerd?",
+"fr": "refuser"
+},
+{
+"dossier": 3,
+"page": 62,
+"nl": "selecteren (selecteerde, h. geselecteerd)",
+"ex": "De sollicitanten worden op basis van hun ervaring geselecteerd.",
+"fr": "sélectionner"
+},
+{
+"dossier": 3,
+"page": 62,
+"nl": "de aangewezen persoon = de geknipte persoon",
+"ex": "Hij is de aangewezen persoon voor die functie.",
+"fr": "la personne tout indiquée"
+},
+{
+"dossier": 3,
+"page": 62,
+"nl": "aanwerven (wierf aan, h. aangeworven) = aannemen (nam aan, h. aangenomen) = in dienst nemen (nam in dienst, h. in dienst genomen) >< ontslaan, afdanken",
+"ex": "Quick heeft deze zomer veel studenten aangeworven.",
+"fr": "engager, recruter"
+},
+{
+"dossier": 3,
+"page": 63,
+"nl": "ontslaan (ontsloeg, h. ontslagen) = afdanken (dankte af, h. afgedankt) >< aanwerven, aannemen, in dienst nemen",
+"ex": "Arcelor Mittal heeft een groot aantal arbeiders ontslagen.",
+"fr": "licencier"
+},
+{
+"dossier": 3,
+"page": 63,
+"nl": "het ontslag (-slagen)",
+"ex": "Ik neem ontslag omdat ik een",
+"fr": ""
+},
+{
+"dossier": 3,
+"page": 63,
+"nl": "ontslag nemen (nam, h. genomen)",
+"ex": "betere job heb gevonden. Door de sluiting van Arcelor",
+"fr": "le licenciement donner sa démission"
+},
+{
+"dossier": 3,
+"page": 63,
+"nl": "zijn ontslag krijgen (kreeg, h. gekregen)",
+"ex": "Mittal hebben veel arbeiders hun ontslag gekregen.",
+"fr": "être licencié"
+},
+{
+"dossier": 3,
+"page": 63,
+"nl": "de vergoeding (-en)",
+"ex": "De vakbonden eisen een vergoeding voor de werknemers die hun job verliezen.",
+"fr": "l’indemnité"
+},
+{
+"dossier": 3,
+"page": 63,
+"nl": "vervangen (verving, h. vervangen)",
+"ex": "We hebben net iemand gevonden die onze zieke collega zal kunnen vervangen.",
+"fr": "remplacer"
+},
+{
+"dossier": 3,
+"page": 63,
+"nl": "de vervanger (-s)",
+"ex": "",
+"fr": "le remplaçant"
+},
+{
+"dossier": 3,
+"page": 63,
+"nl": "de vervangster (-s) WERKEN",
+"ex": "",
+"fr": "la remplaçante"
+},
+{
+"dossier": 3,
+"page": 63,
+"nl": "het werk (-en)",
+"ex": "",
+"fr": "le travail"
+},
+{
+"dossier": 3,
+"page": 63,
+"nl": "Wat voor werk doe je? = Wat is je beroep?",
+"ex": "",
+"fr": "Quel est ton métier?"
+},
+{
+"dossier": 3,
+"page": 63,
+"nl": "werk zoeken (zocht, h. gezocht) = op zoek zijn naar werk",
+"ex": "Nu ik afgestudeerd ben, zoek ik werk.",
+"fr": "chercher du travail"
+},
+{
+"dossier": 3,
+"page": 63,
+"nl": "op het werk",
+"ex": "Sommige mensen hebben veel stress op het werk.",
+"fr": "au bureau (lieu de travail)"
+},
+{
+"dossier": 3,
+"page": 63,
+"nl": "aan het werk",
+"ex": "De regering neemt initiatieven om vijftigplussers aan het werk te houden.",
+"fr": "au travail (dans le sens de ‘en train de travailler’)"
+},
+{
+"dossier": 3,
+"page": 63,
+"nl": "werken (werkte, h. gewerkt)",
+"ex": "",
+"fr": "travailler"
+},
+{
+"dossier": 3,
+"page": 63,
+"nl": "bij/voor een bedrijf werken",
+"ex": "Zou je later liever bij/voor een bedrijf of bij/voor de overheid werken?",
+"fr": "travailler pour une entreprise"
+},
+{
+"dossier": 3,
+"page": 63,
+"nl": "de overheid (-heden) = de autoriteiten (enkel PLUR.)",
+"ex": "De publieke sector valt onder de verantwoordelijkheid van de overheid.",
+"fr": "l’administration publique, les autorités"
+},
+{
+"dossier": 3,
+"page": 63,
+"nl": "bij de overheid werken",
+"ex": "",
+"fr": "travailler pour le secteur public"
+},
+{
+"dossier": 3,
+"page": 63,
+"nl": "de publieke sector (enkel SING.) = de overheidssector",
+"ex": "De publieke sector stelt alles in het werk om talenten aan te trekken.",
+"fr": "le secteur public"
+},
+{
+"dossier": 3,
+"page": 64,
+"nl": "de ngo (-’s) = de niet-gouvernementele organisatie (-s) = de non-gouvernementele organisatie (-s)",
+"ex": "",
+"fr": "l’ONG = l’organisation non gouvernementale"
+},
+{
+"dossier": 3,
+"page": 64,
+"nl": "de non-profitorganisatie (-s) = de vzw (-’s) = de vereniging zonder winstoogmerk",
+"ex": "",
+"fr": "l’organisation sans but lucratif"
+},
+{
+"dossier": 3,
+"page": 64,
+"nl": "de privésector (enkel SING.)",
+"ex": "De meerderheid van de afgestudeerden geeft de voorkeur aan een baan in de privésector.",
+"fr": "le secteur privé"
+},
+{
+"dossier": 3,
+"page": 64,
+"nl": "de bediende (-n/-s)",
+"ex": "",
+"fr": "l’employé, l’employée"
+},
+{
+"dossier": 3,
+"page": 64,
+"nl": "de werknemer (-s)",
+"ex": "Hoeveel werknemers telt Siemens in België?",
+"fr": "le salarié"
+},
+{
+"dossier": 3,
+"page": 64,
+"nl": "de werkgever (-s)",
+"ex": "De luchthaven van Charleroi is één van de belangrijkste werkgevers in die streek.",
+"fr": "l’employeur"
+},
+{
+"dossier": 3,
+"page": 64,
+"nl": "het bedrijf (-drijven) = de onderneming (-en) = de firma (-’s) = de zaak (zaken)",
+"ex": "",
+"fr": "la société, l’entreprise"
+},
+{
+"dossier": 3,
+"page": 64,
+"nl": "een bedrijf opstarten (startte op, h. opgestart) = een bedrijf oprichten (richtte op, h. opgericht)",
+"ex": "Ik wil later mijn eigen bedrijf opstarten.",
+"fr": "créer, fonder une entreprise"
+},
+{
+"dossier": 3,
+"page": 64,
+"nl": "de multinational (-s)",
+"ex": "",
+"fr": "l’entreprise multinationale"
+},
+{
+"dossier": 3,
+"page": 64,
+"nl": "de kmo (-’s) (BE) = de kleine en middelgrote",
+"ex": "Kmo’s krijgen subsidies van de regering.",
+"fr": "les PME = petites et moyennes"
+},
+{
+"dossier": 3,
+"page": 64,
+"nl": "onderneming het mkb (NL) = het midden- en kleinbedrijf",
+"ex": "",
+"fr": "entreprises"
+},
+{
+"dossier": 3,
+"page": 64,
+"nl": "de zelfstandige (-n)",
+"ex": "",
+"fr": "l’indépendant"
+},
+{
+"dossier": 3,
+"page": 64,
+"nl": "zich als zelfstandige vestigen (vestigde zich, h. zich gevestigd)",
+"ex": "",
+"fr": "s’installer comme indépendant"
+},
+{
+"dossier": 3,
+"page": 64,
+"nl": "zelfstandig",
+"ex": "Op de website www.zelfstandigen.be vind je praktische informatie voor (startende) zelfstandige ondernemers.",
+"fr": "indépendant"
+},
+{
+"dossier": 3,
+"page": 65,
+"nl": "de ondernemer (-s)",
+"ex": "We hebben meer jonge ondernemers nodig.",
+"fr": "l’entrepreneur"
+},
+{
+"dossier": 3,
+"page": 65,
+"nl": "ondernemen (ondernam, h. ondernomen)",
+"ex": "Wie wil ondernemen, moet eerst naar de behoeftes van de potentiële klanten informeren.",
+"fr": "entreprendre"
+},
+{
+"dossier": 3,
+"page": 65,
+"nl": "zijn eigen baas zijn",
+"ex": "Het heeft voor-en nadelen om je eigen baas te zijn.",
+"fr": "être son propre patron"
+},
+{
+"dossier": 3,
+"page": 65,
+"nl": "waarderend",
+"ex": "Als jonge ondernemer vind ik het waarderend om zelf initiatieven en beslissingen te kunnen nemen. Vaak is de waardering die je",
+"fr": "gratifiant"
+},
+{
+"dossier": 3,
+"page": 65,
+"nl": "de waardering",
+"ex": "van je baas krijgt een factor van motivatie.",
+"fr": "la considération, l’estime"
+},
+{
+"dossier": 3,
+"page": 65,
+"nl": "het risico (-’s)",
+"ex": "Door de crisis zijn er minder",
+"fr": "le risque"
+},
+{
+"dossier": 3,
+"page": 65,
+"nl": "het risico nemen",
+"ex": "studenten die het risico durven",
+"fr": "prendre le risque de"
+},
+{
+"dossier": 3,
+"page": 65,
+"nl": "het risico lopen",
+"ex": "nemen om zich als zelfstandige te vestigen.",
+"fr": "courir un risque"
+},
+{
+"dossier": 3,
+"page": 65,
+"nl": "de baan (banen) = de betrekking (-en) = de job (-s)",
+"ex": "Ik heb die baan/betrekking via een interimkantoor gevonden.",
+"fr": "l’emploi, le poste"
+},
+{
+"dossier": 3,
+"page": 65,
+"nl": "de studentenjob (-s)",
+"ex": "Ik heb bij Colruyt een studentenjob gevonden.",
+"fr": "le job d’étudiant"
+},
+{
+"dossier": 3,
+"page": 65,
+"nl": "de jobstudent.e",
+"ex": "Ze werkt als jobstudente bij Colruyt",
+"fr": "l’étudiant.e jobiste"
+},
+{
+"dossier": 3,
+"page": 65,
+"nl": "deeltijds = parttime ˃˂ voltijds, fulltime",
+"ex": "Na de geboorte van mijn zoon besloot ik deeltijds te gaan werken.",
+"fr": "à temps partiel"
+},
+{
+"dossier": 3,
+"page": 65,
+"nl": "voltijds = fulltime >< parttime, deeltijds",
+"ex": "Heb je een voltijdse baan?",
+"fr": "à temps plein"
+},
+{
+"dossier": 3,
+"page": 65,
+"nl": "het contract van bepaalde duur",
+"ex": "Ik ben met een contract van bepaalde duur begonnen,",
+"fr": "le contrat à durée déterminée le contrat à durée"
+},
+{
+"dossier": 3,
+"page": 65,
+"nl": "˃˂ het contract van onbepaalde duur",
+"ex": "maar ik heb na mijn proefperiode een contract van onbepaalde duur gekregen.",
+"fr": "indéterminée"
+},
+{
+"dossier": 3,
+"page": 65,
+"nl": "het loon (lonen) = het salaris (-sen)",
+"ex": "",
+"fr": "le salaire"
+},
+{
+"dossier": 3,
+"page": 65,
+"nl": "het brutoloon (-lonen) = het brutosalaris (-sen)",
+"ex": "",
+"fr": "le salaire brut"
+},
+{
+"dossier": 3,
+"page": 65,
+"nl": "het nettoloon (-lonen) = het nettosalaris (-sen)",
+"ex": "Heb je je nettosalaris al berekend?",
+"fr": "le salaire net"
+},
+{
+"dossier": 3,
+"page": 65,
+"nl": "bruto ˃˂ netto",
+"ex": "Hoeveel verdien je bruto per maand?",
+"fr": "brut ˃˂ net"
+},
+{
+"dossier": 3,
+"page": 66,
+"nl": "verdienen (verdiende, h. verdiend)",
+"ex": "Ik heb nooit durven vragen",
+"fr": "gagner (en travaillant)"
+},
+{
+"dossier": 3,
+"page": 66,
+"nl": "≠ winnen",
+"ex": "hoeveel ze per maand verdient.",
+"fr": "gagner (par un jeu de hasard)"
+},
+{
+"dossier": 3,
+"page": 66,
+"nl": "winnen (won, h. gewonnen)",
+"ex": "Wat zou je kopen als je vijf miljoen euro wint met Euromillions?",
+"fr": "gagner par un jeu de hasard"
+},
+{
+"dossier": 3,
+"page": 66,
+"nl": "het inkomen (-s)",
+"ex": "Zonder inkomen kan je moeilijk een appartement huren.",
+"fr": "le revenu"
+},
+{
+"dossier": 3,
+"page": 66,
+"nl": "het leefloon (-lonen)",
+"ex": "Weet je hoeveel het leefloon in België bedraagt?",
+"fr": "l’allocation de base le revenu d’intégration"
+},
+{
+"dossier": 3,
+"page": 66,
+"nl": "het vrijwilligerswerk (enkel SING.)",
+"ex": "Heb je ooit vrijwilligerswerk gedaan?",
+"fr": "le bénévolat"
+},
+{
+"dossier": 3,
+"page": 66,
+"nl": "de vrijwilliger (-s)",
+"ex": "",
+"fr": "le bénévole"
+},
+{
+"dossier": 3,
+"page": 66,
+"nl": "de vrijwilligster (-s) FUNCTIES EN WERKORGANISATIE BESCHRIJVEN",
+"ex": "Ik werk al jaren als vrijwilligster voor het Rode Kruis.",
+"fr": "la bénévole"
+},
+{
+"dossier": 3,
+"page": 66,
+"nl": "het organigram",
+"ex": "",
+"fr": "l’organigramme"
+},
+{
+"dossier": 3,
+"page": 66,
+"nl": "de werkomgeving",
+"ex": "Google zorgt voor een aangename werkomgeving.",
+"fr": "l’environnement de travail"
+},
+{
+"dossier": 3,
+"page": 66,
+"nl": "de werkomstandigheid (-heden)",
+"ex": "Gap en Nike worden vaak bekritiseerd voor de slechte werkomstandigheden waarin kledingstukken gefabriceerd worden.",
+"fr": "la condition de travail"
+},
+{
+"dossier": 3,
+"page": 66,
+"nl": "de werksfeer (enkel SING.)",
+"ex": "Als baas moet je ervoor zorgen dat de werksfeer positief blijft.",
+"fr": "l’ambiance de travail"
+},
+{
+"dossier": 3,
+"page": 66,
+"nl": "de baas (bazen)",
+"ex": "Mijn baas vraagt zich af hoe",
+"fr": "le patron"
+},
+{
+"dossier": 3,
+"page": 66,
+"nl": "de manager (-s)",
+"ex": "we nieuwe klanten zouden kunnen aantrekken.",
+"fr": "le manager"
+},
+{
+"dossier": 3,
+"page": 66,
+"nl": "de directeur (-ren/-s)",
+"ex": "",
+"fr": "le directeur"
+},
+{
+"dossier": 3,
+"page": 66,
+"nl": "het bestuur (enkel SING.) = de leiding = de directie",
+"ex": "Het bestuur is van plan de lokalen te moderniseren.",
+"fr": "la direction"
+},
+{
+"dossier": 3,
+"page": 66,
+"nl": "het management",
+"ex": "",
+"fr": "le management"
+},
+{
+"dossier": 3,
+"page": 66,
+"nl": "leiden (leidde, h. geleid)",
+"ex": "Zou je graag een team leiden?Ik heb pijn= ik lijd.",
+"fr": "diriger"
+},
+{
+"dossier": 3,
+"page": 66,
+"nl": "≠",
+"ex": "",
+"fr": "≠"
+},
+{
+"dossier": 3,
+"page": 66,
+"nl": "lijden",
+"ex": "",
+"fr": "souffrir"
+},
+{
+"dossier": 3,
+"page": 66,
+"nl": "onder leiding staan van (stond onder leiding van, h. onder leiding van … gestaan)",
+"ex": "De dienst marketing staat onder leiding van mevrouw Smet.",
+"fr": "être sous la direction de"
+},
+{
+"dossier": 3,
+"page": 67,
+"nl": "afhangen van (hing af, h. afgehangen)",
+"ex": "De afdeling boekhouding hangt af van de heer Haes.",
+"fr": "dépendre de"
+},
+{
+"dossier": 3,
+"page": 67,
+"nl": "besturen (bestuurde, h. bestuurd)",
+"ex": "Het bedrijf dat mijn vader bestuurt, telt een tiental werknemers.",
+"fr": "diriger"
+},
+{
+"dossier": 3,
+"page": 67,
+"nl": "de bestuurder (-s)",
+"ex": "Je mag de trambestuurder niet storen. Ik maak als bestuurder deel uit van de raad van bestuur.",
+"fr": "le chauffeur le dirigeant"
+},
+{
+"dossier": 3,
+"page": 67,
+"nl": "beheren (beheerde, h. beheerd)",
+"ex": "Mijn broer beheert een bankagentschap.",
+"fr": "gérer"
+},
+{
+"dossier": 3,
+"page": 67,
+"nl": "de beheerder (-s)",
+"ex": "Ken je de beheerder van dit reisbureau?",
+"fr": "le gérant, l’administrateur"
+},
+{
+"dossier": 3,
+"page": 67,
+"nl": "het bedrijfsbeheer (enkel SING.) = het bedrijfsmanagement",
+"ex": "Ik studeer momenteel Bedrijfsbeheer op ICHEC.",
+"fr": "la gestion d’entreprise"
+},
+{
+"dossier": 3,
+"page": 67,
+"nl": "de handelswetenschappen (enkel PLUR.)",
+"ex": "Studenten die handelswetenschappen studeren, vinden gemakkelijk een job.",
+"fr": "les sciences commerciales"
+},
+{
+"dossier": 3,
+"page": 67,
+"nl": "bovenaan",
+"ex": "Bovenaan heb je de directeur-",
+"fr": "tout au-dessus"
+},
+{
+"dossier": 3,
+"page": 67,
+"nl": "˃˂ onderaan",
+"ex": "generaal, onderaan heb je het uitvoerend personeel.",
+"fr": "˃˂ tout en dessous"
+},
+{
+"dossier": 3,
+"page": 67,
+"nl": "boven",
+"ex": "Onder de directeur-generaal",
+"fr": "au-dessus"
+},
+{
+"dossier": 3,
+"page": 67,
+"nl": "˃˂ onder",
+"ex": "werken de verantwoordelijken van de verschillende afdelingen.",
+"fr": "˃˂ en dessous"
+},
+{
+"dossier": 3,
+"page": 67,
+"nl": "rapporteren (rapporteerde, h. gerapporteerd)",
+"ex": "De marketingdirecteur rapporteert aan de directeur- generaal.",
+"fr": "rapporter, être sous les ordres"
+},
+{
+"dossier": 3,
+"page": 67,
+"nl": "de collega (-’s)",
+"ex": "Ik heb twee collega’s met wie ik nauw samenwerk.",
+"fr": "le/la collègue"
+},
+{
+"dossier": 3,
+"page": 67,
+"nl": "de medewerker (-s)",
+"ex": "",
+"fr": "le collaborateur"
+},
+{
+"dossier": 3,
+"page": 67,
+"nl": "de medewerkster (-s)",
+"ex": "",
+"fr": "la collaboratrice"
+},
+{
+"dossier": 3,
+"page": 67,
+"nl": "de administratieve medewerker (-s)",
+"ex": "Ons bedrijf telt een tiental administratieve medewerkers.",
+"fr": "le collaborateur administratif"
+},
+{
+"dossier": 3,
+"page": 67,
+"nl": "de functie (-s)",
+"ex": "",
+"fr": "la fonction"
+},
+{
+"dossier": 3,
+"page": 67,
+"nl": "een functie vervullen (vervulde, h. vervuld) een functie bekleden (bekleedde, h. bekleed) (formeel)",
+"ex": "Welke functie vervul je op de verkoopdienst?",
+"fr": "remplir une fonction"
+},
+{
+"dossier": 3,
+"page": 67,
+"nl": "de verantwoordelijkheid (-heden)",
+"ex": "",
+"fr": "la responsabilité"
+},
+{
+"dossier": 3,
+"page": 67,
+"nl": "verantwoordelijk zijn voor iets",
+"ex": "Ik ben verantwoordelijk voor onze communicatiestrategie.",
+"fr": "être responsable de qqch"
+},
+{
+"dossier": 3,
+"page": 67,
+"nl": "belast zijn met iets",
+"ex": "Weet je wie met de naverkoopdienst belast is?",
+"fr": "être chargé de qqch"
+},
+{
+"dossier": 3,
+"page": 68,
+"nl": "zich bezighouden met iets (hield zich bezig, h. zich beziggehouden) = zorgen voor (zorgde, h. gezorgd)",
+"ex": "Waarmee hield je je toen bezig?",
+"fr": "s’occuper de qqch"
+},
+{
+"dossier": 3,
+"page": 68,
+"nl": "de boekhouding (enkel SING.)",
+"ex": "Ik hou me met de boekhouding bezig.",
+"fr": "la comptabilité"
+},
+{
+"dossier": 3,
+"page": 68,
+"nl": "de administratie",
+"ex": "",
+"fr": "l’administration"
+},
+{
+"dossier": 3,
+"page": 68,
+"nl": "administratief",
+"ex": "We zijn op zoek naar administratieve medewerkers.",
+"fr": "administratif"
+},
+{
+"dossier": 3,
+"page": 68,
+"nl": "de taak (taken)",
+"ex": "",
+"fr": "la tâche"
+},
+{
+"dossier": 3,
+"page": 68,
+"nl": "de administratieve taken = het secretariaatswerk",
+"ex": "Ik hou van het contact met klanten, maar ik heb minder belangstelling voor de administratieve taken.",
+"fr": "les tâches administratives"
+},
+{
+"dossier": 3,
+"page": 68,
+"nl": "de organisatie (enkel SING.)",
+"ex": "Onze manager zorgt voor de organisatie van het werk.",
+"fr": "l’organisation"
+},
+{
+"dossier": 3,
+"page": 68,
+"nl": "organiseren (organiseerde, h. georganiseerd)",
+"ex": "",
+"fr": "organiser"
+},
+{
+"dossier": 3,
+"page": 68,
+"nl": "de pauze (-s/-n)",
+"ex": "",
+"fr": "la pause"
+},
+{
+"dossier": 3,
+"page": 68,
+"nl": "de lunchpauze (-s/-n) = de middagpauze (-s/-n)",
+"ex": "Tijdens de lunchpauze ga ik meestal met een paar collega’s naar een broodjeszaak.",
+"fr": "la pause de midi"
+},
+{
+"dossier": 3,
+"page": 68,
+"nl": "de werkuren (enkel PLUR.) = de werktijd (-en)",
+"ex": "Tijdens de werkuren mag je geen privéberichten beantwoorden.",
+"fr": "les heures de travail"
+},
+{
+"dossier": 3,
+"page": 68,
+"nl": "de werkweek (-weken)",
+"ex": "Na een drukke werkweek is het zalig om van de zon te kunnen genieten!",
+"fr": "la semaine de travail"
+},
+{
+"dossier": 3,
+"page": 68,
+"nl": "de werkdag (-en)",
+"ex": "We lossen het probleem binnen tien werkdagen op!",
+"fr": "le jour de travail, le jour ouvrable"
+},
+{
+"dossier": 3,
+"page": 68,
+"nl": "de vakantiedag (-en) = de vrije dag (-en)",
+"ex": "Over hoeveel vakantiedagen beschikt u?",
+"fr": "le jour de vacances"
+},
+{
+"dossier": 3,
+"page": 68,
+"nl": "het verlof (= je bent afwezig o.w.v. een specifieke reden)",
+"ex": "",
+"fr": "le jour de congé"
+},
+{
+"dossier": 3,
+"page": 68,
+"nl": "het educatief verlof",
+"ex": "Ze kan educatief verlof nemen",
+"fr": "le congé éducation"
+},
+{
+"dossier": 3,
+"page": 68,
+"nl": "het zwangerschapsverlof",
+"ex": "om te studeren voor haar",
+"fr": "le congé post-natal"
+},
+{
+"dossier": 3,
+"page": 68,
+"nl": "het ouderschapsverlof",
+"ex": "examen Spaans.",
+"fr": "le congé parental"
+},
+{
+"dossier": 3,
+"page": 68,
+"nl": "vrij nemen (nam vrij, h. vrij genomen)",
+"ex": "Ik heb vrij genomen omdat mijn kinderen morgen geen les hebben.",
+"fr": "prendre congé"
+},
+{
+"dossier": 3,
+"page": 68,
+"nl": "de werkdruk (enkel SING.)",
+"ex": "Door de toenemende werkdruk op kantoor hebben steeds meer werknemers last van stress.",
+"fr": "le stress professionnel"
+},
+{
+"dossier": 3,
+"page": 69,
+"nl": "onder druk zetten (zette onder druk, h. onder druk gezet)",
+"ex": "Het is geen goed idee om je personeel onder druk te zetten.",
+"fr": "mettre sous pression"
+},
+{
+"dossier": 3,
+"page": 69,
+"nl": "het druk hebben (had het druk, h. het druk gehad)",
+"ex": "Tijdens de examenperiode heb ik het druk.",
+"fr": "avoir beaucoup de travail, être fort occupé"
+},
+{
+"dossier": 3,
+"page": 69,
+"nl": "hard werken (werkte hard, h. hard gewerkt)",
+"ex": "Bij dit consultingbedrijf wordt er hard gewerkt!",
+"fr": "travailler dur"
+},
+{
+"dossier": 3,
+"page": 69,
+"nl": "de stress (enkel SING.)",
+"ex": "Stress is voor veel managers een bekende oorzaak van burn-outs en depressies.",
+"fr": "le stress"
+},
+{
+"dossier": 3,
+"page": 69,
+"nl": "doorwerken (werkte door, h. doorgewerkt) = voortwerken (werkte voort, h. voortgewerkt)",
+"ex": "Ik zal doorwerken totdat het dossier klaar is.",
+"fr": "continuer à travailler"
+},
+{
+"dossier": 3,
+"page": 69,
+"nl": "overwerken (werkte over, h. overgewerkt) = overuren maken",
+"ex": "Ik moet elke dag overwerken, omdat er een personeelstekort is.",
+"fr": "prester des heures supplémentaires"
+},
+{
+"dossier": 3,
+"page": 69,
+"nl": "uitbetalen (betaalde uit, h. uitbetaald)",
+"ex": "Overuren worden voor managers normaal gezien niet uitbetaald.",
+"fr": "payer quelqu'un pour un travail fourni"
+},
+{
+"dossier": 3,
+"page": 69,
+"nl": "Impact van de economie op de arbeidsmarkt",
+"ex": "beschrijven",
+"fr": ""
+},
+{
+"dossier": 3,
+"page": 69,
+"nl": "belasten (belastte, h. belast)",
+"ex": "Ondernemers zijn van mening dat bedrijven minder belast moeten worden.",
+"fr": "taxer"
+},
+{
+"dossier": 3,
+"page": 69,
+"nl": "de belasting (-en)",
+"ex": "",
+"fr": "l’impôt"
+},
+{
+"dossier": 3,
+"page": 69,
+"nl": "belastingen heffen op (hief, h. geheven)",
+"ex": "De overheid heft belastingen op een aantal producten,",
+"fr": "lever l’impôt sur"
+},
+{
+"dossier": 3,
+"page": 69,
+"nl": "belastingen betalen",
+"ex": "zoals sigaretten en alcohol.",
+"fr": "payer des impôts"
+},
+{
+"dossier": 3,
+"page": 69,
+"nl": "betalen (betaalde, h. betaald)",
+"ex": "Heb je je inschrijving al betaald?",
+"fr": "payer"
+},
+{
+"dossier": 3,
+"page": 69,
+"nl": "besparen (bespaarde, h. bespaard) = bezuinigen (bezuinigde, h. bezuinigd)",
+"ex": "De regering heeft een aantal maatregelen genomen om te besparen.",
+"fr": "économiser, réduire les dépenses"
+},
+{
+"dossier": 3,
+"page": 69,
+"nl": "de besparing (-en) = de bezuiniging (-en)",
+"ex": "Door besparingen in de publieke sector worden gepensioneerde ambtenaren niet altijd vervangen.",
+"fr": "la réduction des dépenses"
+},
+{
+"dossier": 3,
+"page": 69,
+"nl": "de maatregel (-en)",
+"ex": "",
+"fr": "la mesure"
+},
+{
+"dossier": 3,
+"page": 69,
+"nl": "maatregelen nemen (nam, h. genomen) = maatregelen treffen (trof, h. getroffen)",
+"ex": "De regering heeft een aantal maatregelen getroffen om jonge ondernemers te steunen.",
+"fr": "prendre des mesures"
+},
+{
+"dossier": 3,
+"page": 70,
+"nl": "de waarschuwing (-en)",
+"ex": "We kregen de waarschuwing dat er bespaard moest worden.",
+"fr": "l’avertissement, la mise en garde"
+},
+{
+"dossier": 3,
+"page": 70,
+"nl": "waarschuwen (waarschuwde, h. gewaarschuwd)",
+"ex": "Als je morgen niet kan komen werken, moet je je manager waarschuwen.",
+"fr": "avertir"
+},
+{
+"dossier": 3,
+"page": 70,
+"nl": "op termijn",
+"ex": "Op termijn zal de regering de",
+"fr": "à terme"
+},
+{
+"dossier": 3,
+"page": 70,
+"nl": "op korte termijn",
+"ex": "maatregelen versoepelen.",
+"fr": "à court terme"
+},
+{
+"dossier": 3,
+"page": 70,
+"nl": "op lange termijn",
+"ex": "",
+"fr": "à long terme"
+},
+{
+"dossier": 3,
+"page": 70,
+"nl": "rekening houden met (hield, h. gehouden)",
+"ex": "Colruyt zal met de concurrentie van Delhaize en Lidl rekening moeten houden.",
+"fr": "tenir compte de"
+},
+{
+"dossier": 3,
+"page": 70,
+"nl": "concurreren met (concurreerde , h. geconcurreerd)",
+"ex": "Het wordt voor Colruyt steeds moeilijker om met Aldi te concurreren.",
+"fr": "concurrencer"
+},
+{
+"dossier": 3,
+"page": 70,
+"nl": "het onderzoek (-en)",
+"ex": "Om competitief te blijven, zal",
+"fr": "la recherche la recherche et le"
+},
+{
+"dossier": 3,
+"page": 70,
+"nl": "Onderzoek en Ontwikkeling (O en O)",
+"ex": "ons land in onderzoek en ontwikkeling moeten investeren.",
+"fr": "développement"
+},
+{
+"dossier": 3,
+"page": 70,
+"nl": "zich vestigen (vestigde zich, h. zich gevestigd)",
+"ex": "Weet je waar deze multinational zich zal vestigen?",
+"fr": "s’implanter"
+},
+{
+"dossier": 3,
+"page": 70,
+"nl": "veroorzaken (veroorzaakte, h. veroorzaakt)",
+"ex": "Het ongeval op de Brusselse ring heeft vanmorgen een lange file veroorzaakt.",
+"fr": "causer"
+},
+{
+"dossier": 3,
+"page": 70,
+"nl": "de oorzaak (-zaken) >< het gevolg (-en)",
+"ex": "Ken je de oorzaak van het probleem?",
+"fr": "la cause"
+},
+{
+"dossier": 3,
+"page": 70,
+"nl": "het gevolg (-en) >< de oorzaak (-zaken)",
+"ex": "De gevolgen van de nieuwe besparingsmaatregelen zijn nog niet bekend.",
+"fr": "la conséquence"
+},
+{
+"dossier": 3,
+"page": 70,
+"nl": "de sluiting (-en)",
+"ex": "Met de sluiting van het bedrijf verdwijnen ongeveer 300 banen.",
+"fr": "la fermeture"
+},
+{
+"dossier": 3,
+"page": 70,
+"nl": "de moeilijkheid (-heden)",
+"ex": "",
+"fr": "la difficulté"
+},
+{
+"dossier": 3,
+"page": 70,
+"nl": "in moeilijkheden zitten (zat, h. gezeten)",
+"ex": "Door een gebrek aan financiering zit het bedrijf in moeilijkheden.",
+"fr": "éprouver des difficultés"
+},
+{
+"dossier": 3,
+"page": 70,
+"nl": "de solidariteit",
+"ex": "",
+"fr": "la solidarité"
+},
+{
+"dossier": 3,
+"page": 70,
+"nl": "uit solidariteit",
+"ex": "Uit solidariteit met hun vermoorde collega zal de MIVB vandaag staken.",
+"fr": "par solidarité"
+},
+{
+"dossier": 3,
+"page": 70,
+"nl": "staken (staakte, h. gestaakt) = het werk neerleggen",
+"ex": "Het bestuur herhaalt dat de werknemers die vandaag staken zeker niet betaald zullen worden.",
+"fr": "faire grève"
+},
+{
+"dossier": 3,
+"page": 71,
+"nl": "de staker (-s)",
+"ex": "Er stonden een tiental stakers voor het bedrijf.",
+"fr": "le gréviste"
+},
+{
+"dossier": 3,
+"page": 71,
+"nl": "de staking (-en)",
+"ex": "Wegens de staking van de NMBS rijdt er morgen geen enkele trein.",
+"fr": "la grève"
+},
+{
+"dossier": 3,
+"page": 71,
+"nl": "de vakbond (-en) = de vakvereniging (-en) = het syndicaat (-caten)",
+"ex": "De staking werd gisteren door de vakbond goedgekeurd.",
+"fr": "le syndicat"
+},
+{
+"dossier": 3,
+"page": 71,
+"nl": "raadplegen (raadpleegde, h. geraadpleegd)",
+"ex": "Heeft de directie de vakbond al geraadpleegd?",
+"fr": "consulter"
+},
+{
+"dossier": 3,
+"page": 71,
+"nl": "het overleg (enkel SING.)",
+"ex": "De Europese Unie benadrukt dat de crisis alleen door overleg kan worden opgelost.",
+"fr": "la concertation"
+},
+{
+"dossier": 3,
+"page": 71,
+"nl": "in overleg met",
+"ex": "",
+"fr": "en concertation avec"
+},
+{
+"dossier": 3,
+"page": 71,
+"nl": "het sociaal overleg",
+"ex": "",
+"fr": "la concertation sociale"
+},
+{
+"dossier": 3,
+"page": 71,
+"nl": "overleggen (overlegde, h. overlegd)",
+"ex": "Het bedrijfsbestuur overlegt met de vakbonden om tot een akkoord te komen.",
+"fr": "se concerter"
+},
+{
+"dossier": 3,
+"page": 71,
+"nl": "de tewerkstelling (enkel SING.) = de werkgelegenheid (enkel SING.)",
+"ex": "Met nieuwe coachingmethodes hoopt Actiris de tewerkstelling onder laaggeschoolde jongeren te verhogen.",
+"fr": "l’emploi, les possibilités sur le marché de l’emploi"
+},
+{
+"dossier": 3,
+"page": 71,
+"nl": "werkloos zijn",
+"ex": "Toen ik werkloos was, kreeg ik de kans om een cursus Nederlands te volgen.",
+"fr": "être au chômage"
+},
+{
+"dossier": 3,
+"page": 71,
+"nl": "de werkloosheid (enkel SING.)",
+"ex": "VDAB doet veel om de werkloosheid bij 50-plussers te bestrijden.",
+"fr": "le chômage"
+},
+{
+"dossier": 3,
+"page": 71,
+"nl": "de werkloze (-n)",
+"ex": "",
+"fr": "le chômeur, la chômeuse"
+},
+{
+"dossier": 3,
+"page": 71,
+"nl": "de werkzoekende (-n)",
+"ex": "Wanneer je afstudeert en nog geen baan hebt, moet je je als werkzoekende gaan inschrijven.",
+"fr": "le demandeur d’emploi, la chercheuse d’emploi"
+},
+{
+"dossier": 3,
+"page": 71,
+"nl": "de uitkering (-en)",
+"ex": "",
+"fr": "l’allocation, l’indemnité"
+},
+{
+"dossier": 3,
+"page": 71,
+"nl": "de werkloosheidsuitkering (-en)",
+"ex": "Vind je het normaal dat werkloosheidsuitkeringen in de tijd beperkt worden?",
+"fr": "l’allocation de chômage"
+},
+{
+"dossier": 3,
+"page": 71,
+"nl": "een werkloosheidsuitkering",
+"ex": "Wie zijn baan verliest",
+"fr": "recevoir une allocation de"
+},
+{
+"dossier": 3,
+"page": 71,
+"nl": "ontvangen (ontving, h. ontvangen) BEROEPEN",
+"ex": "ontvangt een werkloosheidsuitkering.",
+"fr": "chômage"
+},
+{
+"dossier": 3,
+"page": 71,
+"nl": "het beroep (-en)",
+"ex": "",
+"fr": "la profession"
+},
+{
+"dossier": 3,
+"page": 71,
+"nl": "het vrije beroep (-en)",
+"ex": "",
+"fr": "la profession libérale"
+},
+{
+"dossier": 3,
+"page": 71,
+"nl": "van beroep",
+"ex": "Ik ben vertaler van beroep.",
+"fr": "de profession"
+},
+{
+"dossier": 3,
+"page": 72,
+"nl": "een beroep uitoefenen (oefende uit, uitgeoefend)",
+"ex": "h. Hoelang oefen je dit beroep nu al uit?",
+"fr": "exercer une profession"
+},
+{
+"dossier": 3,
+"page": 72,
+"nl": "een beroep kiezen (koos , h. gekozen)",
+"ex": "Waarom heb je dit beroep gekozen?",
+"fr": "choisir une profession"
+},
+{
+"dossier": 3,
+"page": 72,
+"nl": "de advocaat (-caten)",
+"ex": "",
+"fr": "l’avocat"
+},
+{
+"dossier": 3,
+"page": 72,
+"nl": "de advocate (-s)",
+"ex": "",
+"fr": "l’avocate"
+},
+{
+"dossier": 3,
+"page": 72,
+"nl": "de ambtenaar (-naren/-s)",
+"ex": "Hij werkt als ambtenaar voor de FOD (Federale Overheidsdienst) Economie.",
+"fr": "le fonctionnaire"
+},
+{
+"dossier": 3,
+"page": 72,
+"nl": "de apotheker (-s)",
+"ex": "",
+"fr": "le pharmacien"
+},
+{
+"dossier": 3,
+"page": 72,
+"nl": "de apothekeres (-sen)",
+"ex": "",
+"fr": "la pharmacienne"
+},
+{
+"dossier": 3,
+"page": 72,
+"nl": "de geschoolde arbeider(-s)",
+"ex": "Weet je dat die firma op zoek",
+"fr": "l’ouvrier qualifié"
+},
+{
+"dossier": 3,
+"page": 72,
+"nl": "˃˂ de ongeschoolde arbeider (-s)",
+"ex": "is naar geschoolde",
+"fr": "l’ouvrier non-qualifié"
+},
+{
+"dossier": 3,
+"page": 72,
+"nl": "de arbeidster (-s)",
+"ex": "arbeiders?",
+"fr": "l’ouvrière"
+},
+{
+"dossier": 3,
+"page": 72,
+"nl": "de architect (-en)",
+"ex": "",
+"fr": "l’architecte (m.)"
+},
+{
+"dossier": 3,
+"page": 72,
+"nl": "de architecte (-s)",
+"ex": "",
+"fr": "l’architecte (f.)"
+},
+{
+"dossier": 3,
+"page": 72,
+"nl": "de arts (-en) = de dokter (-s)",
+"ex": "",
+"fr": "le médecin"
+},
+{
+"dossier": 3,
+"page": 72,
+"nl": "≠ de doctor",
+"ex": "",
+"fr": "le docteur (titre académique)"
+},
+{
+"dossier": 3,
+"page": 72,
+"nl": "de huisarts (-en)",
+"ex": "",
+"fr": "le médecin généraliste"
+},
+{
+"dossier": 3,
+"page": 72,
+"nl": "de dierenarts (-en)",
+"ex": "",
+"fr": "le vétérinaire"
+},
+{
+"dossier": 3,
+"page": 72,
+"nl": "de tandarts (-en)",
+"ex": "",
+"fr": "le dentiste"
+},
+{
+"dossier": 3,
+"page": 72,
+"nl": "de verpleger (-s)",
+"ex": "",
+"fr": "l’infirmier"
+},
+{
+"dossier": 3,
+"page": 72,
+"nl": "de verpleegster (-s)",
+"ex": "",
+"fr": "l’infirmière"
+},
+{
+"dossier": 3,
+"page": 72,
+"nl": "de bakker (-s)",
+"ex": "",
+"fr": "le boulanger"
+},
+{
+"dossier": 3,
+"page": 72,
+"nl": "de bedrijfsrevisor (-en)",
+"ex": "",
+"fr": "le réviseur d’entreprise"
+},
+{
+"dossier": 3,
+"page": 72,
+"nl": "de boekhouder (-s)",
+"ex": "Ik studeer om later",
+"fr": "le comptable"
+},
+{
+"dossier": 3,
+"page": 72,
+"nl": "de boekhoudster (-s)",
+"ex": "boekhouder te worden.",
+"fr": "la comptable"
+},
+{
+"dossier": 3,
+"page": 72,
+"nl": "de consulent (-en)",
+"ex": "Als consulent breng ik",
+"fr": "le consultant"
+},
+{
+"dossier": 3,
+"page": 72,
+"nl": "de consulente (-s)",
+"ex": "werkzoekenden in contact met bedrijven.",
+"fr": "la consultante"
+},
+{
+"dossier": 3,
+"page": 72,
+"nl": "de econoom (-nomen) = de economist (-en)",
+"ex": "",
+"fr": "l’économiste"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de fotograaf (-grafen)",
+"ex": "",
+"fr": "le fotographe"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de fotografe (-s)",
+"ex": "",
+"fr": "la fotographe"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de gids (-en)",
+"ex": "",
+"fr": "le guide"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de groothandelaar (-laren/-s)",
+"ex": "",
+"fr": "le grossiste"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de informaticus (-ci)",
+"ex": "",
+"fr": "l’informaticien"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de ingenieur (-s)",
+"ex": "",
+"fr": "l’ingénieur"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de handelsingenieur (-s)",
+"ex": "",
+"fr": "l’ingénieur commercial"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de burgerlijk ingenieur (-s)",
+"ex": "",
+"fr": "l’ingénieur civil"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de industrieel ingenieur (-s)",
+"ex": "",
+"fr": "l’ingénieur industriel"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de bouwkundig ingenieur (-s)",
+"ex": "",
+"fr": "l’ingénieur architecte"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de jeugdleider (-s)",
+"ex": "Gedurende de",
+"fr": "l’animateur (pour enfants ou"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de jeugdleidster (-s)",
+"ex": "zomermaanden heb ik als jeugdleidster gewerkt.",
+"fr": "jeunes) l’animatrice (pour enfants ou jeunes)"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de kapper (-s)",
+"ex": "",
+"fr": "le coiffeur"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de kapster (-s)",
+"ex": "",
+"fr": "la coiffeuse"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de laborant (-en)",
+"ex": "",
+"fr": "le laborantin"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de ober (-s) = de kelner (-s)",
+"ex": "",
+"fr": "le serveur (garçon de café)"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de serveerster (-s)",
+"ex": "",
+"fr": "la serveuse"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de postbode (-bodes/-boden)",
+"ex": "",
+"fr": "le facteur"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de secretaris (-sen)",
+"ex": "",
+"fr": "le secrétaire"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de secretaresse (-s)",
+"ex": "",
+"fr": "la secrétaire"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de technicus (-ci)",
+"ex": "",
+"fr": "le technicien"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de tolk (-en)",
+"ex": "",
+"fr": "l’interprète"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de vertaler (-s)",
+"ex": "",
+"fr": "le traducteur"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de vertaalster (-s)",
+"ex": "",
+"fr": "la traductrice"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de verkoper (-s)",
+"ex": "",
+"fr": "le vendeur"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de verkoopster (-s)",
+"ex": "",
+"fr": "la vendeuse"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de vertegenwoordiger (-s)",
+"ex": "",
+"fr": "le représentant"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de verzekeraar (-s)",
+"ex": "",
+"fr": "l’assureur"
+},
+{
+"dossier": 3,
+"page": 73,
+"nl": "de winkelier (-s)",
+"ex": "",
+"fr": "le commerçant"
+},
+{
+"dossier": 5,
+"page": 105,
+"nl": "de artificiële",
+"fr": "l’intelligence artificielle",
+"ex": "A............................ i............................ is technologie"
+},
+{
+"dossier": 5,
+"page": 105,
+"nl": "intelligentie (-) = de AI",
+"fr": "",
+"ex": "waarmee computers zelf leren en beslissingen nemen."
+},
+{
+"dossier": 5,
+"page": 105,
+"nl": "de microfoon (-s)",
+"fr": "le microphone",
+"ex": "Voordat je een Zoom- of Teams-vergadering start, moet je controleren of je m............................ goed werkt."
+},
+{
+"dossier": 5,
+"page": 105,
+"nl": "de luidspreker (-s)",
+"fr": "le haut-parleur, l'écouteur",
+"ex": "In het auditorium hangen grote l............................ zodat iedereen de spreker kan horen."
+},
+{
+"dossier": 5,
+"page": 105,
+"nl": "de koptelefoon (-s)",
+"fr": "le casque audio",
+"ex": "Gebruik een k............................ om naar muziek te luisteren! Dan stoor je andere mensen niet."
+},
+{
+"dossier": 5,
+"page": 105,
+"nl": "de oortjes",
+"fr": "les écouteurs / les oreillettes",
+"ex": "Ik gebruik altijd o............................ als ik naar muziek op mijn smartphone wil luisteren."
+},
+{
+"dossier": 5,
+"page": 105,
+"nl": "de opname (-s/-n)",
+"fr": "l'enregistrement",
+"ex": "Een o............................ is het vastleggen van geluid of beeld met een apparaat, zodat je het later kunt beluisteren of bekijken."
+},
+{
+"dossier": 5,
+"page": 105,
+"nl": "opnemen (nam op, h. opgenomen)",
+"fr": "enregistrer",
+"ex": "Ik heb het nieuws van gisterenavond o............................."
+},
+{
+"dossier": 5,
+"page": 105,
+"nl": "het geluid (-en)",
+"fr": "le son",
+"ex": "Tijdens de videovergadering viel het g............................ plots weg en konden we de spreker niet meer horen."
+},
+{
+"dossier": 5,
+"page": 105,
+"nl": "het beeld (-en)",
+"fr": "l'image",
+"ex": "Tijdens de presentatie gebruikte de spreker veel b............................ en weinig tekst."
+},
+{
+"dossier": 5,
+"page": 105,
+"nl": "het scherm (-en) (de computer)",
+"fr": "l’écran allumer (l’ordinateur)",
+"ex": "Ik kijk elke ochtend op het s............................ van mijn smartphone om de nieuwsberichten te lezen. Ik heb mijn computer nog niet ............................"
+},
+{
+"dossier": 5,
+"page": 105,
+"nl": "aanzetten (zette(n) aan, h. aangezet) >< (de computer) uitzetten (zette(n) uit, h. uitgezet)",
+"fr": ">< éteindre (l’ordinateur)",
+"ex": "Als je je laptop niet meer gebruikt, moet je hem ............................"
+},
+{
+"dossier": 5,
+"page": 105,
+"nl": "het geheugen (-s)",
+"fr": "la mémoire",
+"ex": "Het ............................ van een computer wordt uitgedrukt in gigabytes."
+},
+{
+"dossier": 5,
+"page": 105,
+"nl": "de tabel (-len)",
+"fr": "le tableau",
+"ex": "Ik heb net een ............................ gemaakt met de statistieken."
+},
+{
+"dossier": 5,
+"page": 105,
+"nl": "het formulier(-en)",
+"fr": "le formulaire",
+"ex": "Je kan het ............................ altijd opnieuw downloaden als je het niet meer vindt."
+},
+{
+"dossier": 5,
+"page": 105,
+"nl": "een formulier invullen (vulde(n) in, h. ingevuld)",
+"fr": "remplir un formulaire",
+"ex": "Tegenwoordig kan je de meeste formulieren online ............................"
+},
+{
+"dossier": 5,
+"page": 105,
+"nl": "de gegevens = de data",
+"fr": "les données les données",
+"ex": "Socialemediabedrijven verzamelen de ............................ van hun gebruikers, zoals leeftijd, locatie en interesses. Ondernemingen gebruiken software om grote hoeveelheden ............................ te analyseren."
+},
+{
+"dossier": 5,
+"page": 105,
+"nl": "de kopie (-ën)",
+"fr": "la copie",
+"ex": "Kan je een k............................ van dit document maken?"
+},
+{
+"dossier": 5,
+"page": 105,
+"nl": "installeren (installeerde(n), h. geïnstalleerd)",
+"fr": "installer",
+"ex": "Ik heb drie nieuwe apps op mijn tablet g............................."
+},
+{
+"dossier": 5,
+"page": 106,
+"nl": "updaten (updatete(n), h. geüpdatet)",
+"fr": "mettre à jour",
+"ex": "De app werkt niet goed meer, misschien moet je hem u............................"
+},
+{
+"dossier": 5,
+"page": 106,
+"nl": "de update (-s)",
+"fr": "la mise à jour",
+"ex": "Je krijgt automatisch een melding als er u............................ zijn."
+},
+{
+"dossier": 5,
+"page": 106,
+"nl": "draadloos",
+"fr": "sans fil",
+"ex": "Deze muis werkt d............................ en heeft dus geen kabel nodig."
+},
+{
+"dossier": 5,
+"page": 106,
+"nl": "de serie (-s) = de reeks (-en)",
+"fr": "la série la série",
+"ex": "Ik wacht op het volgende seizoen van mijn favoriete Netflix-s............................ De VRT zendt een nieuwe r..................... uit over de Belgische geschiedenis."
+},
+{
+"dossier": 5,
+"page": 106,
+"nl": "de batterij (-en)",
+"fr": "la batterie",
+"ex": "Hij neemt altijd een powerbank mee om zijn b............................ onderweg op te laden."
+},
+{
+"dossier": 5,
+"page": 106,
+"nl": "opladen (laadde op, h. opgeladen)",
+"fr": "charger",
+"ex": "De batterij van mijn gsm is bijna leeg, ik moet hem o............................"
+},
+{
+"dossier": 5,
+"page": 106,
+"nl": "de oplader (-s)",
+"fr": "le chargeur",
+"ex": "Ik vind de o......................... van mijn smartphone niet meer, dus ik zal een nieuwe kopen."
+},
+{
+"dossier": 5,
+"page": 106,
+"nl": "ontvangen (ontving, h. ontvangen) ˃˂ versturen (verstuurde, h. verstuurd)",
+"fr": "recevoir ˃˂ envoyer",
+"ex": "Ik heb het pakket dat ik via Bol.com heb besteld, vandaag o............................ Ik moet dit document nog via e-mail v............................ naar mijn collega."
+},
+{
+"dossier": 5,
+"page": 106,
+"nl": "doorsturen (stuurde door, h. doorgestuurd)",
+"fr": "transférer",
+"ex": "Ik zal de uitnodiging d............................ naar de rest van het team."
+},
+{
+"dossier": 5,
+"page": 106,
+"nl": "de instellingen (mv.)",
+"fr": "les paramètres",
+"ex": "Ga naar de i............................ van je telefoon om de taal te veranderen."
+},
+{
+"dossier": 5,
+"page": 106,
+"nl": "de screenshot (-s)",
+"fr": "la capture d’écran",
+"ex": "Een s............................ is een afbeelding van wat er op je scherm te zien is."
+},
+{
+"dossier": 5,
+"page": 106,
+"nl": "verspreiden (verspreidde(n) - h. verspreid)",
+"fr": "diffuser, répandre",
+"ex": "Het nieuws werd snel v............................ via sociale media. SOCIALE MEDIA"
+},
+{
+"dossier": 5,
+"page": 106,
+"nl": "het socialemedia- platform (-s)",
+"fr": "la plateforme de médias sociaux",
+"ex": "Instagram is een populair s............................"
+},
+{
+"dossier": 5,
+"page": 106,
+"nl": "het sociale netwerk (- en)",
+"fr": "le réseau social",
+"ex": "Linkedin is een s............................ n............................ voor professionals die met elkaar in contact willen komen."
+},
+{
+"dossier": 5,
+"page": 106,
+"nl": "het bericht (-en) (wat je plaatst of deelt op sociale media) ≈ de boodschap (-pen) (inhoud of bedoeling van een bericht en mondeling)",
+"fr": "le message le message",
+"ex": "Ik kreeg een b............................ op Messenger. Zijn b............................ op sociale media is dat iedereen zichzelf moet kunnen zijn. Gelieve na de beep een b............................ in te spreken op mijn voicemail."
+},
+{
+"dossier": 5,
+"page": 106,
+"nl": "de schermtijd (-en)",
+"fr": "le temps d’écran",
+"ex": "Mijn smartphone laat zien hoeveel s............................ ik vandaag heb gehad."
+},
+{
+"dossier": 5,
+"page": 106,
+"nl": "chatten (chatte(n), h. gechat)",
+"fr": "chatter",
+"ex": "We c............................ elke avond via Whatsapp."
+},
+{
+"dossier": 5,
+"page": 106,
+"nl": "blokkeren (blokkeerde(n) – h. geblokkeerd)",
+"fr": "bloquer",
+"ex": "Ik hem g............................ op X omdat hij niet respectvol was."
+},
+{
+"dossier": 5,
+"page": 107,
+"nl": "de comment (-s)",
+"fr": "le commentaire",
+"ex": "Een c............................ is een reactie die je online onder een bericht plaatst."
+},
+{
+"dossier": 5,
+"page": 107,
+"nl": "het fake news (-) = het nepnieuws (-)",
+"fr": "les fausses informations = les fausses informations",
+"ex": "Op sociale media lees je vaak f..................... n........................ over politiek. Er wordt zo veel n............................ verspreid dat het niet gemakkelijk is om te weten wat waar is en wat niet."
+},
+{
+"dossier": 5,
+"page": 107,
+"nl": "de livestream (-s)",
+"fr": "la diffusion en direct",
+"ex": "Het concert werd via een l............................ uitgezonden."
+},
+{
+"dossier": 5,
+"page": 107,
+"nl": "streamen (streamde(n) - h. gestreamd)",
+"fr": "diffuser (en continu)",
+"ex": "Hij s............................ elke avond games voor zijn volgers."
+},
+{
+"dossier": 5,
+"page": 107,
+"nl": "de profielfoto (-’s)",
+"fr": "la photo de profil",
+"ex": "Na tien jaar heeft hij eindelijk zijn p............................ veranderd."
+},
+{
+"dossier": 5,
+"page": 107,
+"nl": "de selfie (-s)",
+"fr": "le selfie",
+"ex": "Op het feest nam ze een s............................ met haar vrienden."
+},
+{
+"dossier": 5,
+"page": 107,
+"nl": "de app (-s)",
+"fr": "l'appli",
+"ex": "De a...................... werkt niet meer goed op mijn oude smartphone."
+},
+{
+"dossier": 5,
+"page": 107,
+"nl": "appen (appte(n), h. geappt)",
+"fr": "≈ envoyer un message via réseaux sociaux",
+"ex": "Hij a............................ me dat hij te laat zou zijn."
+},
+{
+"dossier": 5,
+"page": 107,
+"nl": "de influencer (-s)",
+"fr": "l'influenceur/-euse",
+"ex": "Die i............................ heeft duizenden volgers op TikTok."
+},
+{
+"dossier": 5,
+"page": 107,
+"nl": "de like (-s)",
+"fr": "le like",
+"ex": "Mijn bericht kreeg meer dan 100 l............................."
+},
+{
+"dossier": 5,
+"page": 107,
+"nl": "liken (likete(n) - h. geliket)",
+"fr": "aimer (sur les réseaux)",
+"ex": "Heb je mijn foto al g............................?"
+},
+{
+"dossier": 5,
+"page": 107,
+"nl": "de volger (-s)",
+"fr": "le follower",
+"ex": "Ze heeft duizenden v............................ op TikTok."
+},
+{
+"dossier": 5,
+"page": 107,
+"nl": "taggen (tagde(n) - h. getagd)",
+"fr": "identifier",
+"ex": "Ze heeft me getagd op die groepsfoto."
+},
+{
+"dossier": 5,
+"page": 107,
+"nl": "delen (deelde(n) - h. gedeeld)",
+"fr": "partager",
+"ex": "Hij d............................ een interessante video over AI. COMPUTER"
+},
+{
+"dossier": 5,
+"page": 107,
+"nl": "de informatica (-)",
+"fr": "l’informatique",
+"ex": "Op ICHEC volgen studenten een cursus i............................."
+},
+{
+"dossier": 5,
+"page": 107,
+"nl": "de informaticus (-ici)",
+"fr": "l’informaticien",
+"ex": "Ons bedrijf heeft net een i............................ aangeworven."
+},
+{
+"dossier": 5,
+"page": 107,
+"nl": "het besturingssysteem (-systemen)",
+"fr": "le système d’exploitation",
+"ex": "Windows is een bekend b.................................................. voor computers."
+},
+{
+"dossier": 5,
+"page": 107,
+"nl": "de database (-s)",
+"fr": "la base de données",
+"ex": "Ons bedrijf slaat al de klantengegevens in een d............................ op."
+},
+{
+"dossier": 5,
+"page": 107,
+"nl": "de computer (-s)",
+"fr": "l’ordinateur, le pc",
+"ex": "Ik gebruik mijn c............................ dagelijks."
+},
+{
+"dossier": 5,
+"page": 107,
+"nl": "de laptop (-s)",
+"fr": "l’ordinateur portable",
+"ex": "De studenten nemen hun l...................... steeds vaker mee naar de les."
+},
+{
+"dossier": 5,
+"page": 107,
+"nl": "de tablet (-s)",
+"fr": "la tablette",
+"ex": "Ik lees de krant meestal op mijn t............................."
+},
+{
+"dossier": 5,
+"page": 107,
+"nl": "de firewall (-s)",
+"fr": "le pare-feu",
+"ex": "De firewall beschermt je computer tegen v............................. en hackers."
+},
+{
+"dossier": 5,
+"page": 107,
+"nl": "het virus (-sen)",
+"fr": "le virus",
+"ex": "Is jouw computer beschermd tegen v.............................?"
+},
+{
+"dossier": 5,
+"page": 107,
+"nl": "de toets (-en)",
+"fr": "la touche",
+"ex": "U moet op deze t....................... drukken als u het document wil opslaan."
+},
+{
+"dossier": 5,
+"page": 108,
+"nl": "het toetsenbord (-en) = het klavier (-en) (BE)",
+"fr": "le clavier",
+"ex": "In België gebruiken we een computer met een AZERTY- t............................, maar in Nederland hebben ze een QUERTY-t............................."
+},
+{
+"dossier": 5,
+"page": 108,
+"nl": "de muis (-zen)",
+"fr": "la souris",
+"ex": "Ik heb geen externe m............................ nodig, ik gebruik het touchpad van de laptop."
+},
+{
+"dossier": 5,
+"page": 108,
+"nl": "de muisklik (-ken)",
+"fr": "le clic de souris",
+"ex": "Met één m............................. open je het document."
+},
+{
+"dossier": 5,
+"page": 108,
+"nl": "het touchpad (-s)",
+"fr": "le pavé tactile, le touchpad",
+"ex": "Het t............................ van mijn laptop werkt niet goed, dus ik moet een muis gebruiken."
+},
+{
+"dossier": 5,
+"page": 108,
+"nl": "de cursor (-s/-oren)",
+"fr": "le curseur",
+"ex": "Verplaats de c............................ één regel naar boven."
+},
+{
+"dossier": 5,
+"page": 108,
+"nl": "afdrukken (drukte(n) af, h. afgedrukt) = printen (printte(n), h. geprint)",
+"fr": "imprimer imprimer",
+"ex": "Zou jij die factuur voor mij willen a............................? Ik heb alle documenten p............................."
+},
+{
+"dossier": 5,
+"page": 108,
+"nl": "de printer (-s)",
+"fr": "l’imprimante",
+"ex": "De student gebruikt de p............................. om zijn verslag op papier af te drukken."
+},
+{
+"dossier": 5,
+"page": 108,
+"nl": "scannen (scande, h. gescand)",
+"fr": "scanner",
+"ex": "Zou je mijn identiteitskaart kunnen s.............................?"
+},
+{
+"dossier": 5,
+"page": 108,
+"nl": "het bestand (-en)",
+"fr": "le fichier",
+"ex": "Ik heb het Word-b............................. op mijn laptop opgeslagen."
+},
+{
+"dossier": 5,
+"page": 108,
+"nl": "de map (-pen)",
+"fr": "le dossier",
+"ex": "Ik bewaar al mijn foto's in één m....................."
+},
+{
+"dossier": 5,
+"page": 108,
+"nl": "het document (-en)",
+"fr": "le document",
+"ex": "Waar heb je het d............................. bewaard?"
+},
+{
+"dossier": 5,
+"page": 108,
+"nl": "de usb-stick (-s)",
+"fr": "la clé USB",
+"ex": "Ik heb mijn presentatie op mijn u............................. opgeslagen."
+},
+{
+"dossier": 5,
+"page": 108,
+"nl": "de harde schijf (-ven)",
+"fr": "le disque dur",
+"ex": "De h........................ s...................... van mijn laptop is bijna vol."
+},
+{
+"dossier": 5,
+"page": 108,
+"nl": "de software (-)",
+"fr": "le logiciel",
+"ex": "Voor deze printer moet je nieuwe s...................... installeren."
+},
+{
+"dossier": 5,
+"page": 108,
+"nl": "klikken (klikte(n) - h. geklikt)",
+"fr": "cliquer",
+"ex": "Je moet op het icoontje k............................. om het programma te openen."
+},
+{
+"dossier": 5,
+"page": 108,
+"nl": "dubbelklikken (dubbelklikte(n) – h. gedubbelklikt)",
+"fr": "double-cliquer",
+"ex": "Om een bestand te openen moet je d............................. op de bestandsnaam."
+},
+{
+"dossier": 5,
+"page": 108,
+"nl": "knippen (knipte(n), h. geknipt)",
+"fr": "couper",
+"ex": "In Windows kan je met de toetsencombinatie Ctrl + X een zin uit je tekst k............................."
+},
+{
+"dossier": 5,
+"page": 108,
+"nl": "kopiëren (kopieerde(n), h. gekopieerd)",
+"fr": "copier",
+"ex": "Als je wilt verplaatsen, kan je de zinnen gewoon k............................. en plakken."
+},
+{
+"dossier": 5,
+"page": 108,
+"nl": "plakken (plakte, h. geplakt)",
+"fr": "coller",
+"ex": "Met Ctrl + V p............................. je de zin weer op de juiste plaats."
+},
+{
+"dossier": 5,
+"page": 108,
+"nl": "copypasten (copypastete(n) - h. gecopypastet) = kopiëren en plakken",
+"fr": "copier-coller copier-coller",
+"ex": "Je hoeft die tekst niet opnieuw te typen, je kunt hem gewoon c.............................. Op sociale media zie je vaak dat mensen teksten gewoon k..................... e..... p................. zonder de bron te vermelden."
+},
+{
+"dossier": 5,
+"page": 108,
+"nl": "verwijderen (verwijderde(n), h. verwijderd) = deleten (deletete(n), h. gedeletet)",
+"fr": "supprimer supprimer",
+"ex": "V............................. overbodige e-mails om ruimte vrij te maken. Als je dit document niet meer nodig hebt, zal ik het d............................."
+},
+{
+"dossier": 5,
+"page": 109,
+"nl": "opslaan (sloeg(en) op, h. opgeslagen) = saven (savede, h. gesaved) (een document) openen (opende(n), h. geopend) >< (een document) sluiten (sloot/sloten, h. gesloten) (de computer)",
+"fr": "enregistrer, sauvegarder enregistrer, sauvegarder ouvrir fermer démarrer",
+"ex": "Voordat je de computer afsluit, moet je het document op............................. In de IT-sector gebruiken we vaak Engelse woorden, zoals bijvoorbeeld 's.............................'. Het lukt niet om dit programma te o............................. Je moet het programma s............................. voordat je de computer uitzet. Het duurt even om de computer opnieuw o......... te"
+},
+{
+"dossier": 5,
+"page": 109,
+"nl": "opstarten (startte(n) op – h. opgestart) >< (de computer) afsluiten (sloot/sloten af, h. afgesloten)",
+"fr": "fermer",
+"ex": "s....................... Soms moet je je computer a............................. en opnieuw opstarten om belangrijke updates te installeren."
+},
+{
+"dossier": 5,
+"page": 109,
+"nl": "de back-up (-s)",
+"fr": "la sauvegarde",
+"ex": "Maak een b............................. van je bestanden zodat je niets verliest."
+},
+{
+"dossier": 5,
+"page": 109,
+"nl": "bewerken (bewerkte(n) – h. bewerkt)",
+"fr": "modifier",
+"ex": "Met dit programma kun je foto’s b........................ en filters toevoegen."
+},
+{
+"dossier": 5,
+"page": 109,
+"nl": "de game (-s)",
+"fr": "le jeu vidéo",
+"ex": "Die nieuwe ............................. is heel populair bij jongeren."
+},
+{
+"dossier": 5,
+"page": 109,
+"nl": "gamen (gamede(n) – h. gegamed)",
+"fr": "jouer",
+"ex": "G............................ betekent dat je een computerspel speelt. INTERNET"
+},
+{
+"dossier": 5,
+"page": 109,
+"nl": "het internet (enkel sg)",
+"fr": "le Web",
+"ex": "Op het i............................. vind je zeker cursussen die je interessant vindt."
+},
+{
+"dossier": 5,
+"page": 109,
+"nl": "de website(-s)",
+"fr": "le site Internet",
+"ex": "U kunt onze w............................. raadplegen voor meer informatie over onze producten."
+},
+{
+"dossier": 5,
+"page": 109,
+"nl": "de webpagina(-s)",
+"fr": "la page Web",
+"ex": "Op die w............................. vind je alle informatie over de opleiding."
+},
+{
+"dossier": 5,
+"page": 109,
+"nl": "online",
+"fr": "en ligne",
+"ex": "O............................. vind je veel interessante cursussen."
+},
+{
+"dossier": 5,
+"page": 109,
+"nl": "de zoekmachine(-s)",
+"fr": "le moteur de recherche",
+"ex": "Volgens mij is Google de beste z............................."
+},
+{
+"dossier": 5,
+"page": 109,
+"nl": "de zoekopdracht (-en)",
+"fr": "la requête, la recherche",
+"ex": "Op LinkedIn krijg ik soms de melding: U bent deze week in drie z............................. verschenen."
+},
+{
+"dossier": 5,
+"page": 109,
+"nl": "de zoekgeschiedenis",
+"fr": "l’historique de recherche",
+"ex": "Je kunt in je z............................. zien welke websites je gisteren hebt bezocht."
+},
+{
+"dossier": 5,
+"page": 109,
+"nl": "de browser (-s)",
+"fr": "le navigateur",
+"ex": "Google Chrome is een populaire b............................. om websites te openen."
+},
+{
+"dossier": 5,
+"page": 109,
+"nl": "beveiligen (beveiligde(n), h. beveiligd)",
+"fr": "sécuriser",
+"ex": "Je kan je computer b............................. door een sterk wachtwoord te gebruiken."
+},
+{
+"dossier": 5,
+"page": 109,
+"nl": "het tabblad (-en)",
+"fr": "l’onglet",
+"ex": "Ik heb drie t............................. open in mijn browser: e- mail, nieuws en sociale media."
+},
+{
+"dossier": 5,
+"page": 109,
+"nl": "het venster (-s)",
+"fr": "la fenêtre",
+"ex": "Er staan te veel v............................. open, ik moet er een aantal sluiten zodat mijn computer sneller werkt."
+},
+{
+"dossier": 5,
+"page": 110,
+"nl": "de verbinding (-en)",
+"fr": "la connexion",
+"ex": "De v............................. is heel slecht, dus ik kan het bestand niet downloaden."
+},
+{
+"dossier": 5,
+"page": 110,
+"nl": "het netwerk (-en)",
+"fr": "le réseau",
+"ex": "De printer is niet aangesloten op het n............................."
+},
+{
+"dossier": 5,
+"page": 110,
+"nl": "de hotspot (-s)",
+"fr": "le point d’accès wifi",
+"ex": "Ik gebruik mijn telefoon als h............................. om met mijn laptop online te gaan."
+},
+{
+"dossier": 5,
+"page": 110,
+"nl": "de cloud (-s)",
+"fr": "le cloud / le nuage",
+"ex": "Ik sla mijn foto's op in de c............................ om ze niet te verliezen."
+},
+{
+"dossier": 5,
+"page": 110,
+"nl": "surfen (surfte(n), h. gesurft)",
+"fr": "surfer, naviguer",
+"ex": "Als je even op het internet s............................., vind je het meteen."
+},
+{
+"dossier": 5,
+"page": 110,
+"nl": "de/het account",
+"fr": "le compte",
+"ex": "Je hebt een a............................. nodig om toegang te krijgen tot de website."
+},
+{
+"dossier": 5,
+"page": 110,
+"nl": "de gebruikersnaam (- namen)",
+"fr": "le nom d’utilisateur",
+"ex": "Je moet je g............................. en wachtwoord invullen om in te loggen."
+},
+{
+"dossier": 5,
+"page": 110,
+"nl": "het wachtwoord(-en)",
+"fr": "le mot de passe",
+"ex": "Is jouw w............................. veilig genoeg?"
+},
+{
+"dossier": 5,
+"page": 110,
+"nl": "invoeren (voerde(n) in, h. ingevoerd)",
+"fr": "introduire un mot de passe",
+"ex": "Het wachtwoord dat ik heb i............................. is niet correct."
+},
+{
+"dossier": 5,
+"page": 110,
+"nl": "de toegang (enkel sg)",
+"fr": "l’accès",
+"ex": "Zonder wachtwoord heb je geen t............................. tot je account."
+},
+{
+"dossier": 5,
+"page": 110,
+"nl": "inloggen (logde(n) in, h. ingelogd) >< uitloggen (logde(n) uit, h. uitgelogd)",
+"fr": "se connecter se déconnecter",
+"ex": "Om i...... te l............, heb je een wachtwoord nodig. Vergeet niet u........ te l.................. als je klaar bent."
+},
+{
+"dossier": 5,
+"page": 110,
+"nl": "registreren (registreerde, h. geregistreerd)",
+"fr": "s’enregistrer",
+"ex": "Als nieuwe klant moet ik me eerst r............................."
+},
+{
+"dossier": 5,
+"page": 110,
+"nl": "de link (-s)",
+"fr": "le lien",
+"ex": "Kun je me de l............................ naar dat artikel sturen?"
+},
+{
+"dossier": 5,
+"page": 110,
+"nl": "hacken (hackte(n), h. gehackt)",
+"fr": "pirater",
+"ex": "Ik begrijp niet hoe ze mijn computer hebben kunnen h.............................!"
+},
+{
+"dossier": 5,
+"page": 110,
+"nl": "de hacker(s)",
+"fr": "le pirate informatique",
+"ex": "De h............................. hebben ingebroken in de computer van Defensie!"
+},
+{
+"dossier": 5,
+"page": 110,
+"nl": "downloaden (downloadde(n), h. gedownload) >< uploaden (uploadde(n), h. geüpload)",
+"fr": "télécharger, downloader téléverser, uploader",
+"ex": "Je kunt deze app gratis d............................. Ze heeft haar cv g............................. op de website van het bedrijf."
+},
+{
+"dossier": 5,
+"page": 110,
+"nl": "de download (-s) >< de upload (-s)",
+"fr": "le téléchargement l’envoi (upload)",
+"ex": "De d............................. van de nieuwe software duurde maar vijf minuten. De u............................. van mijn foto’s op mijn smartphone naar mijn latop ging heel traag."
+},
+{
+"dossier": 5,
+"page": 110,
+"nl": "scrollen (scrolde(n) – h. gescrold)",
+"fr": "faire défiler",
+"ex": "Je moet naar beneden s......................... om het hele artikel te lezen."
+},
+{
+"dossier": 4,
+"page": 90,
+"nl": "2.2. WOORDENSCHAT",
+"fr": "& TAALFUNCTIES",
+"ex": ""
+},
+{
+"dossier": 4,
+"page": 90,
+"nl": "opbellen (belde op, h. opgebeld) = bellen (belde, h. gebeld) = telefoneren (telefoneerde, h. getelefoneerd)",
+"fr": "appeler qq’n appeler qq’n appeler qq’n",
+"ex": "Ik zal je vanavond o......................... om de details van het project te bespreken. Kun je me straks even bellen als je klaar bent met je werk? Hij zat in de tuin te t......................... met zijn collega."
+},
+{
+"dossier": 4,
+"page": 90,
+"nl": "de telefoon (-s)",
+"fr": "le télephone",
+"ex": "Tijdens de les moet je je t......................... op stil zetten."
+},
+{
+"dossier": 4,
+"page": 90,
+"nl": "de smartphone (-s)",
+"fr": "le smartphone",
+"ex": "Met mijn nieuwe s......................... kan ik ook prachtige foto’s maken."
+},
+{
+"dossier": 4,
+"page": 90,
+"nl": "de mobiele telefoon (-s) = de gsm (-‘s) (VL) = de mobiel (-en) (NL)",
+"fr": "le portable, le gsm le portable, le gsm le portable, le gsm",
+"ex": "Hij gebruikt zijn m........................ t....................... gemiddeld twee uur per dag. Ik ben mijn g..................... thuis vergeten, dus je kunt me vandaag niet bereiken. Mijn m......................... ligt nog op mijn bureau, ik moet hem straks niet vergeten."
+},
+{
+"dossier": 4,
+"page": 90,
+"nl": "operator de (-en/-s)",
+"fr": "le fournisseur de téléphonie mobile",
+"ex": "Welke o......................... gebruik jij voor je mobiele abonnement?"
+},
+{
+"dossier": 4,
+"page": 90,
+"nl": "het beltegoed (-en)",
+"fr": "le crédit d’appel",
+"ex": "Ik moet mijn kaart herladen, want ik heb geen b......................... meer."
+},
+{
+"dossier": 4,
+"page": 90,
+"nl": "herladen (herlaadde, h. herladen)",
+"fr": "recharger",
+"ex": "Je kan je prepaidkaart eenvoudig online h.........................."
+},
+{
+"dossier": 4,
+"page": 90,
+"nl": "de vliegtuigstand (-en)",
+"fr": "le mode d'avion",
+"ex": "Ik zet mijn telefoon tijdens de vlucht altijd op v........................."
+},
+{
+"dossier": 4,
+"page": 90,
+"nl": "de trilfunctie (-s)",
+"fr": "la fonction vibreur",
+"ex": "Ik gebruik de t......................... zodat ik geen meldingen mis, maar niemand last heeft van geluid."
+},
+{
+"dossier": 4,
+"page": 90,
+"nl": "op stil zetten",
+"fr": "mettre en mode silencieux",
+"ex": "Tijdens de vergadering moet je je telefoon o.... s........ z.............."
+},
+{
+"dossier": 4,
+"page": 90,
+"nl": "het telefoontje (-s) = de oproep (-en)",
+"fr": "l’appel téléphonique l’appel téléphonique",
+"ex": "Ik wacht op een t......................... van mijn baas. Ik heb je o......................... gemist."
+},
+{
+"dossier": 4,
+"page": 90,
+"nl": "verbinding de (-en)",
+"fr": "la communication",
+"ex": "De v......................... is slecht. Ik bel u later terug."
+},
+{
+"dossier": 4,
+"page": 90,
+"nl": "telefonisch",
+"fr": "téléphonique",
+"ex": "We zijn tijdens de kantooruren t......................... bereikbaar op het nummer 02/1234567."
+},
+{
+"dossier": 4,
+"page": 90,
+"nl": "het telefoonnummer (- s)",
+"fr": "le numéro (de téléphone)",
+"ex": "Ik kreeg een oproep van een onbekend t..............................."
+},
+{
+"dossier": 4,
+"page": 90,
+"nl": "het telefoongesprek (- ken)",
+"fr": "la conversation téléphonique",
+"ex": "Het t............................... duurde meer dan een uur."
+},
+{
+"dossier": 4,
+"page": 90,
+"nl": "inspreken (sprak in, h. ingesproken)",
+"fr": "laisser un message",
+"ex": "Gelieve na de beep een bericht i.... te s.................."
+},
+{
+"dossier": 4,
+"page": 90,
+"nl": "een boodschap/een bericht doorgeven, een (gaf door, h. doorgegeven)",
+"fr": "transmettre un message",
+"ex": "Heeft hij de boodschap d.........................?"
+},
+{
+"dossier": 4,
+"page": 90,
+"nl": "de voicemail (-s)",
+"fr": "la messagerie vocale",
+"ex": "Ze heeft een bericht achtergelaten op mijn v.........................."
+},
+{
+"dossier": 4,
+"page": 90,
+"nl": "de sms (-‘en)",
+"fr": "le sms, le texto",
+"ex": "Ik stuur je straks nog een sms met het adres."
+},
+{
+"dossier": 4,
+"page": 91,
+"nl": "doorverbinden (verbond door, h. doorverbonden)",
+"fr": "transférer",
+"ex": "Een ogenblikje, ik v......................... u d.............. met mijn collega."
+},
+{
+"dossier": 4,
+"page": 91,
+"nl": "bereikbaar",
+"fr": "joignable",
+"ex": "Hij is altijd b......................... via zijn mobiele telefoon."
+},
+{
+"dossier": 4,
+"page": 91,
+"nl": "beschikbaar",
+"fr": "disponible",
+"ex": "Ik ben altijd bereikbaar maar niet altijd b.........................."
+},
+{
+"dossier": 4,
+"page": 91,
+"nl": "terugbellen (belde terug, h. teruggebeld)",
+"fr": "rappeler qq’n",
+"ex": "Kun je me straks t.........................? Ik heb nu geen tijd."
+},
+{
+"dossier": 4,
+"page": 91,
+"nl": "Hier volgen typische uitdrukkingen geheugensteuntje gebruiken.1",
+"fr": "en sleutelzinnen.",
+"ex": "Je kan hiervan fiches maken en die als "
+},
+{
+"dossier": 4,
+"page": 91,
+"nl": "De telefoon opnemen:",
+"fr": "",
+"ex": "Iemand doorverbinden:"
+},
+{
+"dossier": 4,
+"page": 91,
+"nl": "Goeiedag, met ….",
+"fr": "",
+"ex": "Een ogenblik(je), ik verbind u door."
+},
+{
+"dossier": 4,
+"page": 91,
+"nl": "Met (de firma) … goeiemorgen/-middag",
+"fr": "",
+"ex": "Blijft u even aan de lijn."
+},
+{
+"dossier": 4,
+"page": 91,
+"nl": "Met …., waarmee kan ik u",
+"fr": "helpen?",
+"ex": ""
+},
+{
+"dossier": 4,
+"page": 91,
+"nl": "U spreekt met … Hoe kan",
+"fr": "ik u helpen?",
+"ex": "Meneer … is momenteel in gesprek. Hij/zij is in vergadering."
+},
+{
+"dossier": 4,
+"page": 91,
+"nl": "Daar spreekt u mee. (= Elle/lui Wat kan ik voor u doen?",
+"fr": "même.)",
+"ex": "De lijn is bezet. Mevrouw … is net aan de telefoon."
+},
+{
+"dossier": 4,
+"page": 91,
+"nl": "Iemand aan de lijn krijgen: Spreek ik met …?",
+"fr": "",
+"ex": "Bedankt voor het wachten. Bedankt voor uw geduld."
+},
+{
+"dossier": 4,
+"page": 91,
+"nl": "Mag ik meneer/mevrouw",
+"fr": "… aan de lijn?",
+"ex": "Wie mag ik aanmelden? (= annoncer)"
+},
+{
+"dossier": 4,
+"page": 91,
+"nl": "Mag ik meneer/mevrouw",
+"fr": "… spreken?",
+"ex": "Met wie spreek ik a.u.b.? Mag ik misschien eerst uw naam (weten)?"
+},
+{
+"dossier": 4,
+"page": 91,
+"nl": "Is meneer/mevrouw … op",
+"fr": "kantoor?",
+"ex": ""
+},
+{
+"dossier": 4,
+"page": 91,
+"nl": "Ik zou graag met …. spreken",
+"fr": "a.u.b.",
+"ex": ""
+},
+{
+"dossier": 4,
+"page": 91,
+"nl": "Kan ik met iemand van de a.u.b.?",
+"fr": "naverkoopdienst spreken",
+"ex": ""
+},
+{
+"dossier": 4,
+"page": 91,
+"nl": "Inlichtingen vragen:",
+"fr": "",
+"ex": "De persoon is er niet/is afwezig:"
+},
+{
+"dossier": 4,
+"page": 91,
+"nl": "Ik bel (u) in verband met …",
+"fr": "",
+"ex": "Ik krijg geen antwoord."
+},
+{
+"dossier": 4,
+"page": 91,
+"nl": "Kunt u me vertellen/zeggen",
+"fr": "of",
+"ex": "Zal ik vragen dat hij u terugbelt?"
+},
+{
+"dossier": 4,
+"page": 91,
+"nl": "Ik heb een vraagje, …",
+"fr": "",
+"ex": "Hij/zij is met vakantie."
+},
+{
+"dossier": 4,
+"page": 91,
+"nl": "Ik heb een klein probleempje, helpen …",
+"fr": "misschien kunt u me",
+"ex": "Hij/zij is vandaag ziek. Hij/zij neemt zijn/haar middagpauze. Kan ik u misschien helpen?"
+},
+{
+"dossier": 4,
+"page": 91,
+"nl": "Kunt u me informatie geven",
+"fr": "over …",
+"ex": ""
+},
+{
+"dossier": 4,
+"page": 91,
+"nl": "Ik zou graag weten of",
+"fr": "",
+"ex": "Wilt u met haar assistente spreken?"
+},
+{
+"dossier": 4,
+"page": 91,
+"nl": "Ik wou graag het volgende Wat moet ik doen om … Is het juist dat …",
+"fr": "weten: hoe kan ik …",
+"ex": ""
+},
+{
+"dossier": 4,
+"page": 91,
+"nl": "1 Adapté d’une formation",
+"fr": "CEFORA.",
+"ex": "91"
+},
+{
+"dossier": 4,
+"page": 96,
+"nl": "3. EEN VERGADERING In dit deel leer je de basics om een de vergadering",
+"ex": "VOORBEREIDEN EN vergadering bij te wonen. De vergadering vindt plaats op 13 mei.",
+"fr": "BIJWONEN la réunion"
+},
+{
+"dossier": 4,
+"page": 96,
+"nl": "de buitengewone vergadering",
+"ex": "",
+"fr": "l’assemblée extraordinaire"
+},
+{
+"dossier": 4,
+"page": 96,
+"nl": "de algemene vergadering",
+"ex": "We kunnen elkaar spreken na",
+"fr": "l’assemblée générale"
+},
+{
+"dossier": 4,
+"page": 96,
+"nl": "na afloop van de vergadering",
+"ex": "afloop van de vergadering.",
+"fr": "à l’issue de la réunion"
+},
+{
+"dossier": 4,
+"page": 96,
+"nl": "een vergadering houden = een vergadering organiseren",
+"ex": "We kunnen een vergadering houden. Ze vergaderen elke maandag om 9",
+"fr": "organiser une réunion"
+},
+{
+"dossier": 4,
+"page": 96,
+"nl": "vergaderen (vergaderde, h.vergaderd) = samenkomen (kwam samen, is samengekomen)",
+"ex": "uur. We zijn samengekomen in Gent.",
+"fr": "se réunir"
+},
+{
+"dossier": 4,
+"page": 96,
+"nl": "een vergadering bijwonen (woonde bij, h. bijgewoond)",
+"ex": "Woon je ook de vergadering bij?",
+"fr": "assister à une réunion"
+},
+{
+"dossier": 4,
+"page": 96,
+"nl": "de lezing",
+"ex": "Ze komt een lezing geven. (=houden) over het belang van data.",
+"fr": "la conférence"
+},
+{
+"dossier": 4,
+"page": 96,
+"nl": "het seminar",
+"ex": "Kan je het seminar bijwonen?",
+"fr": "le séminaire"
+},
+{
+"dossier": 4,
+"page": 96,
+"nl": "de agenda",
+"ex": "Wat staat er op de agenda?",
+"fr": "l’ordre du jour"
+},
+{
+"dossier": 4,
+"page": 96,
+"nl": "de agenda opstellen",
+"ex": "Ik moet nog de agenda opstellen.",
+"fr": "rédiger l’ordre du jour"
+},
+{
+"dossier": 4,
+"page": 96,
+"nl": "bovenaan de agenda",
+"ex": "Dat staat bovenaan de agenda.",
+"fr": "c’est le 1er point à l’ordre du jour"
+},
+{
+"dossier": 4,
+"page": 96,
+"nl": "het agendapunt",
+"ex": "We moeten alle agendapunten afwerken. We kunnen nu overgaan tot punt",
+"fr": "le point à l’ordre du jour"
+},
+{
+"dossier": 4,
+"page": 96,
+"nl": "tot een ander punt overgaan",
+"ex": "2.",
+"fr": "passer au point suivant"
+},
+{
+"dossier": 4,
+"page": 96,
+"nl": "aanwezig",
+"ex": "Iedereen was aanwezig.",
+"fr": "présent"
+},
+{
+"dossier": 4,
+"page": 96,
+"nl": "de aanwezige afwezig",
+"ex": "Kan je de lijst met de aanwezigen doornemen? Hij was opnieuw afwezig.",
+"fr": "la personne présente absent"
+},
+{
+"dossier": 4,
+"page": 96,
+"nl": "de afwezige",
+"ex": "",
+"fr": "la personne absente"
+},
+{
+"dossier": 4,
+"page": 96,
+"nl": "de deelnemer",
+"ex": "Bepaal de rollen van de deelnemers aan de vergadering.",
+"fr": "le participant"
+},
+{
+"dossier": 4,
+"page": 96,
+"nl": "opdagen (daagde op, is opgedaagd)",
+"ex": "Ze is niet komen opdagen en we weten ook niet waarom.",
+"fr": "se présenter, venir"
+},
+{
+"dossier": 4,
+"page": 97,
+"nl": "de voorzitter",
+"ex": "De notulen worden ondertekend door de voorzitter van de vergadering.",
+"fr": "le président (de séance)"
+},
+{
+"dossier": 4,
+"page": 97,
+"nl": "de notulen",
+"ex": "",
+"fr": "le compte-rendu"
+},
+{
+"dossier": 4,
+"page": 97,
+"nl": "de notulist",
+"ex": "",
+"fr": "celui qui prend note"
+},
+{
+"dossier": 4,
+"page": 97,
+"nl": "afronden (rondde af, h. afgerond)",
+"ex": "Het is tijd om af te ronden.",
+"fr": "conclure"
+},
+{
+"dossier": 4,
+"page": 97,
+"nl": "het akkoord",
+"ex": "",
+"fr": "l’accord"
+},
+{
+"dossier": 4,
+"page": 97,
+"nl": "een akkoord bereiken (= tot een akkoord komen)",
+"ex": "Vandaag moeten we een akkoord bereiken.",
+"fr": "arriver à un accord"
+},
+{
+"dossier": 4,
+"page": 97,
+"nl": "beslissen over (besliste, h. beslist) = besluiten (besloot, h. besloten)",
+"ex": "We moeten samen beslissen over de beste aanpak.",
+"fr": "décider de"
+},
+{
+"dossier": 4,
+"page": 97,
+"nl": "de beslissing = het besluit",
+"ex": "We moeten een beslissing nemen over de maatregelen voor de nieuwe collectie. Zijn ze tot een besluit gekomen?",
+"fr": "la décision prendre une décision"
+},
+{
+"dossier": 4,
+"page": 97,
+"nl": "tot een besluit komen",
+"ex": "Ze willen haar buiten de",
+"fr": ""
+},
+{
+"dossier": 4,
+"page": 97,
+"nl": "de besluitvorming",
+"ex": "besluitvorming houden.",
+"fr": "le processus de décision"
+},
+{
+"dossier": 4,
+"page": 97,
+"nl": "het compromis",
+"ex": "",
+"fr": "le compromis"
+},
+{
+"dossier": 4,
+"page": 97,
+"nl": "de overeenkomst",
+"ex": "",
+"fr": "l’accord"
+},
+{
+"dossier": 4,
+"page": 97,
+"nl": "een compromis bereiken = tot een overeenkomst komen",
+"ex": "We hebben een compromis bereikt. Laten we hopen dat beide partijen tot een overeenkomst komen.",
+"fr": "arriver à un compromis arriver à un accord"
+},
+{
+"dossier": 4,
+"page": 97,
+"nl": "het eindverslag",
+"ex": "Alle voorstellen staan in het eindverslag.",
+"fr": "le rapport final"
+},
+{
+"dossier": 4,
+"page": 97,
+"nl": "de meerderheid",
+"ex": "De meerderheid stemde voor het project.",
+"fr": "la majorité"
+},
+{
+"dossier": 4,
+"page": 97,
+"nl": "de minderheid",
+"ex": "",
+"fr": "la minorité"
+},
+{
+"dossier": 4,
+"page": 97,
+"nl": "de rondvraag",
+"ex": "Laten we beginnen met een rondvraag.",
+"fr": "le tour de table"
+},
+{
+"dossier": 4,
+"page": 97,
+"nl": "samenvatten",
+"ex": "Zullen we het eerste punt samenvatten? Ik ga nu een korte samenvatting",
+"fr": "résumer"
+},
+{
+"dossier": 4,
+"page": 97,
+"nl": "de samenvatting",
+"ex": "geven (maken) van wat is besproken.",
+"fr": "le résumé"
+},
+{
+"dossier": 4,
+"page": 97,
+"nl": "stemmen",
+"ex": "Zullen we nu stemmen? Wie is voor? Dat besluit werd genomen bij",
+"fr": "voter"
+},
+{
+"dossier": 4,
+"page": 97,
+"nl": "de stem",
+"ex": "meerderheid van stemmen.",
+"fr": "à la majorité des voix"
+},
+{
+"dossier": 4,
+"page": 97,
+"nl": "het verslag",
+"ex": "Wie gaat het verslag opmaken?",
+"fr": "rédiger le rapport"
+},
+{
+"dossier": 4,
+"page": 97,
+"nl": "een probleem aanpakken, pakte(n) aan, aangepakt",
+"ex": "Hoe kunnen we dat probleem aanpakken?",
+"fr": "aborder un problème"
+},
+{
+"dossier": 4,
+"page": 98,
+"nl": "het meningsverschil",
+"ex": "Bij elk project komen meningsverschillen vaak voor.",
+"fr": "la divergence d’opinions"
+},
+{
+"dossier": 4,
+"page": 98,
+"nl": "een probleem oplossen, loste(n) op, opgelost",
+"ex": "Problemen oplossen vraagt tijd.",
+"fr": "résoudre des problèmes"
+},
+{
+"dossier": 4,
+"page": 98,
+"nl": "onderhandelen, onderhandelde(n), onderhandeld",
+"ex": "Ze onderhandelen met de vakbonden over de nieuwe maatregelen.",
+"fr": "négocier avec qqn à propos de qqch"
+},
+{
+"dossier": 4,
+"page": 98,
+"nl": "aantekeningen maken = notities maken = opschrijven, schreef(-even) op, opgeschreven",
+"ex": "Ze maken aantekeningen tijdens de vergadering. Een notulist moet opschrijven wat er gezegd wordt.",
+"fr": "prendre des notes noter"
+},
+{
+"dossier": 4,
+"page": 98,
+"nl": "de notulen",
+"ex": "Jan, wil je de notulen opmaken?",
+"fr": "le procès-verbal"
+},
+{
+"dossier": 4,
+"page": 98,
+"nl": "notuleren",
+"ex": "Els, kan je vandaag notuleren?",
+"fr": "rédiger le procès-verbal"
+},
+{
+"dossier": 4,
+"page": 98,
+"nl": "de notulist",
+"ex": "De notulist maakte een relevante samenvatting.",
+"fr": "celui qui prend note, celui qui rédige le PV"
+},
+{
+"dossier": 4,
+"page": 98,
+"nl": "- Heb je al een vergadering in het - Wie leidt de vergadering? - Wie zijn de anderen? - Wat doet een BA in een vergadering? - Wat doe je als je iets niet begrijpt",
+"ex": "Nederlands bijgewoond? Hoe was tijdens een vergadering?",
+"fr": "dat?"
+}
+]

@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+/* Layout : barre supérieure sobre + navigation basse sur mobile, colonne ≤ 64rem, hiérarchie par la typo et les filets plutôt que par les aplats. */
+:root {
+  --bg: #f6f7f8;
+  --surface: #ffffff;
+  --surface-2: #eff1f3;
+  --ink: #17191c;
+  --muted: #5f646c;
+  --line: #e1e4e8;
+  --accent: #1f3a5c;      /* bleu encre */
+  --accent-ink: #ffffff;
+  --accent-soft: #e9eef4;
+  --de: #2b5283;
+  --de-soft: #eaf0f7;
+  --het: #7b4c1f;         /* bronze */
+  --het-soft: #f4ede5;
+  --ok: #2d6a4e;
+  --ok-soft: #e7f1eb;
+  --warn: #8a6015;
+  --warn-soft: #f5eedf;
+  --bad: #9a3a31;
+  --bad-soft: #f6e8e6;
+  --new: #bcc0c6;
+  --font-sans: "IBM Plex Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111315; --surface: #181a1d; --surface-2: #212428; --ink: #e8e9eb; --muted: #9ba1a9; --line: #2c3035;
+    --accent: #a3bcd9; --accent-ink: #111315; --accent-soft: #1f2934;
+    --de: #92b2da; --de-soft: #1c2633; --het: #d6a877; --het-soft: #2d2319;
+    --ok: #82c3a1; --ok-soft: #172720; --warn: #d8b26d; --warn-soft: #2b2416; --bad: #e3918a; --bad-soft: #2f1d1b; --new: #4b5057;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #111315; --surface: #181a1d; --surface-2: #212428; --ink: #e8e9eb; --muted: #9ba1a9; --line: #2c3035;
+  --accent: #a3bcd9; --accent-ink: #111315; --accent-soft: #1f2934;
+  --de: #92b2da; --de-soft: #1c2633; --het: #d6a877; --het-soft: #2d2319;
+  --ok: #82c3a1; --ok-soft: #172720; --warn: #d8b26d; --warn-soft: #2b2416; --bad: #e3918a; --bad-soft: #2f1d1b; --new: #4b5057;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent-soft: var(--accent-soft);
+  --color-de: var(--de);
+  --color-de-soft: var(--de-soft);
+  --color-het: var(--het);
+  --color-het-soft: var(--het-soft);
+  --color-ok: var(--ok);
+  --color-ok-soft: var(--ok-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad: var(--bad);
+  --color-bad-soft: var(--bad-soft);
+  --color-new: var(--new);
+  --font-display: var(--font-sans);
+  --font-body: var(--font-sans);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+  /* rayons resserrés : rendu plus net, moins « app générée » */
+  --radius-md: 5px;
+  --radius-lg: 6px;
+  --radius-xl: 8px;
+  --radius-2xl: 10px;
+}
+
+html, body { background: var(--bg); color: var(--ink); }
+body { font-family: var(--font-sans); font-size: 16px; line-height: 1.55; margin: 0; -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent; }
+h1, h2, h3 { font-family: var(--font-sans); font-weight: 600; letter-spacing: -0.012em; text-wrap: balance; line-height: 1.2; }
+.font-bold { font-weight: 600; }
+.tabular { font-variant-numeric: tabular-nums; }
+.gutter { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: .5; }
+input, select, textarea { font: inherit; color: inherit; }
+.label { font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; font-weight: 600; color: var(--muted); }
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.flip { perspective: 1200px; }
+.flip-inner { transition: transform .4s cubic-bezier(.2,.7,.2,1); transform-style: preserve-3d; position: relative; }
+.flip-inner.on { transform: rotateY(180deg); }
+.flip-face { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.flip-back { transform: rotateY(180deg); position: absolute; inset: 0; }
+@media (prefers-reduced-motion: reduce) { .flip-inner { transition: none; } }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--surface); }
+.pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); }
