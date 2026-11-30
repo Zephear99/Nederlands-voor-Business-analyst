@@ -31,7 +31,7 @@ export function gradeCard(prev: CardState | undefined, g: Grade, now = Date.now(
 
 export function cardMastery(c: CardState | undefined): Mastery {
   if (!c) return 'new'
-  if (c.interval >= 7 || (c.reps >= 3 && c.lastGrade >= 2)) return 'mastered'
+  if (c.lastGrade === 3 || c.interval >= 7 || (c.reps >= 3 && c.lastGrade >= 2)) return 'mastered'
   return 'review'
 }
 

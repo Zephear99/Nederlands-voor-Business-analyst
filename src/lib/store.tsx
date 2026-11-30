@@ -34,6 +34,7 @@ interface Store {
   vocab: VocabEntry[] // vocabulaire effectif (base + modifications + ajouts - masqués)
   setSession: (s: Session) => void
   grade: (id: string, g: Grade) => void
+  resetCards: (ids: string[]) => void
   recordExercise: (id: string, ok: boolean) => void
   recordOral: (id: string, r: OralResult) => void
   upsertVocab: (e: VocabEntry) => void
@@ -69,6 +70,11 @@ export function StoreProvider({ children }: { children: ReactNode }) {
 
   const setSession = useCallback((s: Session) => setState((p) => ({ ...p, session: s })), [])
   const grade = useCallback((id: string, g: Grade) => setState((p) => ({ ...p, cards: { ...p.cards, [id]: gradeCard(p.cards[id] as CardState | undefined, g) } })), [])
+  const resetCards = useCallback((ids: string[]) => setState((p) => {
+    const cards = { ...p.cards }
+    for (const id of ids) delete cards[id]
+    return { ...p, cards }
+  }), [])
   const recordExercise = useCallback((id: string, ok: boolean) => setState((p) => ({ ...p, exercises: { ...p.exercises, [id]: { ok, at: Date.now() } as ExResult } })), [])
   const recordOral = useCallback((id: string, r: OralResult) => setState((p) => ({ ...p, oral: { ...p.oral, [id]: r } })), [])
   const upsertVocab = useCallback((e: VocabEntry) => setState((p) => {
@@ -88,8 +94,8 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const replaceState = useCallback((s: AppState) => setState({ ...DEFAULT, ...s, settings: { ...DEFAULT.settings, ...(s.settings ?? {}) } }), [])
   const resetProgress = useCallback(() => setState((p) => ({ ...p, cards: {}, exercises: {}, oral: {} })), [])
 
-  const value = useMemo(() => ({ state, vocab, setSession, grade, recordExercise, recordOral, upsertVocab, removeVocab, restoreVocab, setSettings, replaceState, resetProgress, storageOk }),
-    [state, vocab, setSession, grade, recordExercise, recordOral, upsertVocab, removeVocab, restoreVocab, setSettings, replaceState, resetProgress, storageOk])
+  const value = useMemo(() => ({ state, vocab, setSession, grade, resetCards, recordExercise, recordOral, upsertVocab, removeVocab, restoreVocab, setSettings, replaceState, resetProgress, storageOk }),
+    [state, vocab, setSession, grade, resetCards, recordExercise, recordOral, upsertVocab, removeVocab, restoreVocab, setSettings, replaceState, resetProgress, storageOk])
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>
 }
 

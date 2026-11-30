@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import type { VocabEntry } from '../../types'
 import { useStore } from '../../lib/store'
 import { partOf } from '../../lib/parts'
-import { GRADE_LABELS, isDue, type Grade } from '../../lib/srs'
+import { cardMastery, isDue } from '../../lib/srs'
 import { check, checkNoun, normalize, shuffle, type Verdict } from '../../lib/answer'
 import { Btn, cx, Empty, ExampleText, inputCls, Kbd, Segmented, Term } from '../../components/ui'
 
@@ -35,29 +35,38 @@ function StartPanel({ children, onStart, count, disabled }: { children: React.Re
 
 // ================================================================== FLASHCARDS
 export function Flashcards({ pool }: { pool: VocabEntry[] }) {
-  const { state, grade } = useStore()
+  const { state, grade, resetCards } = useStore()
   const [onlyDue, setOnlyDue] = useState(false)
   const [dir, setDir] = useState<'nl' | 'fr'>('nl')
   const [size, setSize] = useState(0) // 0 = toute la sélection
   const [order, setOrder] = useState<'syllabus' | 'shuffle' | 'priority'>('syllabus')
   const [deck, setDeck] = useState<VocabEntry[] | null>(null)
   const [flipped, setFlipped] = useState(false)
-  const [done, setDone] = useState<Record<Grade, number>>({ 0: 0, 1: 0, 2: 0, 3: 0 })
+  const [known, setKnown] = useState(0)
+  const [missed, setMissed] = useState<VocabEntry[]>([])
+  const [confirmReset, setConfirmReset] = useState(false)
+  const [resetMsg, setResetMsg] = useState('')
 
   const candidates = useMemo(() => {
-    const base = onlyDue ? pool.filter((v) => !state.cards[v.id] || isDue(state.cards[v.id])) : pool
+    const base = onlyDue ? pool.filter((v) => cardMastery(state.cards[v.id]) !== 'mastered') : pool
     return order === 'syllabus' ? base : order === 'shuffle' ? shuffle(base) : prioritize(base, state.cards, false)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [pool, onlyDue, order])
+  }, [pool, onlyDue, order, onlyDue && state.cards])
   const deckSize = size ? Math.min(size, candidates.length) : candidates.length
   const card = deck?.[0]
+  const masteredInPool = pool.filter((v) => cardMastery(state.cards[v.id]) === 'mastered').length
+  const trackedInPool = pool.filter((v) => state.cards[v.id]).length
 
-  const rate = (g: Grade) => {
+  const start = (cards: VocabEntry[]) => { setDeck(cards); setKnown(0); setMissed([]); setFlipped(false); setResetMsg('') }
+
+  /** gauche = je maîtrise ; droite = je ne maîtrise pas (la carte revient en fin de paquet) */
+  const answer = (ok: boolean) => {
     if (!card) return
-    grade(card.id, g)
-    setDone((d) => ({ ...d, [g]: d[g] + 1 }))
+    grade(card.id, ok ? 3 : 0)
+    if (ok) setKnown((n) => n + 1)
+    else setMissed((m) => (m.some((x) => x.id === card.id) ? m : [...m, card]))
     setFlipped(false)
-    setDeck((d) => (d ? (g === 0 ? [...d.slice(1), d[0]] : d.slice(1)) : d))
+    setDeck((d) => (d ? (ok ? d.slice(1) : [...d.slice(1), d[0]]) : d))
   }
 
   useEffect(() => {
@@ -65,21 +74,38 @@ export function Flashcards({ pool }: { pool: VocabEntry[] }) {
     const h = (e: KeyboardEvent) => {
       if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement || e.target instanceof HTMLSelectElement) return
       if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); setFlipped((f) => !f) }
-      else if (flipped && ['1', '2', '3', '4'].includes(e.key)) rate((Number(e.key) - 1) as Grade)
+      else if (e.key === 'ArrowLeft') answer(true)
+      else if (e.key === 'ArrowRight') answer(false)
     }
     window.addEventListener('keydown', h)
     return () => window.removeEventListener('keydown', h)
   })
 
+  const resetBlock = (
+    <div className="flex flex-wrap items-center gap-2 border-t border-line-soft pt-3 text-sm">
+      <span className="text-muted">Sélection : <b className="text-ok tabular">{masteredInPool}</b> maîtrisés sur <span className="tabular">{pool.length}</span>.</span>
+      {confirmReset ? (
+        <>
+          <span className="font-semibold text-bad">Remettre ces {trackedInPool} cartes à « non commencé » ?</span>
+          <Btn size="sm" variant="danger" onClick={() => { resetCards(pool.map((v) => v.id)); setConfirmReset(false); setResetMsg('Progression de la sélection réinitialisée.') }}>Oui, réinitialiser</Btn>
+          <Btn size="sm" variant="ghost" onClick={() => setConfirmReset(false)}>Annuler</Btn>
+        </>
+      ) : (
+        <Btn size="sm" variant="ghost" onClick={() => setConfirmReset(true)} disabled={!trackedInPool}>Réinitialiser cette sélection</Btn>
+      )}
+      {resetMsg && <span className="text-ok" role="status">{resetMsg}</span>}
+    </div>
+  )
+
   if (!deck) return (
-    <StartPanel count={deckSize} onStart={() => { setDeck(candidates.slice(0, deckSize)); setDone({ 0: 0, 1: 0, 2: 0, 3: 0 }) }}>
+    <StartPanel count={deckSize} onStart={() => start(candidates.slice(0, deckSize))}>
       <p className="text-sm text-muted">Le paquet reprend la sélection ci-dessus (dossiers, sous-parties, filtres) : <b className="text-ink tabular">{pool.length}</b> mots.</p>
       <div className="grid gap-3 sm:grid-cols-2">
         <Option label="Nombre de cartes">
           <Segmented label="Nombre de cartes" value={String(size)} onChange={(v) => setSize(Number(v))} options={[{ value: '0', label: `Toutes (${candidates.length})` }, { value: '10', label: '10' }, { value: '20', label: '20' }, { value: '50', label: '50' }, { value: '100', label: '100' }]} />
         </Option>
         <Option label="Cartes incluses">
-          <Segmented label="Cartes incluses" value={onlyDue ? 'due' : 'all'} onChange={(v) => setOnlyDue(v === 'due')} options={[{ value: 'all', label: 'Toute la sélection' }, { value: 'due', label: 'À revoir + nouvelles' }]} />
+          <Segmented label="Cartes incluses" value={onlyDue ? 'due' : 'all'} onChange={(v) => setOnlyDue(v === 'due')} options={[{ value: 'all', label: 'Toute la sélection' }, { value: 'due', label: 'Non maîtrisées' }]} />
         </Option>
         <Option label="Ordre">
           <Segmented label="Ordre" value={order} onChange={setOrder} options={[{ value: 'syllabus', label: 'Ordre du syllabus' }, { value: 'shuffle', label: 'Mélangé' }, { value: 'priority', label: 'À réviser d’abord' }]} />
@@ -88,24 +114,29 @@ export function Flashcards({ pool }: { pool: VocabEntry[] }) {
           <Segmented label="Sens" value={dir} onChange={setDir} options={[{ value: 'nl', label: 'NL → FR' }, { value: 'fr', label: 'FR → NL' }]} />
         </Option>
       </div>
-      <p className="text-sm text-muted">Raccourcis : <Kbd>Espace</Kbd> retourner · <Kbd>1</Kbd> à revoir · <Kbd>2</Kbd> difficile · <Kbd>3</Kbd> moyen · <Kbd>4</Kbd> facile. Une carte ratée revient en fin de paquet.</p>
+      <p className="text-sm text-muted">Glisse la carte <b className="text-ok">à gauche : je maîtrise</b>, <b className="text-bad">à droite : je ne maîtrise pas</b> (elle revient plus loin dans le paquet). Au clavier : <Kbd>←</Kbd> / <Kbd>→</Kbd>, <Kbd>Espace</Kbd> pour retourner.</p>
+      {resetBlock}
     </StartPanel>
   )
 
   if (!card) return (
-    <div className="rounded-xl border border-line bg-surface p-6">
-      <p className="font-display text-2xl font-bold">Paquet terminé</p>
-      <p className="tabular mt-1 text-muted">Facile {done[3]} · Moyen {done[2]} · Difficile {done[1]} · Raté {done[0]}</p>
-      <Btn variant="primary" className="mt-4" onClick={() => setDeck(null)}>Nouveau paquet</Btn>
+    <div className="flex flex-col gap-3 rounded-xl border border-line bg-surface p-6">
+      <p className="text-2xl font-semibold">Paquet terminé</p>
+      <p className="tabular text-muted"><b className="text-ok">{known}</b> maîtrisées du premier coup ou après révision · <b className="text-bad">{missed.length}</b> cartes ratées au moins une fois</p>
+      <div className="flex flex-wrap gap-2">
+        {missed.length > 0 && <Btn variant="primary" onClick={() => start(missed)}>Revoir les {missed.length} cartes ratées</Btn>}
+        <Btn onClick={() => setDeck(null)}>Nouveau paquet</Btn>
+      </div>
+      {resetBlock}
     </div>
   )
 
   const front = dir === 'nl'
-    ? <><Term term={card.term} article={card.article} className="font-display text-3xl font-bold sm:text-4xl" />{card.forms && <p className="mt-2 font-mono text-sm text-muted">{card.forms}</p>}</>
-    : <><p className="font-display text-3xl font-bold sm:text-4xl">{card.frMain}</p>{card.kind === 'nom' && <p className="mt-2 text-sm text-muted">Nom : pense à l’article</p>}</>
+    ? <><Term term={card.term} article={card.article} className="text-3xl font-semibold sm:text-4xl" />{card.forms && <p className="mt-2 font-mono text-sm text-muted">{card.forms}</p>}</>
+    : <><p className="text-3xl font-semibold sm:text-4xl">{card.frMain}</p>{card.kind === 'nom' && <p className="mt-2 text-sm text-muted">Nom : pense à l’article</p>}</>
   const back = (
     <div className="flex flex-col gap-2">
-      {dir === 'nl' ? <p className="font-display text-2xl font-bold">{card.fr}</p> : <Term term={card.term} article={card.article} className="font-display text-2xl font-bold" />}
+      {dir === 'nl' ? <p className="text-2xl font-semibold">{card.fr}</p> : <Term term={card.term} article={card.article} className="text-2xl font-semibold" />}
       {dir === 'fr' && card.forms && <p className="font-mono text-sm text-muted">{card.forms}</p>}
       {(card.synonyms.length > 0 || card.antonyms.length > 0) && <p className="text-sm text-muted">{card.synonyms.map((s) => `= ${s}`).join('  ')} {card.antonyms.map((s) => `>< ${s}`).join('  ')}</p>}
       {card.example && <p className="italic"><ExampleText text={card.example.length > 260 ? card.example.slice(0, 260) + '…' : card.example} term={card.term} /></p>}
@@ -116,25 +147,65 @@ export function Flashcards({ pool }: { pool: VocabEntry[] }) {
   return (
     <div className="flex flex-col gap-4">
       <div className="flex items-center justify-between text-sm text-muted">
-        <span className="tabular">{deck.length} carte{deck.length > 1 ? 's' : ''} restante{deck.length > 1 ? 's' : ''} · D{card.dossier} · {partOf(card)}</span>
+        <span className="tabular">{deck.length} carte{deck.length > 1 ? 's' : ''} restante{deck.length > 1 ? 's' : ''} · <b className="text-ok">{known}</b> maîtrisées · D{card.dossier} · {partOf(card)}</span>
         <Btn size="sm" variant="ghost" onClick={() => setDeck(null)}>Arrêter</Btn>
       </div>
-      <button className="flip w-full text-left" onClick={() => setFlipped((f) => !f)} aria-label={flipped ? 'Voir le recto' : 'Retourner la carte'}>
+      <SwipeCard key={card.id + deck.length} flipped={flipped} onFlip={() => setFlipped((f) => !f)} onSwipe={answer} front={front} back={back} />
+      <div className="grid grid-cols-2 gap-2">
+        <button onClick={() => answer(true)} className="rounded-lg border border-ok-line bg-ok-soft px-3 py-3 font-semibold text-ok">← Je maîtrise</button>
+        <button onClick={() => answer(false)} className="rounded-lg border border-bad-line bg-bad-soft px-3 py-3 font-semibold text-bad">À revoir →</button>
+      </div>
+    </div>
+  )
+}
+
+/** Carte glissable : un tap la retourne, un glissement horizontal la note. */
+function SwipeCard({ flipped, onFlip, onSwipe, front, back }: { flipped: boolean; onFlip: () => void; onSwipe: (ok: boolean) => void; front: React.ReactNode; back: React.ReactNode }) {
+  const [dx, setDx] = useState(0)
+  const [leaving, setLeaving] = useState<0 | -1 | 1>(0)
+  const start = useRef<{ x: number; y: number; id: number } | null>(null)
+  const moved = useRef(false)
+  const THRESHOLD = 90
+
+  const onDown = (e: React.PointerEvent) => { start.current = { x: e.clientX, y: e.clientY, id: e.pointerId }; moved.current = false }
+  const onMove = (e: React.PointerEvent) => {
+    if (!start.current || leaving) return
+    const x = e.clientX - start.current.x
+    const y = e.clientY - start.current.y
+    if (!moved.current && Math.abs(x) > 8 && Math.abs(x) > Math.abs(y)) { moved.current = true; (e.currentTarget as HTMLElement).setPointerCapture(start.current.id) }
+    if (moved.current) setDx(x)
+  }
+  const onUp = () => {
+    if (!start.current) return
+    start.current = null
+    if (!moved.current) { onFlip(); return }
+    if (Math.abs(dx) > THRESHOLD) {
+      const side = dx < 0 ? -1 : 1
+      setLeaving(side)
+      setTimeout(() => onSwipe(side === -1), 180)
+    } else setDx(0)
+  }
+  const x = leaving ? leaving * 600 : dx
+  const hint = Math.min(1, Math.abs(dx) / THRESHOLD)
+
+  return (
+    <div className="relative select-none overflow-hidden rounded-2xl" style={{ touchAction: 'pan-y' }}>
+      <div className="pointer-events-none absolute inset-0 flex items-center justify-between px-6 text-lg font-semibold">
+        <span className="text-ok" style={{ opacity: dx < 0 ? hint : 0 }}>Je maîtrise</span>
+        <span className="text-bad" style={{ opacity: dx > 0 ? hint : 0 }}>Je ne maîtrise pas</span>
+      </div>
+      <div role="button" tabIndex={0} aria-label={flipped ? 'Voir le recto' : 'Retourner la carte'}
+        onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={() => { start.current = null; setDx(0) }}
+        onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onFlip() } }}
+        className="flip relative w-full cursor-grab text-left active:cursor-grabbing"
+        style={{ transform: `translateX(${x}px) rotate(${x / 25}deg)`, transition: start.current && moved.current ? 'none' : 'transform .18s ease-out' }}>
         <div className={cx('flip-inner min-h-64', flipped && 'on')}>
-          <div className="flip-face flex min-h-64 flex-col items-center justify-center rounded-2xl border border-line bg-surface p-6 text-center">
+          <div className={cx('flip-face flex min-h-64 flex-col items-center justify-center rounded-2xl border bg-surface p-6 text-center', dx < -20 ? 'border-ok' : dx > 20 ? 'border-bad' : 'border-line')}>
             {front}
-            <p className="mt-6 text-xs text-muted"><span className="sm:hidden">Touche la carte pour la retourner</span><span className="hidden sm:inline">Clique ou <Kbd>Espace</Kbd> pour retourner</span></p>
+            <p className="mt-6 text-xs text-muted">Touche pour retourner · glisse à gauche si tu maîtrises, à droite sinon</p>
           </div>
-          <div className="flip-face flip-back flex min-h-64 flex-col justify-center overflow-auto rounded-2xl border-2 border-accent bg-surface p-6">{back}</div>
+          <div className={cx('flip-face flip-back flex min-h-64 flex-col justify-center overflow-auto rounded-2xl border-2 bg-surface p-6', dx < -20 ? 'border-ok' : dx > 20 ? 'border-bad' : 'border-accent')}>{back}</div>
         </div>
-      </button>
-      <div className={cx('grid grid-cols-2 gap-2 sm:grid-cols-4', !flipped && 'invisible')} aria-hidden={!flipped}>
-        {([0, 1, 2, 3] as Grade[]).map((g) => (
-          <button key={g} onClick={() => rate(g)} tabIndex={flipped ? 0 : -1}
-            className={cx('rounded-lg px-3 py-2.5 font-semibold', g === 0 && 'bg-bad-soft text-bad', g === 1 && 'bg-warn-soft text-warn', g === 2 && 'bg-accent-soft text-accent', g === 3 && 'bg-ok-soft text-ok')}>
-            <Kbd>{g + 1}</Kbd> {GRADE_LABELS[g]}
-          </button>
-        ))}
       </div>
     </div>
   )
