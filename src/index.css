@@ -95,7 +95,7 @@ input, select, textarea { font: inherit; color: inherit; }
 .flip-inner { transition: transform .4s cubic-bezier(.2,.7,.2,1); transform-style: preserve-3d; position: relative; }
 .flip-inner.on { transform: rotateY(180deg); }
 .flip-face { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
-.flip-back { transform: rotateY(180deg); position: absolute; inset: 0; }
+.flip-back { transform: rotateY(180deg); }
 @media (prefers-reduced-motion: reduce) { .flip-inner { transition: none; } }
 body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--surface); }
 .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); }

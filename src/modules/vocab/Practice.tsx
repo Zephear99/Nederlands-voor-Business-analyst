@@ -163,6 +163,7 @@ export function Flashcards({ pool }: { pool: VocabEntry[] }) {
 function SwipeCard({ flipped, onFlip, onSwipe, front, back }: { flipped: boolean; onFlip: () => void; onSwipe: (ok: boolean) => void; front: React.ReactNode; back: React.ReactNode }) {
   const [dx, setDx] = useState(0)
   const [leaving, setLeaving] = useState<0 | -1 | 1>(0)
+  const [dragging, setDragging] = useState(false)
   const start = useRef<{ x: number; y: number; id: number } | null>(null)
   const moved = useRef(false)
   const THRESHOLD = 90
@@ -172,12 +173,18 @@ function SwipeCard({ flipped, onFlip, onSwipe, front, back }: { flipped: boolean
     if (!start.current || leaving) return
     const x = e.clientX - start.current.x
     const y = e.clientY - start.current.y
-    if (!moved.current && Math.abs(x) > 8 && Math.abs(x) > Math.abs(y)) { moved.current = true; (e.currentTarget as HTMLElement).setPointerCapture(start.current.id) }
+    if (!moved.current && Math.abs(x) > 8 && Math.abs(x) > Math.abs(y)) {
+      moved.current = true
+      setDragging(true)
+      try { (e.currentTarget as HTMLElement).setPointerCapture(start.current.id) } catch { /* navigateur sans capture */ }
+    }
     if (moved.current) setDx(x)
   }
+  const onCancel = () => { start.current = null; moved.current = false; setDragging(false); setDx(0) }
   const onUp = () => {
     if (!start.current) return
     start.current = null
+    setDragging(false)
     if (!moved.current) { onFlip(); return }
     if (Math.abs(dx) > THRESHOLD) {
       const side = dx < 0 ? -1 : 1
@@ -194,17 +201,19 @@ function SwipeCard({ flipped, onFlip, onSwipe, front, back }: { flipped: boolean
         <span className="text-ok" style={{ opacity: dx < 0 ? hint : 0 }}>Je maîtrise</span>
         <span className="text-bad" style={{ opacity: dx > 0 ? hint : 0 }}>Je ne maîtrise pas</span>
       </div>
-      <div role="button" tabIndex={0} aria-label={flipped ? 'Voir le recto' : 'Retourner la carte'}
-        onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={() => { start.current = null; setDx(0) }}
-        onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onFlip() } }}
-        className="flip relative w-full cursor-grab text-left active:cursor-grabbing"
-        style={{ transform: `translateX(${x}px) rotate(${x / 25}deg)`, transition: start.current && moved.current ? 'none' : 'transform .18s ease-out' }}>
-        <div className={cx('flip-inner min-h-64', flipped && 'on')}>
-          <div className={cx('flip-face flex min-h-64 flex-col items-center justify-center rounded-2xl border bg-surface p-6 text-center', dx < -20 ? 'border-ok' : dx > 20 ? 'border-bad' : 'border-line')}>
-            {front}
-            <p className="mt-6 text-xs text-muted">Touche pour retourner · glisse à gauche si tu maîtrises, à droite sinon</p>
+      {/* le glissement s'applique à un conteneur externe : il marche pareil au recto et au verso */}
+      <div style={{ transform: `translateX(${x}px) rotate(${x / 25}deg)`, transition: dragging ? 'none' : 'transform .18s ease-out', touchAction: 'pan-y' }}
+        onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onCancel}>
+        <div role="button" tabIndex={0} aria-label={flipped ? 'Voir le recto' : 'Retourner la carte'}
+          onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onFlip() } }}
+          className="flip w-full cursor-grab text-left active:cursor-grabbing">
+          <div className={cx('flip-inner grid min-h-64', flipped && 'on')}>
+            <div className={cx('flip-face flex min-h-64 flex-col items-center justify-center rounded-2xl border bg-surface p-6 text-center [grid-area:1/1]', dx < -20 ? 'border-ok' : dx > 20 ? 'border-bad' : 'border-line')}>
+              {front}
+              <p className="mt-6 text-xs text-muted">Touche pour retourner · glisse à gauche si tu maîtrises, à droite sinon</p>
+            </div>
+            <div className={cx('flip-face flip-back flex min-h-64 flex-col justify-center rounded-2xl border-2 bg-surface p-6 [grid-area:1/1]', dx < -20 ? 'border-ok' : dx > 20 ? 'border-bad' : 'border-accent')}>{back}</div>
           </div>
-          <div className={cx('flip-face flip-back flex min-h-64 flex-col justify-center overflow-auto rounded-2xl border-2 bg-surface p-6', dx < -20 ? 'border-ok' : dx > 20 ? 'border-bad' : 'border-accent')}>{back}</div>
         </div>
       </div>
     </div>
